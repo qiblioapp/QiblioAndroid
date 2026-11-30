@@ -24,6 +24,21 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen()
         super.onCreate(savedInstanceState)
+
+        Thread.setDefaultUncaughtExceptionHandler { _, throwable ->
+            val message = throwable.message ?: throwable.javaClass.name
+            val trace = android.util.Log.getStackTraceString(throwable)
+            val intent = android.content.Intent(this, ErrorActivity::class.java)
+                .addFlags(
+                    android.content.Intent.FLAG_ACTIVITY_NEW_TASK or
+                        android.content.Intent.FLAG_ACTIVITY_CLEAR_TASK
+                )
+                .putExtra("message", message)
+                .putExtra("trace", trace)
+            startActivity(intent)
+            android.os.Process.killProcess(android.os.Process.myPid())
+        }
+
         // Headers are always deep emerald, so light status bar icons are used in both themes.
         enableEdgeToEdge(
             statusBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
