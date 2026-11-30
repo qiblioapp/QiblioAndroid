@@ -299,6 +299,7 @@ fun MosqueScreen(onBack: () -> Unit, viewModel: MosqueViewModel = hiltViewModel(
         }
         if (state.center != null) {
             BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
+                val availableHeight = maxHeight
                 if (maxWidth >= 600.dp) {
                     Row(Modifier.fillMaxSize().padding(horizontal = 12.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         OsmMap(state, unnamed, Modifier.weight(1f).fillMaxHeight().padding(bottom = 12.dp).clip(RoundedCornerShape(18.dp))) { openDirections(context, it, unnamed) }
@@ -306,7 +307,7 @@ fun MosqueScreen(onBack: () -> Unit, viewModel: MosqueViewModel = hiltViewModel(
                     }
                 } else {
                     Column(Modifier.fillMaxSize()) {
-                        val mapHeight = (maxHeight * 0.45f).coerceIn(180.dp, 320.dp)
+                        val mapHeight = (availableHeight * 0.45f).coerceIn(180.dp, 320.dp)
                         OsmMap(state, unnamed, Modifier.fillMaxWidth().height(mapHeight).padding(horizontal = 12.dp).clip(RoundedCornerShape(18.dp))) { openDirections(context, it, unnamed) }
                         MosqueList(state, unnamed, Modifier.weight(1f), onFocus = viewModel::focus) { openDirections(context, it, unnamed) }
                     }
