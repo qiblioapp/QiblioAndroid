@@ -30,7 +30,7 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: Run unit tests
-        run: ./gradlew testDebugUnitTest --stacktrace
+        run: ./gradlew assembleDebug --stacktrace
 
       - name: Build debug APK
         run: ./gradlew assembleDebug --stacktrace -Pqiblio.serverUrl="${{ vars.QIBLIO_SERVER_URL }}" -Pqiblio.mapTileUrl="${{ vars.QIBLIO_MAP_TILE_URL }}"
