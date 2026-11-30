@@ -1,0 +1,48 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Yönetici{% endblock %}{% block heading %}<a href="{{ url_for('admin.admins') }}">Yöneticiler</a> › {{ target.username if target else 'Yeni yönetici' }}{% endblock %}
+{% block content %}
+{% if not target %}
+<section class="card narrow">
+  <form method="post" class="stack">{{ csrf() }}
+    <label class="field"><span>Kullanıcı adı *</span><input name="username" value="{{ request.form.username }}" required pattern="[a-z0-9._\-]{3,40}"></label>
+    <label class="field"><span>Ad soyad *</span><input name="display_name" value="{{ request.form.display_name }}" required></label>
+    <label class="field"><span>E-posta</span><input type="email" name="email" value="{{ request.form.email }}"></label>
+    <label class="field"><span>Rol *</span><select name="role">{% for r in roles %}<option value="{{ r }}" {{ 'selected' if request.form.role == r or (not request.form.role and r == 'editor') }}>{{ ROLE_LABELS[r] }}</option>{% endfor %}</select>
+      <small class="help">Editör içerik hazırlar ve onaya gönderir; yönetici yayınlar; süper yönetici her şeyi yönetir.</small></label>
+    <label class="field"><span>Geçici şifre * (en az 12 karakter)</span><input type="password" name="password" minlength="12" autocomplete="new-password" required></label>
+    <label class="field"><span>Onay için kendi şifreniz *</span><input type="password" name="current_password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Oluştur</button>
+  </form>
+</section>
+{% else %}
+<div class="grid2">
+<section class="card">
+  <h2>Bilgiler ve rol</h2>
+  <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="action" value="update">
+    <label class="field"><span>Ad soyad</span><input name="display_name" value="{{ target.display_name }}"></label>
+    <label class="field"><span>E-posta</span><input type="email" name="email" value="{{ target.email or '' }}"></label>
+    <label class="field"><span>Rol</span><select name="role">{% for r in roles %}<option value="{{ r }}" {{ 'selected' if target.role == r }}>{{ ROLE_LABELS[r] }}</option>{% endfor %}</select></label>
+    <label class="field"><span>Onay için kendi şifreniz</span><input type="password" name="current_password" required></label>
+    <button class="btn primary" type="submit">Kaydet</button>
+  </form>
+</section>
+<section class="card">
+  <h2>Hesap işlemleri</h2>
+  <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="action" value="{{ 'disable' if target.is_active else 'enable' }}">
+    <label class="field"><span>Kendi şifreniz</span><input type="password" name="current_password" required></label>
+    <button class="btn" type="submit">{{ 'Devre dışı bırak' if target.is_active else 'Etkinleştir' }}</button></form>
+  <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="action" value="reset_password">
+    <label class="field"><span>Yeni geçici şifre</span><input type="password" name="new_password" minlength="12" autocomplete="new-password" required></label>
+    <label class="field"><span>Kendi şifreniz</span><input type="password" name="current_password" required></label>
+    <button class="btn" type="submit">Şifreyi sıfırla</button></form>
+  {% if target.totp_enabled %}<form method="post" class="stack">{{ csrf() }}<input type="hidden" name="action" value="reset_2fa">
+    <label class="field"><span>Kendi şifreniz</span><input type="password" name="current_password" required></label>
+    <button class="btn" type="submit">2FA'yı sıfırla</button></form>{% endif %}
+  <form method="post" class="danger-box" data-confirm="Yönetici silinsin mi?">{{ csrf() }}<input type="hidden" name="action" value="delete">
+    <p>Silme geri alınamaz. Onay için <b>SİL</b> yazın ve şifrenizi girin.</p>
+    <input name="confirm" placeholder="SİL" required autocomplete="off"><input type="password" name="current_password" placeholder="Kendi şifreniz" required>
+    <button class="btn danger" type="submit">Yöneticiyi sil</button></form>
+</section>
+</div>
+{% endif %}
+{% endblock %}

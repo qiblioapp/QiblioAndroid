@@ -1,0 +1,16 @@
+{% extends "admin/base.html" %}
+{% block title %}Kayıtlar{% endblock %}{% block heading %}Sistem ve hata kayıtları{% endblock %}
+{% block content %}
+<section class="card">
+  <nav class="tabs"><a class="{{ 'active' if tab == 'audit' }}" href="{{ url_for('admin.logs', tab='audit') }}">Yönetici işlemleri</a><a class="{{ 'active' if tab == 'errors' }}" href="{{ url_for('admin.logs', tab='errors') }}">Hata kayıtları</a></nav>
+  {% if tab == 'errors' %}
+  <table><tr><th>Zaman</th><th>Kaynak</th><th>Adres</th><th>Mesaj</th></tr>
+  {% for r in rows %}<tr><td>{{ fmt_ts(r.at) }}</td><td>{{ r.source }}</td><td><code>{{ r.path or '' }}</code></td><td><details><summary>{{ r.message }}</summary><pre>{{ r.details or '' }}</pre></details></td></tr>{% else %}<tr><td colspan="4" class="muted">Hata kaydı yok.</td></tr>{% endfor %}</table>
+  {% else %}
+  <form method="get" class="filters"><input type="hidden" name="tab" value="audit"><input name="q" value="{{ q }}" placeholder="İşlem, yönetici veya hedef ara"><button class="btn" type="submit">Ara</button></form>
+  <table><tr><th>Zaman</th><th>Yönetici</th><th>İşlem</th><th>Hedef</th><th>Ayrıntı</th><th>IP</th></tr>
+  {% for r in rows %}<tr><td>{{ fmt_ts(r.at) }}</td><td>{{ r.admin_name or '—' }}</td><td><code>{{ r.action }}</code></td><td>{{ r.target or '' }}</td><td class="small">{{ r.details or '' }}</td><td class="small">{{ r.ip or '' }}</td></tr>{% else %}<tr><td colspan="6" class="muted">Kayıt yok.</td></tr>{% endfor %}</table>
+  {% endif %}
+  <nav class="pager">{% if page > 1 %}<a class="btn ghost small" href="{{ url_for('admin.logs', tab=tab, q=q, page=page-1) }}">‹ Yeni kayıtlar</a>{% endif %}{% if rows | length == 100 %}<a class="btn ghost small" href="{{ url_for('admin.logs', tab=tab, q=q, page=page+1) }}">Eski kayıtlar ›</a>{% endif %}</nav>
+</section>
+{% endblock %}

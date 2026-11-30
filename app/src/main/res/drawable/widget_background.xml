@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Qıblio widget: navy-to-petrol window with a gold frame and an arched top (§27 palette). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="@color/qiblio_petrol"
+        android:startColor="@color/qiblio_navy" />
+    <stroke
+        android:width="1.5dp"
+        android:color="@color/qiblio_gold" />
+    <corners
+        android:bottomLeftRadius="14dp"
+        android:bottomRightRadius="14dp"
+        android:topLeftRadius="28dp"
+        android:topRightRadius="28dp" />
+</shape>

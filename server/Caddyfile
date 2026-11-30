@@ -1,0 +1,13 @@
+# Qıblio – HTTPS ters vekil (Caddy).
+# Alan adı, .env dosyasındaki QIBLIO_DOMAIN değeridir. Caddy, Let's Encrypt sertifikasını
+# otomatik alır ve yeniler; ek bir işlem gerekmez.
+{$QIBLIO_DOMAIN} {
+	encode zstd gzip
+
+	# Ezan sesi (15 MB) ve yedek yüklemeleri için
+	request_body {
+		max_size 20MB
+	}
+
+	reverse_proxy server:8000
+}

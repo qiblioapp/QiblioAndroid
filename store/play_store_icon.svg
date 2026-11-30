@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#052E23"/>
+      <stop offset="0.55" stop-color="#0B5E43"/>
+      <stop offset="1" stop-color="#0F7A57"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="30" y1="30" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F1DC9A"/>
+      <stop offset="0.5" stop-color="#D8B655"/>
+      <stop offset="1" stop-color="#B08A1E"/>
+    </linearGradient>
+    <linearGradient id="star" x1="59" y1="35" x2="74" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F1DC9A"/>
+      <stop offset="1" stop-color="#C9A227"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,0h108v108h-108z" fill="url(#bg)"/>
+  <path d="M54,14 L67.09,22.4 L82.28,25.72 L85.6,40.91 L94,54 L85.6,67.09 L82.28,82.28 L67.09,85.6 L54,94 L40.91,85.6 L25.72,82.28 L22.4,67.09 L14,54 L22.4,40.91 L25.72,25.72 L40.91,22.4 Z" fill="none" stroke="#D8B655" stroke-opacity="0.35" stroke-width="1.2"/>
+  <path d="M49.45,32.01 A24,24 0 1,0 72.36,64.73 A20,20 0 1,1 49.45,32.01 Z" fill="url(#moon)"/>
+  <path d="M66.5,35.8 L67.88,39.67 L71.59,37.91 L69.83,41.62 L73.7,43 L69.83,44.38 L71.59,48.09 L67.88,46.33 L66.5,50.2 L65.12,46.33 L61.41,48.09 L63.17,44.38 L59.3,43 L63.17,41.62 L61.41,37.91 L65.12,39.67 Z" fill="url(#star)"/>
+</svg>

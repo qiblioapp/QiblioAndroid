@@ -1,0 +1,233 @@
+QIBLIO – SÜRÜM NOTLARI
+====================================================================
+
+SÜRÜM 2.2.0 (versionCode 4)
+--------------------------------------------------------------------
+Ayrıntılı durum tablosu, test sonuçları ve onay bekleyen işler:
+docs/GELISTIRME_RAPORU_2_2.md. Bu sürüm burada derlenmedi (Android SDK yok);
+GitHub Actions ile derlenmeli ve cihazda denenmelidir.
+
+Yenilikler
+  • Söz kartı: Dini sözlere dokununca 2160×2700 JPG hazırlanır. 4 şablon
+    vardır. Logo sağ üstte %30 saydamlıkla yer alır. Görsel paylaşılabilir
+    veya Resimler/Qiblio klasörüne kaydedilebilir. Ayetler hiçbir zaman
+    kısaltılmaz; sığmayan metin yazı olarak paylaşılır.
+  • Panelde "Söz kartı fotoğrafları": lisanslı fotoğraf havuzu. Kaynak ile
+    lisansın uyumu, 1920×1080 alt sınırı ve 4K işareti denetlenir. CC BY-SA
+    lisanslı fotoğraflar kabul edilmez.
+  • Mevlid-i Şerif erişimi panelden yönetilir: bölüm ayarına göre, herkese
+    ücretsiz, yalnız Premium veya seçili kullanıcı grupları. Değişiklikler
+    kayıt altına alınır. Erişim doğrulanamazsa içerik kilitli kalır.
+  • Kullanıcı grupları (panel → Kullanıcı grupları).
+  • Eğitim Merkezi Ders Kitabı (çevrimdışı, 118 ders):
+      – 25 Peygamber
+      – Siyer: Mekke 20 ve Medine 18 konu
+      – Dört Mezhebe Göre İlmihal: ortak konular, 4 mezhep sekmesi ve
+        karşılaştırma tabloları
+      – Dört Büyük Halife
+    "Abdest ve Namaz Rehberi", "Ahlak" ve "Kavramlar" menüden kaldırıldı;
+    içerikleri İlmihal'e taşındı. Yazılmamış başlıklar "Hazırlanıyor"
+    olarak görünür.
+  • Bildirimler:
+      – Kandil ve bayram hatırlatmaları
+      – Kalıcı geri sayım (sistem kronometresiyle, pil dostu)
+      – Saat başı ayet bildirimi
+      – Özgün 4 saniyelik Qıblio sesi
+      – Planlama sonucu ayarlarda görünür
+  • Saat dilimleri: "GMT+3 (UTC+3)" gösterimi, yaz saati bilgisi, sınır ve
+    yolculuk uyarıları, dünya saatleri.
+  • Aylık takvim görünümü, tesbih okları, saat başı ayet kartı ve geçmişi.
+  • Dil seçimi: arama, bayraklar ve bölge varyantları (tarih, saat ve sayı
+    biçimi). Saatlerde ve tarihlerde yerel rakamlar kullanılır.
+  • Tasarım:
+      – Osmanlı premium paleti (lacivert, petrol yeşili, altın, bakır, krem)
+      – Yumuşak kart gölgeleri
+      – Başlıklarda kontrollü küçültme (harfler alt alta düşmez)
+      – Tablette yan gezinme çubuğu
+
+Düzeltmeler
+  • Camiler: sonsuz yükleme giderildi. Kısa zaman aşımları, 45 sn üst
+    sınır ve iptal edilebilir istekler eklendi. 7 güne kadar önbellekte
+    kalan sonuçlar gösterilir. Çevrimdışı ve zaman aşımı mesajları ve
+    yeniden deneme eklendi. Sağ üstteki hamburger ikonu kaldırıldı.
+  • Ana sayfa: Mevlid-i Şerif kartı, Yaklaşan Mübarek Günler'in hemen
+    üstünde.
+
+Görseller ve ikonlar (kullanıcı onayı: 30 Kasım 2026)
+  • Ana ekran başlığı: aynı sahnenin yedi vakit görseli (İmsak, Sabah,
+    Güneş, Öğle, İkindi, Akşam, Yatsı). Görsel aktif vakte göre değişir
+    ve yumuşak geçişle yer değiştirir. Gündüz görsellerinde metin için
+    hafif karartma ve koyu cam panel kullanılır.
+  • 34 özellik ikonundan oluşan 3D set. Ana sayfa hızlı erişim, vakit
+    satırı, Vakitler, özellik merkezi, Eğitim Merkezi, Mübarek günler ve
+    Mevlid kartlarında kullanılır. Alt gezinme düz ikonlarla kalır.
+  • Üretim betikleri: tools/header/render_header.py, tools/icons/.
+
+
+SÜRÜM 2.1.0 (versionCode 3) — "Master Development" sürümü
+--------------------------------------------------------------------
+Ayrıntılı durum tablosu ve bekleyen işler: docs/GELISTIRME_RAPORU.md
+
+Marka ve arayüz
+  • Alt başlık seçilen dile göre: "Kur'an, Kıble, Namaz, Dua" (12 dil).
+    Reklam ifadeleri bütün dillerden ve dokümanlardan kaldırıldı.
+  • Alt çubuk: Ana Sayfa · Kur'an · Kıble · Dualar · Eğitim Merkezi ·
+    Profil; dar ekranlarda taşmaz.
+  • Kur'an Ayarları Kur'an sekmesinin en üstünde (tercihler korunur).
+  • Ana sayfa: Yaklaşan Mübarek Günler → Günün Ayeti; en altta Dini Özlü
+    Sözler; Mevlid-i Şerif (Premium) kartı; bildirim sorunu uyarısı.
+  • "Sistem" teması artık "Qıblio — Altın İşlemeli Pencere": cihazın
+    açık/koyu tercihini izler, kemerli kartlar ve altın süslemeler.
+
+Düzeltmeler
+  • Namaz vakitleri: Diyanet hesap modeli (günlük Güneş konumu, yuvarlama,
+    temkin). Yayımlanmış 324 vakitle karşılaştırmada 305'i birebir, kalanı
+    1 dk ve güvenli yönde. Vakitler ekranı artık bayat kalmıyor.
+  • Bildirimler: pil iyileştirme uyarısı, son bildirimin gecikme bilgisi,
+    eskimiş bildirimi atlama, tekrar önleme; Title Case başlıklar.
+  • Kıble: kararsız sensör ve manyetik parazit uyarıları.
+  • Camiler: daha geniş OSM sorgusu, 3 Overpass sunucusu, yinelenen
+    kayıtların birleştirilmesi.
+  • Ayet incelemesi: "Kullanılamıyor" ve boş alanlar yerine nedenini
+    açıklayan durumlar; içerik uydurulmaz.
+
+Yeni
+  • "Günün Ayeti / Zikir" widget'ı (4x2; yerel saat başı; çevrimdışı;
+    destekleyen cihazlarda kilit ekranı).
+  • Ramazan'da her gün farklı, kaynağı doğrulanmış dua (30 gün).
+  • Mevlid-i Şerif (Premium): metin + oynatıcı; Premium kontrolü ve imzalı
+    ses bağlantısı sunucuda; içerik yalnızca hak bilgileriyle yayımlanır.
+  • İbadet takibi: "Son 1 Ay" sekmesi (oranlar, haftalık istatistik, grafik).
+  • Dualar: 12 istenen konu dahil 14 kategori; 6 yeni sünnet duası.
+  • Eğitim Merkezi: çevrimdışı müfredat (20 ders, yerel veritabanı).
+  • Bilgi yarışması: çevrimdışı havuz (TR 1.253, EN 1.078 soru), 20 soruluk
+    dengeli denemeler, son 10 denemenin soru bazlı sonuç tablosu.
+  • Geri bildirim: Dilek, Öneri, Şikayet, Hata bildirimi.
+  • Profil → Uygulamaya Katkıda Bulunanlar (31 kaynak, lisans ve atıf).
+  • Gizlilik politikası yeniden yazıldı (16 bölüm, 12 dil); veri akışı
+    envanteri: docs/GIZLILIK_VERI_AKISI.md.
+
+Güvenlik ve gizlilik (sunucu)
+  • Google Play'e ağ hatasında satın alma jetonunun loga ve hata tablosuna
+    sızması kapatıldı.
+  • Erişim logunda IP ve sorgu dizesi yok; Docker logları sınırlı.
+  • IP özetleri en fazla 2 gün, işlem görmüş geri bildirimler 30 gün sonra
+    kesin olarak silinir (saatlik temizlik).
+  • Panel: Mevlid-i Şerif ve Dini özlü sözler bölümleri; yarışma sorusunda
+    4 seçenek ve kaynak zorunlu; fotoğrafta lisans zorunlu.
+  • Panel dua kategorileri uygulamadaki 14 konuyla eşitlendi (huzur ve
+    sabır, anne ve baba, aile, bereket eklendi).
+
+Veritabanı
+  • Yeni qiblio_learning.db (sürüm 1). qiblio.db ve qiblio_platform.db
+    şemaları değişmedi; qiblio.db için yıkıcı geçiş kaldırıldı.
+  • Sunucu şeması 2: yeni mevlid_sections tablosu (eklemeli; geri dönüş
+    güvenli).
+
+SÜRÜM 2.0.0 (versionCode 2) — "Platform" sürümü
+--------------------------------------------------------------------
+Yeni: Yönetim paneli ve sunucu (server/)
+  • Flask tabanlı yönetim paneli + uygulama API'si, Docker ile kurulum.
+  • Roller: Editör / Yönetici / Süper yönetici; yetkiler sunucu tarafında
+    denetlenir; yetkisiz denemeler kayda geçer.
+  • İçerik türleri: ayet açıklaması (nüzul: bilinmiyor/biliniyor/tartışmalı),
+    tefsir pasajı, hadis (derece + dereceyi veren zorunlu), dua (10 kategori),
+    dini gün/gece, eğitim içeriği (10 bölüm), bilgi yarışması.
+  • Yayın akışı: Taslak → İncelemede → Yayında → Yayından kaldırıldı;
+    önizleme, yayındaki sürümü görme, sürüm geçmişi ve geri alma, düzeltme
+    notuyla iade, dört göz ilkesi, yayındaki içerik düzenlenince eski onaylı
+    sürümün yayında kalması.
+  • Çeviri grupları, çeviri durumu tablosu, makine çevirisi işareti, dil
+    yönetimi (RTL).
+  • Hicri takvim düzeltmeleri, namaz vakti kuralları (ülke/şehir), ezan
+    sesleri (yalnızca açık lisans, kaynak + atıf zorunlu, içerik denetimi),
+    duyurular (yerel bildirim seçeneği), geri bildirimler.
+  • Kullanıcılar, yöneticiler ve roller, premium ve abonelikler, ödemesiz
+    destek yetkileri, anonim ibadet istatistikleri (SVG grafikler).
+  • Yedekleme (anlık, indirilebilir, doğrulamalı geri yükleme + güvenlik
+    yedeği), içerik JSON dışa/içe aktarma (içe aktarılan asla doğrudan
+    yayınlanmaz), sistem ve hata kayıtları, ayarlar (özellik anahtarları,
+    premium, zekât/fitre, bakım uyarısı, yayın akışı, zorunlu 2FA).
+  • Güvenlik: scrypt, TOTP 2FA, sunucu tarafı oturumlar, CSRF, CSP, hız
+    sınırları, şifreli alanlar (Fernet), parametreli SQL, güvenli yükleme.
+  • Komut satırı: create-admin, reset-admin-password, seed, backup, restore,
+    cleanup, anahtar üretimi (python -m qiblio_server.keys).
+  • Tek komutla rehberli kurulum (sudo bash kurulum.sh) ve otomatik HTTPS
+    (yerleşik Caddy, Let's Encrypt).
+  • Test APK'ları ortak test anahtarıyla imzalanır: yeni test sürümü eskisinin
+    üzerine, kayıtlar silinmeden kurulur.
+  • 109 Türkçe başlangıç içeriği (25 peygamber, siyer, ilmihal, abdest ve
+    namaz rehberi, kavramlar, ahlak, sahabe, tarih, SSS, çocuklar, 20 yarışma
+    sorusu, 11 dini gün, örnek ayet/hadis/dua) — tümü "İncelemede".
+
+Yeni: Android uygulaması
+  • Tasarım: altın, zümrüt, lacivert ve krem paleti; açık temada krem zemin;
+    "Görünüm ve erişilebilirlik" ekranında yazı boyutu (0,85×–1,4×).
+  • Yakındaki camiler: gerçek harita (OpenStreetMap), Overpass'tan gerçek cami
+    kayıtları, ad/adres/mesafe, liste/harita geçişi, 1-10 km yarıçap,
+    yakınlaştırma, yol tarifi, konum izni yoksa şehir araması.
+  • Ezan: açık lisanslı kayıt (Aaqib Azeez, CC BY-SA 4.0) indirilebilir,
+    panelden eklenen kayıtlar seçilebilir; her vakit için Ezan / Bildirim /
+    Sessiz; ses düzeyi; sessiz saatler; ezan ön plan hizmetiyle alarm ses
+    kanalında çalar, durdurma düğmesi vardır.
+  • Tesbih: Salavat ve "Lâ ilâhe illallah" hazır zikirleri, özel zikir
+    ekleme, tıklama sesi, otomatik kayıt, günlük/haftalık istatistik ve geçmiş.
+  • Ayet incelemesi: açıklama, tefsir özeti, nüzul (bilinmiyorsa açıkça
+    yazar), Mekkî/Medenî, iniş sırası, cüz/sayfa, üç klasik tefsir
+    (Celâleyn, Kurtubî, Begavî), panel tefsirleri, kelime kelime anlamlar
+    (Quran Foundation, sunucu üzerinden), hatime işaretleme.
+  • Konulara göre dualar (10 kategori), genel arama (ayet referansı "2:255",
+    sureler, ayetler, dualar, panel içerikleri, uygulama özellikleri).
+  • Eğitim merkezi: 10 bölüm + Hadisler + Mübarek gün ve geceler, adım adım
+    rehber kartları, mezhep farklılıkları bölümü, ilgili ayet bağlantıları,
+    dil yoksa açık uyarı; bilgi yarışması (her oyunda 10 soru, açıklamalı).
+  • Kişisel takip: kaza namazı (vitir dahil, ilerleme), birden çok hatim
+    (tahmini bitiş, cüz), günlük hedefler, ibadet istatistikleri (aylık namaz,
+    haftalık zikir grafiği).
+  • Ramazan modu: Ramazan ekranında ve Ramazan boyunca ana sayfada saniye
+    saniye "İmsaka kalan" / "İftara kalan" sayacı (yaz saati geçişlerine
+    duyarlı).
+  • Hicri takvim: Türkiye için Diyanet ay başları (1447-1449) yerleşik; panel
+    düzeltmeleri; resmî takvim kullanıldığında açıklama ve "tarihler yerel
+    gözleme göre değişebilir" notu; dini gün kartından panel açıklamasına geçiş.
+  • Zekât (altın/gümüş nisabı, güncel fiyatı kullanıcı girer) ve fitre
+    (yıllık tutar panelden) hesaplayıcıları.
+  • Hesap ve yedekleme: isteğe bağlı hesap, şifreli bulut eşitleme
+    (birleştirmeli), dosyaya yedekleme/geri yükleme, hesabı silme, anonim
+    istatistiğe katkı (varsayılan kapalı).
+  • Premium: Google Play Billing 8; aylık/yıllık abonelik; satın alma sunucuda
+    Google Play'den doğrulanır ve onaylanır; satın alımları geri yükleme;
+    abonelik durumu ve yenileme bilgisi; Google Play'de yönetme bağlantısı;
+    yapılandırma yoksa satın alma gösterilmez. Temel özellikler her zaman
+    ücretsiz.
+  • Duyurular ekranı, geri bildirim formu, bakım uyarısı, panelden
+    açılıp kapatılabilen özellikler.
+  • Açılışta ve uygulama öne geldiğinde (en fazla saatte bir) panel ayarları,
+    içerikler ve duyurular yenilenir.
+  • 12 dilde tüm yeni metinler (uygulamada 689 metin anahtarı); eksik çeviri
+    olursa derleme durur.
+
+Düzeltmeler ve iyileştirmeler
+  • Panelde, içerik incelemeye gönderilmeden "Onayla ve yayınla" düğmesi
+    artık gösterilmiyor (doğrudan yayına izin verilmedikçe).
+  • Hicri takvim notu, resmî takvim kullanılan bölgelerde doğru kaynağı
+    belirtiyor.
+  • Yöneticinin süresiz verdiği premium artık "(süresiz)" olarak görünüyor.
+  • Kaynaklar ekranında Tanzil meal koşulları ve OpenStreetMap/ezan/tefsir
+    kaynakları gösteriliyor, bağlantılarla.
+
+Bilinen sınırlamalar (ayrıntı: DEGISIKLIK_RAPORU.txt §4)
+  • Anlık (push) bildirim yok; arka planda periyodik eşitleme yok.
+  • Bulut eşitleme silinen kayıtları diğer cihazlara taşımıyor.
+  • Esmâ-ül Hüsnâ için sesli okuma yok; namaz/abdest rehberi resimsiz,
+    numaralı adım kartlarıdır.
+  • Hesaplarda e-posta doğrulaması ve "şifremi unuttum" yok.
+  • Eğitim başlangıç içerikleri yalnızca Türkçe ve editör onayı bekliyor.
+
+SÜRÜM 1.0.0 (versionCode 1)
+--------------------------------------------------------------------
+  İlk sürüm: Kur'an (Tanzil metni, 12 dilde meal, sesli okuma, yer işareti,
+  arama), namaz vakitleri (16 yöntem, Diyanet dahil) ve bildirimler, kıble
+  pusulası, Kur'an ve Sünnet duaları, tesbih, Esmâ-ül Hüsnâ, Hicri takvim ve
+  özel günler, Ramazan imsakiyesi, ibadet takibi, favoriler, 12 dil ve RTL,
+  açık/koyu tema, gizlilik politikası.

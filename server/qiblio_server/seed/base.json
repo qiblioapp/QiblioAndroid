@@ -1,0 +1,53 @@
+{
+  "languages": [
+    {"code": "tr", "name": "Turkish", "native_name": "Türkçe", "rtl": false, "sort": 1},
+    {"code": "en", "name": "English", "native_name": "English", "rtl": false, "sort": 2},
+    {"code": "ar", "name": "Arabic", "native_name": "العربية", "rtl": true, "sort": 3},
+    {"code": "de", "name": "German", "native_name": "Deutsch", "rtl": false, "sort": 4},
+    {"code": "fr", "name": "French", "native_name": "Français", "rtl": false, "sort": 5},
+    {"code": "es", "name": "Spanish", "native_name": "Español", "rtl": false, "sort": 6},
+    {"code": "ru", "name": "Russian", "native_name": "Русский", "rtl": false, "sort": 7},
+    {"code": "ur", "name": "Urdu", "native_name": "اردو", "rtl": true, "sort": 8},
+    {"code": "id", "name": "Indonesian", "native_name": "Bahasa Indonesia", "rtl": false, "sort": 9},
+    {"code": "ms", "name": "Malay", "native_name": "Bahasa Melayu", "rtl": false, "sort": 10},
+    {"code": "fa", "name": "Persian", "native_name": "فارسی", "rtl": true, "sort": 11},
+    {"code": "bn", "name": "Bengali", "native_name": "বাংলা", "rtl": false, "sort": 12}
+  ],
+  "settings": {
+    "features": {"mosque_map": true, "word_meanings": true, "education": true, "quiz": true, "account_sync": true, "announcements": true},
+    "premium_enabled": false,
+    "premium_products": [{"id": "qiblio_premium_monthly", "period": "P1M"}, {"id": "qiblio_premium_yearly", "period": "P1Y"}],
+    "premium_features": ["cloud_sync", "advanced_stats", "multi_hatim", "word_meanings"],
+    "zakat": {"nisab_gold_grams": 80.18, "nisab_silver_grams": 561.0, "basis": "gold",
+              "source": "Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu: 20 miskal altın = 80,18 g; 200 dirhem gümüş = 561 g (bazı kaynaklarda 561,2 g)"},
+    "fitre": null,
+    "maintenance": {"active": false, "message": ""},
+    "four_eyes": false,
+    "allow_direct_publish": false,
+    "require_2fa": false
+  },
+  "hijri_corrections": [
+    {"region": "TR", "year": 1447, "month": 9, "start": "2026-02-19", "source": "Diyanet İşleri Başkanlığı 2026 dini günler takvimi (Ramazan başlangıcı)", "note": "Ümmü'l-Kurâ takvimi 18 Şubat 2026 gösterir."},
+    {"region": "TR", "year": 1447, "month": 10, "start": "2026-03-20", "source": "Diyanet İşleri Başkanlığı 2026 dini günler takvimi (Ramazan Bayramı)"},
+    {"region": "TR", "year": 1448, "month": 7, "start": "2026-12-10", "source": "Diyanet İşleri Başkanlığı dini günler takvimi (Üç ayların başlangıcı, Regaip Kandili)"},
+    {"region": "TR", "year": 1448, "month": 8, "start": "2027-01-09", "source": "Diyanet İşleri Başkanlığı 2027 dini günler takvimi (Şaban başlangıcı)"},
+    {"region": "TR", "year": 1448, "month": 9, "start": "2027-02-08", "source": "Diyanet İşleri Başkanlığı 2027 dini günler takvimi (Ramazan başlangıcı)"},
+    {"region": "TR", "year": 1448, "month": 10, "start": "2027-03-09", "source": "Diyanet İşleri Başkanlığı 2027 dini günler takvimi (Ramazan Bayramı)"},
+    {"region": "TR", "year": 1448, "month": 12, "start": "2027-05-07", "source": "Diyanet İşleri Başkanlığı 2027 dini günler takvimi (Kurban Bayramı 16 Mayıs = 10 Zilhicce)"},
+    {"region": "TR", "year": 1449, "month": 1, "start": "2027-06-06", "source": "Diyanet İşleri Başkanlığı 2027 dini günler takvimi (Hicri yılbaşı)"}
+  ],
+  "prayer_rules": [
+    {"country": "TR", "method": "DIYANET", "note": "Türkiye için Diyanet İşleri Başkanlığı hesaplama yöntemi varsayılan olarak kullanılır."}
+  ],
+  "adhans": [
+    {
+      "title": "Ezan — Aaqib Azeez",
+      "reciter": "Aaqib Azeez",
+      "external_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Okuyan: Aaqib Azeez. Kaynak: Wikimedia Commons (yükleyen: Atcovi). Lisans: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+      "duration_sec": 87
+    }
+  ]
+}

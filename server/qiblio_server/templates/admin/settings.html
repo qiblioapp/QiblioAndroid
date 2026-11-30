@@ -1,0 +1,50 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Ayarlar{% endblock %}{% block heading %}Uygulama ayarları{% endblock %}
+{% block content %}
+<div class="grid2">
+<section class="card"><h2>Özellikler</h2>
+  <p class="muted small">İşareti kaldırılan özellik uygulamada gizlenir. Uygulamalar ayarları açılışta ve öne getirildiğinde (en fazla saatte bir) alır.</p>
+  <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="section" value="features">
+    {% for k, v in features.items() %}<label class="check"><input type="checkbox" name="feat_{{ k }}" value="1" {{ 'checked' if v }}> {{ feature_labels.get(k, k) }}</label>{% endfor %}
+    <button class="btn primary" type="submit">Kaydet</button></form>
+</section>
+<section class="card"><h2>Premium</h2>
+  <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="section" value="premium">
+    <label class="check"><input type="checkbox" name="premium_enabled" value="1" {{ 'checked' if premium_enabled }}> Premium satışını aç {% if not cfg.play_configured %}<span class="warn">(Google Play doğrulaması yapılandırılmadan uygulamada açılmaz)</span>{% endif %}</label>
+    <label class="field"><span>Ürünler (her satıra: ürün kimliği | süre)</span><textarea name="products" rows="3">{% for p in products %}{{ p.id }} | {{ p.period }}
+{% endfor %}</textarea><small class="help">Kimlikler Google Play Console'daki abonelik kimlikleriyle aynı olmalı.</small></label>
+    <p>Premium gerektiren özellikler:</p>
+    {% for k, v in premium_feature_labels.items() %}<label class="check"><input type="checkbox" name="pf_{{ k }}" value="1" {{ 'checked' if k in premium_features }}> {{ v }}</label>{% endfor %}
+    <button class="btn primary" type="submit">Kaydet</button></form>
+</section>
+<section class="card"><h2>Zekât ve fitre</h2>
+  <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="section" value="zakat">
+    <div class="row2"><label class="field"><span>Altın nisabı (gram)</span><input name="nisab_gold_grams" value="{{ zakat.nisab_gold_grams }}" required></label>
+      <label class="field"><span>Gümüş nisabı (gram)</span><input name="nisab_silver_grams" value="{{ zakat.nisab_silver_grams }}" required></label></div>
+    <label class="field"><span>Varsayılan nisap ölçüsü</span><select name="basis"><option value="gold" {{ 'selected' if zakat.basis == 'gold' }}>Altın</option><option value="silver" {{ 'selected' if zakat.basis == 'silver' }}>Gümüş</option></select></label>
+    <label class="field"><span>Kaynak</span><input name="zakat_source" value="{{ zakat.source }}" required></label>
+    <hr><p>Fitre tutarı (her yıl ilan edilen tutar; boş bırakılırsa uygulama kullanıcıdan tutarı girmesini ister):</p>
+    <div class="row3"><label class="field"><span>Yıl</span><input name="fitre_year" value="{{ fitre.year or '' }}"></label>
+      <label class="field"><span>Kişi başı tutar</span><input name="fitre_amount" value="{{ fitre.amount or '' }}"></label>
+      <label class="field"><span>Para birimi</span><input name="fitre_currency" value="{{ fitre.currency or 'TRY' }}" maxlength="3"></label></div>
+    <label class="field"><span>Kaynak</span><input name="fitre_source" value="{{ fitre.source or '' }}" placeholder="ör. Diyanet İşleri Başkanlığı, 2027 fitre açıklaması"></label>
+    <label class="field"><span>Not</span><input name="fitre_note" value="{{ fitre.note or '' }}"></label>
+    <button class="btn primary" type="submit">Kaydet</button></form>
+</section>
+<section class="card"><h2>Bakım duyurusu</h2>
+  <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="section" value="maintenance">
+    <label class="check"><input type="checkbox" name="active" value="1" {{ 'checked' if maintenance.active }}> Uygulamada bakım uyarısı göster</label>
+    <label class="field"><span>Mesaj</span><input name="message" value="{{ maintenance.message or '' }}" maxlength="500"></label>
+    <button class="btn primary" type="submit">Kaydet</button></form>
+  <h2>Yayın akışı</h2>
+  <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="section" value="workflow">
+    <label class="check"><input type="checkbox" name="four_eyes" value="1" {{ 'checked' if four_eyes }}> Dört göz ilkesi: içeriği son düzenleyen kişi kendi değişikliğini onaylayamaz</label>
+    <label class="check"><input type="checkbox" name="allow_direct_publish" value="1" {{ 'checked' if allow_direct_publish }}> Taslakların incelemeye gönderilmeden doğrudan yayınlanmasına izin ver (önerilmez)</label>
+    <button class="btn primary" type="submit">Kaydet</button></form>
+  <h2>Güvenlik</h2>
+  <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="section" value="security">
+    <label class="check"><input type="checkbox" name="require_2fa" value="1" {{ 'checked' if require_2fa }}> Tüm yöneticiler için iki adımlı doğrulamayı zorunlu tut</label>
+    <button class="btn primary" type="submit">Kaydet</button></form>
+</section>
+</div>
+{% endblock %}

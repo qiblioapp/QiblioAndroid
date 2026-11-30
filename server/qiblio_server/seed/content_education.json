@@ -1,0 +1,1280 @@
+[
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "İmanın esasları",
+  "data": {
+   "category": "ilmihal",
+   "order": 1,
+   "summary": "İnanılması gereken altı temel esas.",
+   "body": "İman; Allah'a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe ve kadere, hayrın ve şerrin Allah'ın takdiriyle olduğuna inanmaktır.\n\nBu esaslar Kur'an'da ve Cibrîl hadisi olarak bilinen rivayette bildirilmiştir. İman kalple tasdik etmek ve bunu dille ikrar etmektir.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "2:285",
+    "4:136"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:285",
+    "url": "https://quran.com/2/285",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:136",
+    "url": "https://quran.com/4/136",
+    "note": ""
+   },
+   {
+    "title": "Müslim, Îmân, 1",
+    "url": "",
+    "note": "Cibrîl hadisi"
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-01"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "İslam'ın şartları",
+  "data": {
+   "category": "ilmihal",
+   "order": 2,
+   "summary": "İslam'ın üzerine kurulduğu beş esas.",
+   "body": "İslam beş esas üzerine kurulmuştur: Allah'tan başka ilah olmadığına ve Hz. Muhammed'in O'nun kulu ve elçisi olduğuna şahitlik etmek, namaz kılmak, zekât vermek, Ramazan orucunu tutmak ve gücü yetenin haccetmesi.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "3:97",
+    "2:183"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Âl-i İmrân 3:97",
+    "url": "https://quran.com/3/97",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:183",
+    "url": "https://quran.com/2/183",
+    "note": ""
+   },
+   {
+    "title": "Buhârî, Îmân, 1",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "Müslim, Îmân, 19-22",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-02"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Abdest",
+  "data": {
+   "category": "ilmihal",
+   "order": 3,
+   "summary": "Namaz ve bazı ibadetler için gerekli temizlik.",
+   "body": "Abdest, namaz kılmak, Kâbe'yi tavaf etmek ve Kur'an'a (mushafa) dokunmak için gereken temizliktir. Abdestin farzları Mâide sûresinin 6. ayetinde bildirilmiştir.\n\nHanefî mezhebine göre abdestin farzı dörttür: yüzü yıkamak, kolları dirseklerle birlikte yıkamak, başın dörtte birini meshetmek ve ayakları topuklarla birlikte yıkamak.\n\nAbdesti bozan başlıca durumlar: tuvalet ihtiyacını gidermek, yel çıkması, vücuttan kan veya irin çıkıp akması (Hanefî), uyumak ve bayılmak.",
+   "madhhab_note": "Şâfiî mezhebinde niyet ve organları sırasıyla yıkamak (tertip) de farzdır; başın bir kısmını meshetmek yeterlidir. Mâlikî mezhebinde niyet, organları ovmak (delk), ara vermeden yıkamak (muvâlât) ve başın tamamını meshetmek farzdır. Hanbelî mezhebinde tertip, muvâlât ve başın tamamını meshetmek farzdır; ağız ve burna su vermek yüzü yıkamaya dahildir. Kan akmasının abdesti bozması Hanefî görüşüdür; Şâfiî ve Mâlikî mezheplerinde bozmaz.",
+   "steps": [],
+   "quran_refs": [
+    "5:6"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Mâide 5:6",
+    "url": "https://quran.com/5/6",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-03"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Gusül",
+  "data": {
+   "category": "ilmihal",
+   "order": 4,
+   "summary": "Boy abdesti: bütün bedenin yıkanması.",
+   "body": "Gusül (boy abdesti), cünüplük, hayız ve nifas hallerinden sonra namaz kılabilmek için gereken temizliktir.\n\nHanefî mezhebine göre guslün farzı üçtür: ağza su vermek, burna su vermek ve bütün bedeni kuru yer kalmayacak şekilde yıkamak.",
+   "madhhab_note": "Şâfiî ve Mâlikî mezheplerinde niyet ve bütün bedeni yıkamak farzdır; ağza ve burna su vermek sünnettir. Mâlikî mezhebinde ayrıca bedeni ovmak ve ara vermeden yıkamak farzdır. Hanbelî mezhebinde ağza ve burna su vermek, Hanefîlerde olduğu gibi farzdır.",
+   "steps": [],
+   "quran_refs": [
+    "5:6",
+    "4:43"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Mâide 5:6",
+    "url": "https://quran.com/5/6",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:43",
+    "url": "https://quran.com/4/43",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-04"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Teyemmüm",
+  "data": {
+   "category": "ilmihal",
+   "order": 5,
+   "summary": "Su bulunmadığında veya kullanılamadığında yapılan temizlik.",
+   "body": "Su bulunmadığında ya da suyun kullanılması hastalık gibi bir sebeple zarar verecekse abdest veya gusül yerine teyemmüm yapılır.\n\nHanefî mezhebine göre teyemmümün farzları niyet ve iki darbedir: elleri temiz toprağa vurup yüzü, tekrar vurup kolları dirseklerle birlikte meshetmek.",
+   "madhhab_note": "Hanefî ve Şâfiîlere göre kollar dirseklerle birlikte meshedilir. Mâlikî ve Hanbelîlere göre farz olan, kolların bileklere kadar meshedilmesidir; Hanbelîlerde tek darbe yeterlidir.",
+   "steps": [],
+   "quran_refs": [
+    "4:43",
+    "5:6"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:43",
+    "url": "https://quran.com/4/43",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Mâide 5:6",
+    "url": "https://quran.com/5/6",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-05"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Namaz",
+  "data": {
+   "category": "ilmihal",
+   "order": 6,
+   "summary": "Günde beş vakit kılınan farz ibadet.",
+   "body": "Namaz, ergenlik çağına girmiş ve akıllı her Müslümana günde beş vakit farzdır. Kur'an namazın vakitleri belirlenmiş bir farz olduğunu bildirir.\n\nVakitler ve Hanefî mezhebine göre rekâtlar:\n- Sabah: 2 sünnet, 2 farz\n- Öğle: 4 sünnet, 4 farz, 2 son sünnet\n- İkindi: 4 sünnet, 4 farz\n- Akşam: 3 farz, 2 sünnet\n- Yatsı: 4 sünnet, 4 farz, 2 son sünnet, 3 vitir\n\nNamazın şartları: hadesten ve necasetten taharet, setr-i avret, kıbleye yönelmek, vakit ve niyet. Rükünleri: iftitah tekbiri, kıyam, kıraat, rükû, secde ve son oturuş.",
+   "madhhab_note": "Vitir namazı Hanefî mezhebinde vaciptir; Şâfiî, Mâlikî ve Hanbelî mezheplerinde müekked sünnettir. Namazın şart ve rükünlerinin sayılmasında mezhepler arasında farklılıklar vardır.",
+   "steps": [],
+   "quran_refs": [
+    "4:103",
+    "2:238"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:103",
+    "url": "https://quran.com/4/103",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:238",
+    "url": "https://quran.com/2/238",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-06"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Oruç",
+  "data": {
+   "category": "ilmihal",
+   "order": 7,
+   "summary": "Ramazan ayında tutulan farz ibadet.",
+   "body": "Ramazan orucu, Kur'an'da farz kılınmıştır. Oruç, niyet ederek tan yerinin ağarmasından (imsak) güneşin batışına kadar yemekten, içmekten ve cinsel ilişkiden uzak durmaktır.\n\nHasta ve yolcu olanlar oruçlarını sonra kaza edebilir. Unutarak yiyip içmek orucu bozmaz.",
+   "madhhab_note": "Ramazan orucunu kasten yiyip içerek bozmanın kefaret gerektirdiği Hanefî ve Mâlikî görüşüdür; Şâfiî ve Hanbelî mezheplerinde kefaret yalnızca cinsel ilişkiyle bozmada gerekir. Ramazan orucu için niyetin her gece yapılması Şâfiî ve Hanbelî mezheplerinde şarttır; Mâlikîlerde ay başında tek niyet yeterlidir.",
+   "steps": [],
+   "quran_refs": [
+    "2:183"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:183-187",
+    "url": "https://quran.com/2/183-187",
+    "note": ""
+   },
+   {
+    "title": "Buhârî, Savm, 26",
+    "url": "",
+    "note": "Unutarak yiyip içen orucunu tamamlar."
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-07"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Zekât",
+  "data": {
+   "category": "ilmihal",
+   "order": 8,
+   "summary": "Nisap miktarı mala sahip olanın yılda bir verdiği malî ibadet.",
+   "body": "Temel ihtiyaçları ve borçları dışında nisap miktarı mala sahip olan ve üzerinden bir kamerî yıl geçen Müslüman, malının kırkta birini (yüzde 2,5) zekât olarak verir.\n\nDiyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu altının nisabını 80,18 gram, gümüşün nisabını 561 gram olarak esas alır. Zekât, Tevbe sûresinin 60. ayetinde sayılan sekiz sınıfa verilir; kişi kendi anne babasına, çocuklarına ve eşine zekât veremez.\n\nFitre (fıtır sadakası), Ramazan bayramından önce verilmesi gereken bir sadakadır; miktarı her yıl ilan edilir.",
+   "madhhab_note": "Altın ve gümüşün nisabı tamamlamak için birbirine eklenmesi Hanefî görüşüdür; Şâfiî ve Hanbelîler aksi görüştedir. Fıtır sadakası Hanefî mezhebinde nisap miktarı mala sahip olana vaciptir; diğer mezheplerde bayram günü kendisinin ve bakmakla yükümlü olduklarının ihtiyacından fazlasına sahip olana gerekir.",
+   "steps": [],
+   "quran_refs": [
+    "9:60",
+    "2:43"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Tevbe 9:60",
+    "url": "https://quran.com/9/60",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:43",
+    "url": "https://quran.com/2/43",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-08"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Hac",
+  "data": {
+   "category": "ilmihal",
+   "order": 9,
+   "summary": "Gücü yetenin ömründe bir kez yapması farz olan ibadet.",
+   "body": "Hac, sağlık ve maddi gücü yerinde olan Müslümanın ömründe bir defa yapması farz olan ibadettir. Belirli günlerde ihrama girerek Arafat'ta vakfe yapmak ve Kâbe'yi tavaf etmekten oluşur.\n\nHanefî mezhebine göre haccın farzları ihram (şart), Arafat vakfesi ve ziyaret tavafıdır.",
+   "madhhab_note": "Haccın rükünlerinin sayısında mezhepler farklı görüştedir. Örneğin Safa ile Merve arasında sa'y Hanefî mezhebinde vacip, Şâfiî, Mâlikî ve Hanbelî mezheplerinde rükündür.",
+   "steps": [],
+   "quran_refs": [
+    "3:97",
+    "2:196",
+    "22:27"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Âl-i İmrân 3:97",
+    "url": "https://quran.com/3/97",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:196-203",
+    "url": "https://quran.com/2/196-203",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Hac 22:27",
+    "url": "https://quran.com/22/27",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-09"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Helal ve haram",
+  "data": {
+   "category": "ilmihal",
+   "order": 10,
+   "summary": "Dinin izin verdiği ve yasakladığı şeyler.",
+   "body": "Helal ve haramı belirleme yetkisi Allah'a aittir; Kur'an kendi arzusuna göre \"bu helal, bu haram\" demeyi yasaklar.\n\nKur'an'da haram kılınanlar arasında leş, kan, domuz eti ve Allah'tan başkası adına kesilen hayvanlar, içki, kumar ve faiz sayılır. Helal de haram da açıktır; aralarında şüpheli şeyler vardır ve bunlardan sakınan dinini korumuş olur.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "16:116",
+    "5:3",
+    "5:90",
+    "2:275"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Nahl 16:116",
+    "url": "https://quran.com/16/116",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Mâide 5:3",
+    "url": "https://quran.com/5/3",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Mâide 5:90",
+    "url": "https://quran.com/5/90",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:275",
+    "url": "https://quran.com/2/275",
+    "note": ""
+   },
+   {
+    "title": "Buhârî, Îmân, 39",
+    "url": "",
+    "note": "\"Helal de açıktır, haram da açıktır\" hadisi"
+   },
+   {
+    "title": "Müslim, Müsâkât, 107",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-10"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Günlük hayatta din",
+  "data": {
+   "category": "ilmihal",
+   "order": 11,
+   "summary": "Gündelik davranışlarda İslam ahlakı.",
+   "body": "- Selam vermek ve selamı almak\n- Yemeğe besmeleyle başlamak ve sağ elle yemek\n- Temizliğe özen göstermek\n- Anne babaya iyilik etmek ve onlara \"öf\" bile dememek\n- Komşu hakkını gözetmek, emanete riayet etmek ve doğru sözlü olmak",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "17:23",
+    "4:86",
+    "4:58"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, İsrâ 17:23-24",
+    "url": "https://quran.com/17/23-24",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:86",
+    "url": "https://quran.com/4/86",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:58",
+    "url": "https://quran.com/4/58",
+    "note": ""
+   },
+   {
+    "title": "Buhârî, Et'ime, 2",
+    "url": "",
+    "note": "Besmele ve sağ elle yeme"
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ilmihal-11"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Abdest nasıl alınır?",
+  "data": {
+   "category": "guides",
+   "order": 1,
+   "summary": "Hanefî mezhebine göre abdestin adım adım alınışı.",
+   "body": "Aşağıdaki adımlar Hanefî mezhebine göre abdestin sünnetlere uygun alınışını gösterir. Farz olan kısımlar: yüzü, kolları dirseklerle yıkamak, başın dörtte birini meshetmek ve ayakları topuklarla yıkamak.",
+   "madhhab_note": "Diğer mezheplerdeki farklılıklar için İlmihal → Abdest bölümüne bakın.",
+   "steps": [
+    {
+     "title": "Niyet ve besmele",
+     "text": "Abdest almaya niyet edilir ve besmele çekilir."
+    },
+    {
+     "title": "Elleri yıkamak",
+     "text": "Eller bileklere kadar üç kez yıkanır."
+    },
+    {
+     "title": "Ağza su vermek",
+     "text": "Sağ elle ağza üç kez su verilir ve çalkalanır."
+    },
+    {
+     "title": "Burna su vermek",
+     "text": "Sağ elle burna üç kez su çekilir, sol elle temizlenir."
+    },
+    {
+     "title": "Yüzü yıkamak (farz)",
+     "text": "Alnın saç bitiminden çene altına ve iki kulak yumuşağına kadar yüz üç kez yıkanır."
+    },
+    {
+     "title": "Kolları yıkamak (farz)",
+     "text": "Önce sağ, sonra sol kol dirseklerle birlikte üç kez yıkanır."
+    },
+    {
+     "title": "Başı meshetmek (farz)",
+     "text": "Islak elle başın en az dörtte biri meshedilir."
+    },
+    {
+     "title": "Kulakları ve boynu meshetmek",
+     "text": "Kulaklar ve boyun ıslak elle meshedilir."
+    },
+    {
+     "title": "Ayakları yıkamak (farz)",
+     "text": "Önce sağ, sonra sol ayak topuklarla birlikte, parmak araları da ovularak üç kez yıkanır."
+    }
+   ],
+   "quran_refs": [
+    "5:6"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Mâide 5:6",
+    "url": "https://quran.com/5/6",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "guide-wudu"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Namaz nasıl kılınır? (Sabah namazının farzı)",
+  "data": {
+   "category": "guides",
+   "order": 2,
+   "summary": "Hanefî mezhebine göre iki rekâtlık bir namazın kılınışı.",
+   "body": "Aşağıdaki adımlar Hanefî mezhebine göre iki rekâtlık sabah namazının farzının kılınışını gösterir. Abdestli olmak, kıbleye yönelmek ve vaktin girmiş olması gerekir.",
+   "madhhab_note": "Mezheplere göre bazı hareketlerde (ellerin bağlanacağı yer, Fâtiha'dan sonra âmin denmesi vb.) farklılıklar vardır.",
+   "steps": [
+    {
+     "title": "Niyet",
+     "text": "\"Niyet ettim Allah rızası için bugünkü sabah namazının farzını kılmaya\" diye niyet edilir."
+    },
+    {
+     "title": "İftitah tekbiri",
+     "text": "Eller kulak hizasına kaldırılarak \"Allâhu ekber\" denir ve eller bağlanır."
+    },
+    {
+     "title": "Kıyam ve kıraat",
+     "text": "Sübhâneke, Eûzü-besmele, Fâtiha ve bir sûre (ör. İhlâs) okunur."
+    },
+    {
+     "title": "Rükû",
+     "text": "\"Allâhu ekber\" diyerek eğilinir; üç kez \"Sübhâne rabbiye'l-azîm\" denir."
+    },
+    {
+     "title": "Doğrulma",
+     "text": "\"Semiallâhu limen hamideh\" diyerek doğrulunur, \"Rabbenâ leke'l-hamd\" denir."
+    },
+    {
+     "title": "İki secde",
+     "text": "Secdede üç kez \"Sübhâne rabbiye'l-a'lâ\" denir; kısa bir oturuştan sonra ikinci secde yapılır."
+    },
+    {
+     "title": "İkinci rekât",
+     "text": "Ayağa kalkılır; besmele, Fâtiha ve bir sûre okunur, rükû ve iki secde yapılır."
+    },
+    {
+     "title": "Son oturuş",
+     "text": "Tahiyyât, Allâhümme salli, Allâhümme bârik ve Rabbenâ duaları okunur."
+    },
+    {
+     "title": "Selam",
+     "text": "Önce sağa sonra sola \"Esselâmü aleyküm ve rahmetullâh\" diyerek selam verilir."
+    }
+   ],
+   "quran_refs": [
+    "4:103",
+    "1:1",
+    "112:1"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:103",
+    "url": "https://quran.com/4/103",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Fâtiha 1:1-7",
+    "url": "https://quran.com/1/1-7",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, İhlâs 112:1-4",
+    "url": "https://quran.com/112/1-4",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "guide-prayer"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Tevhid",
+  "data": {
+   "category": "concepts",
+   "order": 1,
+   "summary": "Allah'ın birliğine inanmak.",
+   "body": "Tevhid, Allah'ın zatında, sıfatlarında ve fiillerinde bir ve eşsiz olduğuna inanmak ve yalnızca O'na kulluk etmektir. İhlâs sûresi tevhidin özlü ifadesidir.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "112:1",
+    "2:163"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, İhlâs 112:1-4",
+    "url": "https://quran.com/112/1-4",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:163",
+    "url": "https://quran.com/2/163",
+    "note": ""
+   },
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Tevhid\" maddesi",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "concept-01"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "İhlas",
+  "data": {
+   "category": "concepts",
+   "order": 2,
+   "summary": "İbadeti yalnızca Allah rızası için yapmak.",
+   "body": "İhlas, ibadet ve iyilikleri gösterişten uzak, yalnızca Allah rızası için yapmaktır. Kur'an dinin yalnızca Allah'a has kılınarak O'na kulluk edilmesini emreder.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "98:5",
+    "39:2"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Beyyine 98:5",
+    "url": "https://quran.com/98/5",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Zümer 39:2-3",
+    "url": "https://quran.com/39/2-3",
+    "note": ""
+   },
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"İhlas\" maddesi",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "concept-02"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Takva",
+  "data": {
+   "category": "concepts",
+   "order": 3,
+   "summary": "Allah'a saygıyla kötülüklerden sakınmak.",
+   "body": "Takva, Allah'a karşı sorumluluk bilinciyle emirlerine uymak ve yasaklarından sakınmaktır. Kur'an, Allah katında en değerli olanın takvaca en ileride olan olduğunu bildirir.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "49:13",
+    "2:197"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Hucurât 49:13",
+    "url": "https://quran.com/49/13",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:197",
+    "url": "https://quran.com/2/197",
+    "note": ""
+   },
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Takva\" maddesi",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "concept-03"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Tevekkül",
+  "data": {
+   "category": "concepts",
+   "order": 4,
+   "summary": "Gereken çabayı gösterip sonucu Allah'a bırakmak.",
+   "body": "Tevekkül, elden gelen çabayı gösterdikten sonra sonucu Allah'a bırakmak ve O'na güvenmektir. Tevekkül çalışmayı terk etmek anlamına gelmez.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "3:159",
+    "65:3"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Âl-i İmrân 3:159",
+    "url": "https://quran.com/3/159",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Talâk 65:3",
+    "url": "https://quran.com/65/3",
+    "note": ""
+   },
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Tevekkül\" maddesi",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "concept-04"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Sünnet",
+  "data": {
+   "category": "concepts",
+   "order": 5,
+   "summary": "Hz. Peygamber'in söz, fiil ve onayları.",
+   "body": "Sünnet, Hz. Peygamber'in sözleri, davranışları ve onayladığı uygulamalardır. Kur'an, Hz. Peygamber'e itaati Allah'a itaat olarak tanımlar ve onu güzel bir örnek olarak gösterir.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "4:80",
+    "33:21"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:80",
+    "url": "https://quran.com/4/80",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Ahzâb 33:21",
+    "url": "https://quran.com/33/21",
+    "note": ""
+   },
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Sünnet\" maddesi",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "concept-05"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "İbadet",
+  "data": {
+   "category": "concepts",
+   "order": 6,
+   "summary": "Allah'a kulluk bilinciyle yapılan her şey.",
+   "body": "İbadet, Allah'a saygı ve sevgiyle O'nun rızasına uygun olarak yapılan her türlü davranıştır. Kur'an, insanın ve cinlerin yalnızca Allah'a kulluk için yaratıldığını bildirir.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "51:56",
+    "2:21"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Zâriyât 51:56",
+    "url": "https://quran.com/51/56",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:21",
+    "url": "https://quran.com/2/21",
+    "note": ""
+   },
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"İbadet\" maddesi",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "concept-06"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Doğruluk",
+  "data": {
+   "category": "ahlak",
+   "order": 1,
+   "summary": "Sözde ve davranışta dürüst olmak.",
+   "body": "Doğruluk, sözün ve davranışın gerçeğe uygun olmasıdır. Kur'an müminlere Allah'a karşı gelmekten sakınmalarını ve doğrularla beraber olmalarını emreder.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "9:119",
+    "33:70"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Tevbe 9:119",
+    "url": "https://quran.com/9/119",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Ahzâb 33:70",
+    "url": "https://quran.com/33/70",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ahlak-01"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Emanete riayet",
+  "data": {
+   "category": "ahlak",
+   "order": 2,
+   "summary": "Emaneti ehline vermek ve korumak.",
+   "body": "Emanete riayet; kendisine bırakılan malı, sırrı ve görevi korumaktır. Kur'an emanetlerin ehline verilmesini ve insanlar arasında adaletle hükmedilmesini emreder.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "4:58",
+    "23:8"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:58",
+    "url": "https://quran.com/4/58",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Mü'minûn 23:8",
+    "url": "https://quran.com/23/8",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ahlak-02"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Anne babaya iyilik",
+  "data": {
+   "category": "ahlak",
+   "order": 3,
+   "summary": "Anne ve babaya saygı, şefkat ve iyilik.",
+   "body": "Kur'an, Allah'a kulluğun hemen ardından anne babaya iyiliği emreder; onlara \"öf\" bile denmemesini, güzel söz söylenmesini ve onlar için dua edilmesini öğütler.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "17:23",
+    "31:14"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, İsrâ 17:23-24",
+    "url": "https://quran.com/17/23-24",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Lokmân 31:14",
+    "url": "https://quran.com/31/14",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "ahlak-03"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Hz. Ebû Bekir",
+  "data": {
+   "category": "sahabe",
+   "order": 1,
+   "summary": "İlk halife (632-634).",
+   "body": "Hz. Peygamber'in en yakın dostu ve hicret arkadaşıdır. Hz. Peygamber'in vefatından sonra ilk halife seçildi; döneminde Kur'an sayfaları bir araya getirildi.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": []
+  },
+  "sources": [
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Ebû Bekir\" maddesi",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "İbn Sa'd, et-Tabakâtü'l-kübrâ",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "sahabe-01"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Hz. Ömer",
+  "data": {
+   "category": "sahabe",
+   "order": 2,
+   "summary": "İkinci halife (634-644).",
+   "body": "Adaletiyle tanınan Hz. Ömer döneminde İslam devleti genişledi, divan teşkilatı kuruldu ve hicret, Hicri takvimin başlangıcı olarak kabul edildi.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": []
+  },
+  "sources": [
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Ömer\" maddesi",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "İbn Sa'd, et-Tabakâtü'l-kübrâ",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "sahabe-02"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Hz. Osman",
+  "data": {
+   "category": "sahabe",
+   "order": 3,
+   "summary": "Üçüncü halife (644-656).",
+   "body": "Cömertliği ve hayâsıyla bilinen Hz. Osman döneminde Kur'an'ın çoğaltılan nüshaları İslam beldelerine gönderildi.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": []
+  },
+  "sources": [
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Osman\" maddesi",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "İbn Sa'd, et-Tabakâtü'l-kübrâ",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "sahabe-03"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Hz. Ali",
+  "data": {
+   "category": "sahabe",
+   "order": 4,
+   "summary": "Dördüncü halife (656-661).",
+   "body": "Hz. Peygamber'in amcasının oğlu ve damadıdır. Çocuk yaşta Müslüman oldu; ilmi ve cesaretiyle tanınır.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": []
+  },
+  "sources": [
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Ali\" maddesi",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "İbn Sa'd, et-Tabakâtü'l-kübrâ",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "sahabe-04"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Hulefâ-yi Râşidîn dönemi (632-661)",
+  "data": {
+   "category": "history",
+   "order": 1,
+   "summary": "Dört halife dönemi.",
+   "body": "Hz. Peygamber'in vefatından sonra sırasıyla Hz. Ebû Bekir (632-634), Hz. Ömer (634-644), Hz. Osman (644-656) ve Hz. Ali (656-661) halife oldu. Bu döneme \"Hulefâ-yi Râşidîn\" (doğru yolda olan halifeler) dönemi denir.\n\nBu dönemde Kur'an mushaf hâlinde bir araya getirildi ve çoğaltıldı; İslam, Arap Yarımadası dışına yayıldı.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": []
+  },
+  "sources": [
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Hulefâ-yi Râşidîn\" maddesi",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "history-01"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Emevîler ve Abbâsîler",
+  "data": {
+   "category": "history",
+   "order": 2,
+   "summary": "İlk iki büyük hilafet devleti.",
+   "body": "Emevîler (661-750) döneminde İslam toprakları Endülüs'ten Orta Asya'ya kadar genişledi. Abbâsîler (750-1258) döneminde Bağdat ilim ve kültür merkezi oldu; dört mezhebin imamları bu dönemlerde yaşadı. Abbâsî hilafeti 1258'de Moğolların Bağdat'ı almasıyla sona erdi.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": []
+  },
+  "sources": [
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Emevîler\" maddesi",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Abbâsîler\" maddesi",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "history-02"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Kılamadığım namazları ne yapmalıyım?",
+  "data": {
+   "category": "faq",
+   "order": 1,
+   "summary": "",
+   "body": "Vaktinde kılınamayan farz namazların kaza edilmesi gerekir. Kaza namazları belirli bir vakitle sınırlı değildir; ancak kerahat vakitlerinde kılınmaz. Uygulamadaki Kaza Takibi bölümünden borcunuzu takip edebilirsiniz.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "4:103"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:103",
+    "url": "https://quran.com/4/103",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "faq-01"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Yolculukta namaz nasıl kılınır?",
+  "data": {
+   "category": "faq",
+   "order": 2,
+   "summary": "",
+   "body": "Belirli bir mesafeden uzağa yolculuğa çıkan kişi (seferî), dört rekâtlı farz namazları iki rekât olarak kılar. Sabah ve akşam namazlarında değişiklik olmaz.",
+   "madhhab_note": "Hanefî mezhebinde seferîlik için yaklaşık 90 km mesafe (Diyanet uygulaması) ve gidilen yerde 15 günden az kalma niyeti esas alınır. Şâfiî, Mâlikî ve Hanbelî mezheplerinde bu süre dört gündür; ayrıca bu mezheplerde namazları kısaltmak bir ruhsat olarak görülür ve yolculukta iki namazı birleştirerek (cem) kılmak caizdir.",
+   "steps": [],
+   "quran_refs": [
+    "4:101"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:101",
+    "url": "https://quran.com/4/101",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "faq-02"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Oruçluyken unutarak yersem orucum bozulur mu?",
+  "data": {
+   "category": "faq",
+   "order": 3,
+   "summary": "",
+   "body": "Hayır. Unutarak yiyen veya içen kişinin orucu bozulmaz; hatırladığı anda bırakır ve orucunu tamamlar.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": []
+  },
+  "sources": [
+   {
+    "title": "Buhârî, Savm, 26",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "faq-03"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Zekât kimlere verilmez?",
+  "data": {
+   "category": "faq",
+   "order": 4,
+   "summary": "",
+   "body": "Kişi zekâtını kendi anne babasına, büyükanne ve büyükbabasına, çocuklarına ve torunlarına ve eşine veremez. Zekâtın verileceği sekiz sınıf Tevbe sûresinin 60. ayetinde bildirilmiştir.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "9:60"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Tevbe 9:60",
+    "url": "https://quran.com/9/60",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "faq-04"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Allah'ı tanıyalım",
+  "data": {
+   "category": "kids",
+   "order": 1,
+   "summary": "",
+   "body": "Allah bizi, gökleri, yeri ve her şeyi yaratandır. O birdir, eşi ve benzeri yoktur. Bizi çok sever ve bize sayısız nimet verir. Ona teşekkür etmek için \"Elhamdülillah\" deriz.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "112:1"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, İhlâs 112:1-4",
+    "url": "https://quran.com/112/1-4",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "kids-01"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Selamlaşalım",
+  "data": {
+   "category": "kids",
+   "order": 2,
+   "summary": "",
+   "body": "Birbirimizle karşılaştığımızda \"Esselâmü aleyküm\" deriz; bu, \"Allah'ın esenliği üzerinize olsun\" demektir. Bize selam verilince \"Ve aleyküm selam\" diye karşılık veririz.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "4:86"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Nisâ 4:86",
+    "url": "https://quran.com/4/86",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "kids-02"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Peygamberimizi tanıyalım",
+  "data": {
+   "category": "kids",
+   "order": 3,
+   "summary": "",
+   "body": "Peygamberimiz Hz. Muhammed, Mekke'de doğdu. Herkes ona güvenirdi; ona \"el-Emîn\" yani güvenilir derlerdi. Çocukları çok sever, onlara selam verirdi.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "33:21"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Ahzâb 33:21",
+    "url": "https://quran.com/33/21",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "kids-03"
+ },
+ {
+  "type": "article",
+  "lang": "tr",
+  "title": "Namaz nedir?",
+  "data": {
+   "category": "kids",
+   "order": 4,
+   "summary": "",
+   "body": "Namaz, Allah'a günde beş kez dua ettiğimiz, O'na teşekkür ettiğimiz ibadettir. Namazdan önce abdest alarak temizleniriz.",
+   "madhhab_note": null,
+   "steps": [],
+   "quran_refs": [
+    "2:238"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:238",
+    "url": "https://quran.com/2/238",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ],
+  "group": "kids-04"
+ }
+]

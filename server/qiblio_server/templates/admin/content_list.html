@@ -1,0 +1,24 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import badge, pager with context %}
+{% block title %}{{ ct.plural }}{% endblock %}{% block heading %}{{ ct.plural }}{% endblock %}
+{% block content %}
+<section class="card">
+  {% if ct.help %}<p class="muted">{{ ct.help }}</p>{% endif %}
+  <div class="toolbar">
+    {% if can('content.edit') %}<a class="btn primary" href="{{ url_for('admin.content_new', ctype=ct.key) }}">+ Yeni {{ ct.label | lower }}</a>{% endif %}
+    <form method="get" class="filters">
+      <select name="status"><option value="">Tüm durumlar</option>{% for k, v in STATUS_LABELS.items() %}<option value="{{ k }}" {{ 'selected' if status == k }}>{{ v }}</option>{% endfor %}</select>
+      <select name="lang"><option value="">Tüm diller</option>{% for l in languages %}<option value="{{ l.code }}" {{ 'selected' if lang == l.code }}>{{ l.native_name }}</option>{% endfor %}</select>
+      {% if categories %}<select name="category"><option value="">Tüm bölümler</option>{% for k, v in categories %}<option value="{{ k }}" {{ 'selected' if category == k }}>{{ v }}</option>{% endfor %}</select>{% endif %}
+      <input name="q" value="{{ q }}" placeholder="Ara">
+      <button class="btn" type="submit">Filtrele</button>
+    </form>
+  </div>
+  <p class="muted small">{{ total }} kayıt</p>
+  <table><tr><th>Başlık</th><th>Dil</th><th>Durum</th><th>Sürüm</th><th>Güncelleme</th></tr>
+  {% for r in rows %}<tr><td><a href="{{ url_for('admin.content_edit', ctype=ct.key, item_id=r.id) }}">{{ r.title }}</a>{% if r.machine_translation %} <span class="badge s-warn">makine çevirisi</span>{% endif %}{% if r.review_note and r.status == 'draft' %} <span class="badge s-warn">düzeltme istendi</span>{% endif %}</td>
+    <td>{{ r.lang }}</td><td>{{ badge(r.status, r.published_snapshot is not none) }}</td><td>{{ r.version }}</td><td>{{ fmt_ts(r.updated_at) }}</td></tr>
+  {% else %}<tr><td colspan="5" class="muted">Kayıt yok.</td></tr>{% endfor %}
+  </table>
+  {{ pager(page, pages) }}
+</section>
+{% endblock %}

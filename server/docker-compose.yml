@@ -1,0 +1,48 @@
+# Kurulum: kolay yol  ->  sudo bash kurulum.sh
+# Ayrıntılı adımlar   ->  docs/UYGULAMA_KURULUM_KILAVUZU.txt
+services:
+  # Yönetim paneli + uygulama API'si
+  server:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "127.0.0.1:8000:8000"   # Yalnızca sunucunun kendisinden erişilir (sağlık denetimi, kendi ters vekiliniz).
+    volumes:
+      - qiblio-data:/data
+      # Google Play hizmet hesabı anahtarı (isteğe bağlı). Dosyayı server/secrets/ içine koyun:
+      - ./secrets:/run/secrets/qiblio:ro
+    logging:            # bounded container logs (Docker keeps them forever by default)
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # HTTPS: .env içindeki QIBLIO_DOMAIN için sertifikayı otomatik alıp yenileyen Caddy.
+  # Kendi Nginx/Caddy kurulumunuzu kullanıyorsanız yalnızca sunucuyu başlatın:
+  #   docker compose up -d --build server
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      - server
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      QIBLIO_DOMAIN: ${QIBLIO_DOMAIN:-localhost}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    logging:            # bounded container logs (Docker keeps them forever by default)
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  qiblio-data:
+  caddy-data:
+  caddy-config:

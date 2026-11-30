@@ -1,0 +1,457 @@
+{
+ "version": 1,
+ "lang": "tr",
+ "lessons": [
+  {
+   "id": "ilm_iman",
+   "category": "ilmihal",
+   "order": 1,
+   "title": "İmanın Esasları",
+   "summary": "İmanın altı esası ve dayandığı ayet ile hadisler.",
+   "body": "İman, Hz. Muhammed'in Allah'tan getirdiği kesin olarak bilinen esasları kalp ile tasdik etmektir. Cibrîl hadisinde Hz. Peygamber imanı altı esasla açıklamıştır.\n\n## Altı esas\n- Allah'a iman\n- Meleklere iman\n- Kitaplara iman\n- Peygamberlere iman\n- Ahiret gününe iman\n- Kadere, hayır ve şerrin Allah'ın takdiriyle olduğuna iman\n\nKur'an bu esasların büyük kısmını birlikte sayar ve müminlerin \"O'nun peygamberlerinden hiçbiri arasında ayırım yapmayız\" dediğini bildirir (Bakara 2:285). Nisâ suresi 136. ayet de Allah'a, peygamberine, kitaplara, meleklere ve ahiret gününe imanı emreder.\n\n## Hatırlatma\nBu esaslar birbirinden ayrılmaz; birini inkâr eden imanın bütününü inkâr etmiş olur.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Müslim, Îmân 1 (Cibrîl hadisi)",
+     "note": ""
+    },
+    {
+     "title": "Kur'an-ı Kerim, Bakara 2:285; Nisâ 4:136",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": "İman esasları bölümü"
+    }
+   ],
+   "quran_refs": [
+    "2:285",
+    "4:136"
+   ]
+  },
+  {
+   "id": "ilm_islam",
+   "category": "ilmihal",
+   "order": 2,
+   "title": "İslam'ın Beş Temel Esası",
+   "summary": "Şehâdet, namaz, oruç, zekât ve hac.",
+   "body": "Hz. Peygamber, İslam'ın beş esas üzerine kurulduğunu bildirmiştir:\n\n- Allah'tan başka ilah olmadığına ve Muhammed'in O'nun elçisi olduğuna şahitlik etmek (kelime-i şehâdet)\n- Namazı dosdoğru kılmak\n- Zekâtı vermek\n- Haccetmek (gücü yetene)\n- Ramazan orucunu tutmak\n\n## Kısa açıklama\nŞehâdet imanın dil ile ikrarıdır. Namaz günde beş vakit farzdır. Zekât, nisap miktarı malı olanın yılda bir kez verdiği mali ibadettir. Oruç Ramazan ayında tutulur. Hac, yol ve sağlık imkânı bulan Müslümana ömründe bir kez farzdır (Âl-i İmrân 3:97).",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, no. 8",
+     "note": "\"İslam beş temel üzerine kurulmuştur\""
+    },
+    {
+     "title": "Kur'an-ı Kerim, Âl-i İmrân 3:97",
+     "note": "hac"
+    }
+   ],
+   "quran_refs": [
+    "3:97"
+   ]
+  },
+  {
+   "id": "ilm_abdest",
+   "category": "ilmihal",
+   "order": 3,
+   "title": "Abdest",
+   "summary": "Abdestin farzları, başlıca sünnetleri ve abdesti bozan durumlar (Hanefî).",
+   "body": "Abdest, namaz ve Kâbe'yi tavaf gibi ibadetler için gereken temizliktir. Farzları Mâide suresinin 6. ayetinde bildirilmiştir.\n\n## Farzları (Hanefî mezhebine göre dört)\n- Yüzü bir kere yıkamak\n- Kolları dirseklerle birlikte bir kere yıkamak\n- Başın dörtte birini meshetmek\n- Ayakları topuklarla birlikte bir kere yıkamak\n\n## Başlıca sünnetleri\n- Niyet etmek ve besmele ile başlamak\n- Önce elleri bileklere kadar yıkamak\n- Ağza ve burna su vermek, misvak kullanmak\n- Uzuvları üçer kez yıkamak, sıraya ve ara vermemeye dikkat etmek\n- Kulakları ve boynu meshetmek\n\n## Abdesti bozan başlıca durumlar (Hanefî)\n- Önden veya arkadan herhangi bir şeyin çıkması\n- Vücuttan kan, irin gibi bir akıntının çıkıp akması\n- Ağız dolusu kusmak\n- Bayılmak, sarhoş olmak, uyumak (yaslanarak veya uzanarak)\n- Rükû ve secdeli bir namazda sesli gülmek",
+   "madhhab": "Farzların sayısı ve abdesti bozan durumlar mezheplere göre farklılık gösterir. Örneğin Şâfiî mezhebinde niyet ve sıraya riayet farzdır; vücuttan kan çıkması abdesti bozmaz. Burada Hanefî mezhebi esas alınmıştır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, Mâide 5:6",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Abdest bölümü"
+    }
+   ],
+   "quran_refs": [
+    "5:6"
+   ]
+  },
+  {
+   "id": "ilm_gusul",
+   "category": "ilmihal",
+   "order": 4,
+   "title": "Gusül",
+   "summary": "Guslü gerektiren durumlar ve guslün farzları (Hanefî).",
+   "body": "Gusül, bütün bedeni yıkayarak yapılan temizliktir. Cünüplük hâlinde ve kadınlarda hayız ile nifasın sona ermesinde gusül farzdır.\n\n## Farzları (Hanefî mezhebine göre üç)\n- Ağza su vermek (mazmaza)\n- Burna su vermek (istinşak)\n- Bütün bedeni kuru yer kalmayacak şekilde yıkamak\n\n## Sünnete uygun gusül\nNiyet edilir, eller ve varsa bedendeki kir yıkanır, namaz abdesti gibi abdest alınır, sonra baştan ve sağ omuzdan başlanarak bütün beden üç kez yıkanır.",
+   "madhhab": "Şâfiî mezhebinde ağza ve burna su vermek sünnettir; farzlar niyet ve bütün bedeni yıkamaktır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, Mâide 5:6",
+     "note": "\"Eğer cünüp olursanız temizlenin\""
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Gusül bölümü"
+    }
+   ],
+   "quran_refs": [
+    "5:6"
+   ]
+  },
+  {
+   "id": "ilm_teyemmum",
+   "category": "ilmihal",
+   "order": 5,
+   "title": "Teyemmüm",
+   "summary": "Su bulunmadığında veya kullanılamadığında yapılan temizlik.",
+   "body": "Su bulunmadığında veya hastalık gibi bir sebeple kullanılamadığında, abdest ya da gusül yerine temiz toprakla teyemmüm yapılır (Nisâ 4:43; Mâide 5:6).\n\n## Nasıl yapılır? (Hanefî)\n- Teyemmüme niyet edilir.\n- Eller temiz toprağa veya toprak cinsinden bir şeye vurulup silkelenir ve yüz meshedilir.\n- Eller tekrar vurulup kollar dirseklerle birlikte meshedilir.\n\n## Bilinmesi gerekenler\nAbdesti bozan şeyler teyemmümü de bozar. Suyu kullanma imkânı doğunca teyemmüm sona erer.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, Nisâ 4:43; Mâide 5:6",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Teyemmüm bölümü"
+    }
+   ],
+   "quran_refs": [
+    "4:43",
+    "5:6"
+   ]
+  },
+  {
+   "id": "ilm_vakitler",
+   "category": "ilmihal",
+   "order": 6,
+   "title": "Beş Vakit Namaz ve Rekatları",
+   "summary": "Günlük namazların rekat sayıları (Hanefî).",
+   "body": "Namaz, belirli vakitlerde kılınması farz kılınmış bir ibadettir (Nisâ 4:103). Hanefî mezhebine göre günlük namazların rekatları şöyledir:\n\n## Rekat sayıları\n- Sabah: 2 rekat sünnet, 2 rekat farz\n- Öğle: 4 rekat ilk sünnet, 4 rekat farz, 2 rekat son sünnet\n- İkindi: 4 rekat sünnet (gayr-i müekked), 4 rekat farz\n- Akşam: 3 rekat farz, 2 rekat sünnet\n- Yatsı: 4 rekat ilk sünnet (gayr-i müekked), 4 rekat farz, 2 rekat son sünnet, 3 rekat vitir (vacip)\n\nCuma günü öğle namazının yerine cuma namazı kılınır; farzı iki rekattır.\n\n## Vakitler\nVakitler güneşin konumuna göre belirlenir: imsak (fecr-i sâdık), güneşin doğuşu, öğle, ikindi, akşam (güneşin batışı) ve yatsı. Uygulamadaki vakitler astronomik hesapla bulunur; resmî takvim için yerel din kurumunun vakitleri esas alınmalıdır.",
+   "madhhab": "Vitir namazı Hanefîlere göre vaciptir; diğer üç mezhepte sünnettir ve bir rekat olarak da kılınabilir.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, Nisâ 4:103",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Namaz bölümü"
+    }
+   ],
+   "quran_refs": [
+    "4:103"
+   ]
+  },
+  {
+   "id": "ilm_namaz_farz",
+   "category": "ilmihal",
+   "order": 7,
+   "title": "Namazın Farzları",
+   "summary": "Namazın dışındaki altı ve içindeki altı farz.",
+   "body": "Namazın on iki farzı vardır. Bunların altısı namazdan önce yerine getirilir (şartlar), altısı namazın içindedir (rükünler).\n\n## Namazın şartları\n- Hadesten tahâret: abdestli olmak, gerekiyorsa gusletmek\n- Necâsetten tahâret: beden, elbise ve namaz yerinin temiz olması\n- Setr-i avret: örtülmesi gereken yerleri örtmek\n- İstikbâl-i kıble: kıbleye yönelmek\n- Vakit: namazı vaktinde kılmak\n- Niyet: hangi namazın kılındığını kalben belirlemek\n\n## Namazın rükünleri\n- İftitah tekbiri\n- Kıyam: ayakta durmak\n- Kıraat: Kur'an'dan bir miktar okumak\n- Rükû\n- Secde\n- Ka'de-i ahîre: son oturuş",
+   "madhhab": "Hanefî mezhebinde iftitah tekbiri namazın şartı sayılır; yaygın Türkçe ilmihallerde sayımı kolaylaştırmak için rükünler arasında verilir.",
+   "sources": [
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Namazın farzları"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_oruc",
+   "category": "ilmihal",
+   "order": 8,
+   "title": "Ramazan Orucu",
+   "summary": "Orucun farziyeti, kimlerin tutmayabileceği ve temel kurallar.",
+   "body": "Ramazan orucu, ergenlik çağına girmiş, akıllı ve sağlıklı her Müslümana farzdır (Bakara 2:183-185). Oruç; imsak vaktinden güneş batıncaya kadar yemekten, içmekten ve cinsel ilişkiden, niyet ederek uzak durmaktır (Bakara 2:187).\n\n## Tutmayabilecekler\n- Hasta ve yolcu olanlar, tutamadıkları günleri daha sonra kaza ederler (Bakara 2:184-185).\n- Oruç tutmaya gücü yetmeyen yaşlılar ve iyileşme ümidi olmayan hastalar fidye verirler (Bakara 2:184).\n\n## Bilinmesi gerekenler\n- Unutarak yiyip içmek orucu bozmaz; kişi orucunu tamamlar.\n- Bilerek yemek ve içmek orucu bozar; kaza gerekir. Hangi durumlarda kefaret gerektiği konusunda ilmihal kitaplarına başvurulmalıdır.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, Bakara 2:183-187",
+     "note": ""
+    },
+    {
+     "title": "Buhârî, no. 1933",
+     "note": "unutarak yiyip içmek"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Oruç bölümü"
+    }
+   ],
+   "quran_refs": [
+    "2:183",
+    "2:184",
+    "2:185",
+    "2:187"
+   ]
+  },
+  {
+   "id": "ilm_zekat",
+   "category": "ilmihal",
+   "order": 9,
+   "title": "Zekât",
+   "summary": "Kimlere farz olduğu, oranı ve verileceği yerler.",
+   "body": "Zekât; Müslüman, akıllı, ergen ve hür olup temel ihtiyaçlarından ve borcundan fazla nisap miktarı mala sahip olan kişiye, bu mal üzerinden bir yıl geçince farz olan mali ibadettir.\n\n## Oran\nPara, altın, gümüş ve ticaret mallarında zekât kırkta birdir (%2,5).\n\n## Nisap\nDiyanet İşleri Başkanlığı altın nisabını 80,18 gram olarak esas alır. Güncel tutarı kendi ülkenizin yetkili din kurumundan öğrenin.\n\n## Verileceği yerler\nTevbe suresinin 60. ayeti sekiz sınıf sayar: fakirler, düşkünler, zekât toplama görevlileri, kalpleri İslam'a ısındırılacak olanlar, kölelikten kurtulmak isteyenler, borçlular, Allah yolundakiler ve yolda kalmışlar.\n\nUygulamadaki zekât hesaplayıcı yalnızca yaklaşık bir hesap sunar.",
+   "madhhab": "Nisap miktarının gram karşılığı ve bazı mallarda zekât gerekip gerekmediği konusunda mezhepler ve fetva kurumları arasında farklı görüşler vardır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, Tevbe 9:60",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Zekât bölümü"
+    }
+   ],
+   "quran_refs": [
+    "9:60"
+   ]
+  },
+  {
+   "id": "ilm_hac",
+   "category": "ilmihal",
+   "order": 10,
+   "title": "Hac ve Umre",
+   "summary": "Haccın farziyeti, farzları ve umrenin temel unsurları.",
+   "body": "Hac, gücü yeten Müslümana ömründe bir kez farzdır (Âl-i İmrân 3:97). Belirli günlerde (Zilhicce ayında) Arafat'ta vakfe yapmak ve Kâbe'yi tavaf etmektir.\n\n## Haccın farzları (Hanefî)\n- İhram\n- Arafat'ta vakfe (9 Zilhicce, arefe günü)\n- Ziyaret tavafı\n\n## Umre\nUmre yılın her zamanında yapılabilir. İhrama girmek, Kâbe'yi tavaf etmek, Safâ ile Merve arasında sa'y yapmak ve tıraş olarak ihramdan çıkmak umrenin temel unsurlarıdır.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, Âl-i İmrân 3:97; Bakara 2:196-203",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Hac ve umre bölümü"
+    }
+   ],
+   "quran_refs": [
+    "3:97",
+    "2:196"
+   ]
+  },
+  {
+   "id": "ilm_kurban",
+   "category": "ilmihal",
+   "order": 11,
+   "title": "Kurban",
+   "summary": "Kurbanın hükmü, zamanı ve hangi hayvanların kesilebileceği.",
+   "body": "Kurban, Kurban Bayramı günlerinde Allah'a yaklaşmak niyetiyle belirli şartlara sahip bir hayvanı kesmektir (Kevser 108:2; Hac 22:36-37).\n\n## Hükmü\nHanefî mezhebine göre, dinen zengin sayılan ve yolcu olmayan Müslümana kurban kesmek vaciptir.\n\n## Zamanı\nBayramın ilk günü bayram namazından sonra başlar, üçüncü günün akşamına kadar devam eder.\n\n## Hayvanlar\n- Koyun ve keçi: bir yaşını doldurmuş olmalı (koyunda irice ise altı aylık da yeterlidir); bir kişi adına kesilir.\n- Sığır ve manda: iki yaşını doldurmuş olmalı; yedi kişiye kadar ortak kesilebilir.\n- Deve: beş yaşını doldurmuş olmalı; yedi kişiye kadar ortak kesilebilir.",
+   "madhhab": "Şâfiî, Mâlikî ve Hanbelî mezheplerinde kurban müekked sünnettir; kesim süresi Şâfiîlerde dört gündür.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, Kevser 108:2; Hac 22:36-37",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Kurban bölümü"
+    }
+   ],
+   "quran_refs": [
+    "108:2",
+    "22:36"
+   ]
+  },
+  {
+   "id": "gui_sabah",
+   "category": "guides",
+   "order": 1,
+   "title": "Sabah Namazının Farzı Nasıl Kılınır? (Hanefî)",
+   "summary": "İki rekatlı bir farz namazın adım adım kılınışı.",
+   "body": "Aşağıda iki rekatlı sabah namazının farzının tek başına kılınışı özetlenmiştir. Okunacak duaların metni için uygulamadaki Dualar bölümüne ve ilmihal kitaplarına bakınız.\n\n## Birinci rekat\n- Kıbleye dönülür, kılınacak namaza niyet edilir.\n- \"Allâhü ekber\" diyerek iftitah tekbiri alınır, eller bağlanır.\n- Sübhâneke okunur, ardından eûzü-besmele çekilir, Fâtiha ve bir miktar Kur'an (zamm-ı sûre) okunur.\n- Rükûa gidilir, üç kez \"Sübhâne rabbiye'l-azîm\" denir.\n- \"Semiallâhu limen hamideh\" diyerek doğrulur, \"Rabbenâ leke'l-hamd\" denir.\n- Secdeye gidilir, üç kez \"Sübhâne rabbiye'l-a'lâ\" denir; kısa bir oturuştan sonra ikinci secde yapılır.\n\n## İkinci rekat\n- Ayağa kalkılır, besmele, Fâtiha ve zamm-ı sûre okunur; rükû ve secdeler birinci rekattaki gibi yapılır.\n- Son oturuşta Tahiyyât, Salli-Bârik ve Rabbenâ duaları okunur.\n- Önce sağa, sonra sola \"Esselâmü aleyküm ve rahmetullah\" diyerek selam verilir.",
+   "madhhab": "Ellerin bağlanacağı yer, Fâtiha'dan önce besmelenin sesli okunması gibi ayrıntılarda mezhepler farklıdır; burada Hanefî uygulaması anlatılmıştır.",
+   "sources": [
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Namazın kılınışı"
+    },
+    {
+     "title": "Buhârî, no. 757",
+     "note": "namazı rükünlerine uyarak kılma (\"Kalk ve namaz kıl\" hadisi)"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_mekke",
+   "category": "siyer",
+   "order": 1,
+   "title": "Hz. Muhammed: Mekke Dönemi",
+   "summary": "Doğumundan hicrete kadar geçen dönemin ana olayları.",
+   "body": "## Doğumu ve gençliği\nHz. Muhammed, yaygın kabule göre 571 yılında Mekke'de doğdu. Babası Abdullah o doğmadan, annesi Âmine altı yaşındayken vefat etti. Önce dedesi Abdülmuttalib, sonra amcası Ebû Tâlib onu himaye etti. Dürüstlüğü sebebiyle \"el-Emîn\" (güvenilir) diye anıldı. Yirmi beş yaşında Hz. Hatice ile evlendi.\n\n## Peygamberlik\nKırk yaşında (610) Hira mağarasında ilk vahiy geldi; ilk inen ayetler Alak suresinin başıdır. İlk iman edenler arasında Hz. Hatice, Hz. Ebû Bekir, Hz. Ali ve Zeyd b. Hârise vardır.\n\n## Zorluklar ve hicret\nDavet açıktan yapılmaya başlanınca Müslümanlar baskıya uğradı; bir kısmı Habeşistan'a hicret etti. Medineli Müslümanlarla Akabe'de yapılan biatlardan sonra Hz. Peygamber, Hz. Ebû Bekir ile birlikte 622 yılında Medine'ye hicret etti.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, no. 3 (ilk vahiy), no. 3905 (hicret)",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İslâm Ansiklopedisi, \"Muhammed\" maddesi",
+     "note": ""
+    },
+    {
+     "title": "Kur'an-ı Kerim, Alak 96:1-5; Tevbe 9:40",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "96:1",
+    "9:40"
+   ]
+  },
+  {
+   "id": "siy_medine",
+   "category": "siyer",
+   "order": 2,
+   "title": "Hz. Muhammed: Medine Dönemi",
+   "summary": "Hicretten vefata kadar geçen on yılın ana olayları.",
+   "body": "## Medine'de yeni toplum\nHicretten sonra Mescid-i Nebevî inşa edildi; Mekkeli muhacirler ile Medineli ensar arasında kardeşlik (muâhât) kuruldu.\n\n## Önemli olaylar (hicrî yıl)\n- 2: Bedir Savaşı\n- 3: Uhud Savaşı\n- 5: Hendek Savaşı\n- 6: Hudeybiye Antlaşması\n- 8: Mekke'nin fethi\n- 10: Veda haccı\n\n## Vefatı\nHz. Peygamber hicretin 11. yılında (632) Medine'de vefat etti. Kabri Mescid-i Nebevî'nin içindedir.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Diyanet İslâm Ansiklopedisi, \"Muhammed\", \"Bedir Gazvesi\", \"Hudeybiye Antlaşması\" maddeleri",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "pro_kuran",
+   "category": "prophets",
+   "order": 1,
+   "title": "Kur'an'da Adı Geçen Peygamberler",
+   "summary": "Kur'an-ı Kerim'de ismen anılan yirmi beş peygamber.",
+   "body": "Kur'an, her ümmete bir peygamber gönderildiğini ve bazı peygamberlerin kıssalarının anlatılmadığını bildirir (Nahl 16:36; Mü'min 40:78). İsmi geçen peygamberler yaygın kabule göre şunlardır:\n\n- Âdem, İdrîs, Nûh, Hûd, Sâlih\n- İbrâhim, Lût, İsmâil, İshak, Yâkub\n- Yûsuf, Eyyûb, Şuayb, Mûsâ, Hârûn\n- Zülkifl, Dâvûd, Süleyman, İlyâs, Elyesa'\n- Yûnus, Zekeriyyâ, Yahyâ, Îsâ, Muhammed\n\n## Ülü'l-azm peygamberler\nYaygın görüşe göre Nûh, İbrâhim, Mûsâ, Îsâ ve Muhammed \"azim sahibi\" peygamberler olarak anılır (Ahzâb 33:7; Şûrâ 42:13; Ahkâf 46:35).\n\nÜzeyr, Lokmân ve Zülkarneyn'in peygamber olup olmadığı âlimler arasında tartışmalıdır.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, En'âm 6:83-86; Nisâ 4:163-164",
+     "note": "peygamberlerin isimleri"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Peygamberlere iman"
+    }
+   ],
+   "quran_refs": [
+    "6:83",
+    "4:163",
+    "33:7"
+   ]
+  },
+  {
+   "id": "his_halifeler",
+   "category": "history",
+   "order": 1,
+   "title": "Dört Halife Dönemi",
+   "summary": "Hulefâ-yi Râşidîn ve dönemlerinin öne çıkan olayları.",
+   "body": "Hz. Peygamber'in vefatından sonraki ilk dört halifenin dönemine Hulefâ-yi Râşidîn dönemi denir.\n\n## Hz. Ebû Bekir (632-634)\nHalifeliğe Benî Sâide Sakîfesi'nde seçildi. Ridde olaylarıyla mücadele etti; Kur'an onun döneminde Zeyd b. Sâbit başkanlığında tek bir mushafta toplandı.\n\n## Hz. Ömer (634-644)\nİslam toprakları Suriye, Irak, Mısır ve İran'a doğru genişledi; Kudüs barışla teslim alındı. Divan teşkilatı kuruldu ve hicrî takvim kullanılmaya başlandı.\n\n## Hz. Osman (644-656)\nKur'an nüshaları çoğaltılarak İslam beldelerine gönderildi.\n\n## Hz. Ali (656-661)\nHilafeti iç çatışmalarla geçti; Kûfe merkez oldu.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, no. 4986 ve 4987",
+     "note": "Kur'an'ın toplanması ve çoğaltılması"
+    },
+    {
+     "title": "Diyanet İslâm Ansiklopedisi, \"Hulefâ-yi Râşidîn\" maddesi",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "con_hukum",
+   "category": "concepts",
+   "order": 1,
+   "title": "Dinî Hükümler: Farzdan Harama",
+   "summary": "Farz, vacip, sünnet, müstehap, mubah, mekruh ve haram kavramları.",
+   "body": "Fıkıhta yükümlü kişilerin fiilleri dinî açıdan farklı derecelerle değerlendirilir:\n\n- Farz: Yapılması kesin delille emredilen fiil (ör. beş vakit namaz). Farz-ı ayn herkese, farz-ı kifâye bir kısım Müslümana yükümlülüktür (ör. cenaze namazı).\n- Vacip: Hanefîlerde yapılması farz kadar kesin olmayan bir delille istenen fiil (ör. vitir namazı).\n- Sünnet: Hz. Peygamber'in yaptığı ve yapılmasını tavsiye ettiği fiil.\n- Müstehap (mendup): Yapılması sevap olan, terki günah olmayan fiil.\n- Mubah: Yapılıp yapılmaması serbest olan fiil.\n- Mekruh: Dinin yapılmamasını istediği, ancak kesin olarak yasaklamadığı fiil.\n- Haram: Yapılması kesin delille yasaklanan fiil.",
+   "madhhab": "Vacip kategorisi Hanefî mezhebine özgüdür; diğer mezhepler farz ile vacibi aynı anlamda kullanır.",
+   "sources": [
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Dinî hükümler"
+    },
+    {
+     "title": "Diyanet İslâm Ansiklopedisi, \"Hüküm\" maddesi",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "con_kuran",
+   "category": "concepts",
+   "order": 2,
+   "title": "Kur'an-ı Kerim'in Yapısı",
+   "summary": "Sure, ayet ve cüz sayıları; Mekkî ve Medenî sureler; Kur'an'ın toplanması.",
+   "body": "## Sayılar\n- 114 sure\n- 30 cüz\n- 6236 ayet (Kûfe sayımına göre; diğer sayım geleneklerinde ayet sayısı biraz farklıdır, metin aynıdır)\n\n## Mekkî ve Medenî\nHicretten önce inen surelere Mekkî, sonra inenlere Medenî denir. Mekkî sureler daha çok tevhid, ahiret ve peygamber kıssalarını; Medenî sureler ibadet, hukuk ve toplum hayatına dair hükümleri de işler.\n\n## Nüzul ve toplama\nKur'an yaklaşık 23 yılda parça parça indirildi. Hz. Ebû Bekir döneminde tek bir mushafta toplandı, Hz. Osman döneminde çoğaltılıp İslam beldelerine gönderildi.\n\n## Bu uygulamadaki metin\nArapça metin, doğrulanmış Tanzil metninden alınır; mealler çevirmenlerin adıyla gösterilir. Meal Kur'an'ın kendisi değil, bir anlama çabasıdır.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Tanzil Projesi (tanzil.net)",
+     "note": "Kur'an metni ve metadata"
+    },
+    {
+     "title": "Buhârî, no. 4986 ve 4987",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İslâm Ansiklopedisi, \"Kur'an\" maddesi",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "con_hicri",
+   "category": "concepts",
+   "order": 3,
+   "title": "Hicri Takvim ve Mübarek Gün ve Geceler",
+   "summary": "Hicri aylar, haram aylar ve Türkiye'de kutlanan mübarek geceler.",
+   "body": "Hicri takvim ayın hareketlerine dayanır; bir yıl yaklaşık 354 gündür. Bu nedenle dinî günler güneş takviminde her yıl yaklaşık 11 gün öne gelir.\n\n## Aylar\nMuharrem, Safer, Rebîülevvel, Rebîülâhir, Cemâziyelevvel, Cemâziyelâhir, Recep, Şâban, Ramazan, Şevval, Zilkade, Zilhicce.\n\n## Haram aylar\nMuharrem, Recep, Zilkade ve Zilhicce haram aylardır (Tevbe 9:36).\n\n## Mübarek geceler (Türkiye'deki uygulama)\n- Regâib Gecesi: Recep ayının ilk cuma gecesi\n- Mi'rac Gecesi: Recep ayının 27. gecesi\n- Berat Gecesi: Şâban ayının 15. gecesi\n- Kadir Gecesi: Ramazan'ın 27. gecesi olarak kutlanır; hadislere göre Ramazan'ın son on gününün tek gecelerinde aranmalıdır\n- Mevlid Gecesi: Rebîülevvel ayının 12. gecesi\n\nKadir Gecesi dışındaki gecelerin tarihleri ve özel ibadetleri hakkında âlimler arasında farklı görüşler vardır; uygulama bu günleri yerel takvime göre gösterir.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, Tevbe 9:36; Kadr 97:1-5",
+     "note": ""
+    },
+    {
+     "title": "Buhârî, no. 2017",
+     "note": "Kadir Gecesi'nin son on günün tek gecelerinde aranması"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Dinî Günler Takvimi",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "9:36",
+    "97:1"
+   ]
+  },
+  {
+   "id": "ahl_kuran",
+   "category": "ahlak",
+   "order": 1,
+   "title": "Kur'an'da Güzel Ahlak",
+   "summary": "Kur'an'ın öğüt verdiği başlıca ahlaki tutumlar ve ilgili ayetler.",
+   "body": "Kur'an, iman ile güzel ahlakı birlikte anar. Aşağıdaki ayet grupları ahlaki öğütleri toplu olarak verir; okumak için ayete dokunabilirsiniz.\n\n## Öne çıkan öğütler\n- Anne babaya iyilik, israftan kaçınma, yetimin hakkını gözetme, ölçü ve tartıda adalet, bilmediği şeyin ardına düşmeme: İsrâ 17:23-37\n- Alay etmeme, kötü lakap takmama, kötü zan, tecessüs ve gıybetten sakınma; üstünlüğün takvada olduğu: Hucurât 49:11-13\n- Lokmân'ın oğluna öğütleri: şirkten sakınma, namaz, iyiliği emretme, sabır, tevazu: Lokmân 31:13-19\n- Rahmân'ın kullarının nitelikleri: tevazu, israf ve cimrilik arasında orta yol, yalan şahitlikten uzak durma: Furkân 25:63-74\n- Kötülüğü en güzel şekilde savmak: Fussilet 41:34",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, İsrâ 17:23-37; Hucurât 49:11-13; Lokmân 31:13-19; Furkân 25:63-74; Fussilet 41:34",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "17:23",
+    "49:11",
+    "31:13",
+    "25:63",
+    "41:34"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  4x2 widget. The provider asks for a redraw at every local top of the hour with an inexact alarm
+  (no permission, does not wake a sleeping device); updatePeriodMillis = 1 hour is the fallback.
+  Android decides when to deliver either (it may be later, e.g. in battery saver), so the hourly change
+  is a target, not a guarantee. "keyguard" adds the widget to the lock screen on devices that support
+  lock-screen widgets (e.g. Android 15+ tablets).
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_description"
+    android:initialLayout="@layout/widget_daily"
+    android:minWidth="250dp"
+    android:minHeight="110dp"
+    android:minResizeWidth="180dp"
+    android:minResizeHeight="90dp"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="3600000"
+    android:widgetCategory="home_screen|keyguard" />

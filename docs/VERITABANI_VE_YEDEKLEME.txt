@@ -1,0 +1,168 @@
+QIBLIO – VERİTABANI VE YEDEKLEME
+Sürüm 2.0.0
+====================================================================
+
+1. SUNUCU VERİLERİ NEREDE?
+--------------------------------------------------------------------
+Sunucu harici bir veritabanı sunucusu kullanmaz. Tüm veriler Docker'daki
+"qiblio-data" biriminde (konteyner içinde /data) durur:
+
+  /data/qiblio.db        SQLite veritabanı (WAL kipi: yanında qiblio.db-wal
+                         ve qiblio.db-shm dosyaları da olabilir)
+  /data/uploads/         Panelden yüklenen ezan ses dosyaları (rastgele adlarla)
+  /data/backups/         Panelden veya komutla alınan veritabanı yedekleri
+
+Birimin sunucudaki gerçek adı Compose proje adına göre ön ek alır
+(ör. server_qiblio-data). Görmek için:  docker volume ls | grep qiblio-data
+
+2. TABLOLAR (ŞEMA SÜRÜMÜ 2)
+--------------------------------------------------------------------
+  meta ................. şema sürümü
+  mevlid_sections ...... (2.1.0) Mevlid bölümleri: başlık, sıra, metin, neşir,
+                         okuyan, hak sahibi, lisans, izin sayfası, atıf, ses
+                         dosyası, süre, premium, durum. Şema 1'den 2'ye geçiş
+                         yalnızca bu tabloyu ekler (CREATE TABLE IF NOT
+                         EXISTS); eski sürüme dönülürse tablo yok sayılır.
+  admin_users .......... yöneticiler: kullanıcı adı, rol, scrypt şifre özeti,
+                         şifreli 2FA sırrı, hatalı giriş sayacı, kilit zamanı
+  admin_sessions ....... yönetici oturumları (yalnızca oturum kimliğinin
+                         SHA-256 özeti saklanır), CSRF jetonu, son işlem
+  app_users ............ uygulama hesapları: e-posta, scrypt şifre özeti,
+                         istatistik izni, son giriş/eşitleme
+  app_tokens ........... uygulama cihaz oturumları (yalnızca jeton özeti)
+  sync_data ............ kullanıcı eşitleme verisi — ŞİFRELİ (Fernet);
+                         panelde yalnızca sürüm, boyut ve tarih görünür
+  stats_daily .......... anonim günlük toplamlar (kişi/cihaz bilgisi yok;
+                         tekrar sayımı önlemek için IP'nin anahtarlı özeti)
+  content_items ........ panel içerikleri: tür, dil, çeviri grubu, durum,
+                         çalışma kopyası ve yayındaki onaylı kopya
+                         (published_snapshot), sürüm, inceleme notu
+  content_revisions .... her kayıt/onay/geri alma işleminin tam kopyası
+  languages ............ içerik dilleri (RTL bilgisi dahil)
+  hijri_corrections .... resmî Hicri ay başlangıçları (bölge/yıl/ay/tarih/kaynak)
+  prayer_rules ......... ülke/şehir namaz kuralları ve dakika düzeltmeleri
+  adhans ............... ezan kayıtları: lisans, kaynak, atıf, dosya özeti (SHA-256)
+  announcements ........ duyurular
+  purchases ............ Google Play abonelikleri: durum, bitiş, test bilgisi;
+                         satın alma jetonu ŞİFRELİ ve ayrıca özet olarak
+  entitlement_grants ... yöneticinin tanımladığı ödemesiz premium yetkileri
+  feedback ............. uygulamadan gelen geri bildirimler
+  audit_log ............ yönetici işlem kaydı (panelden silinemez)
+  error_log ............ sunucu hata kaydı
+  rate_limits .......... hız sınırı sayaçları
+  app_settings ......... panel ayarları (özellikler, premium, zekât/fitre…)
+  remote_cache ......... Quran Foundation yanıt önbelleği (7 gün)
+
+Güvenlik notları:
+  • Tüm SQL sorguları parametrelidir (SQL injection'a karşı).
+  • Şifreler scrypt ile tuzlanarak özetlenir; düz metin şifre saklanmaz.
+  • Şifreli alanlar QIBLIO_DATA_KEY ile şifrelenir. Bu SUNUCU TARAFINDA
+    şifrelemedir (uçtan uca değildir): veritabanı dosyası çalınsa bile anahtar
+    olmadan okunamaz, ancak anahtara sahip sunucu yöneticisi teknik olarak
+    çözebilir. Panelde kullanıcıların ibadet kayıtlarını gösteren hiçbir
+    ekran yoktur.
+
+3. YEDEK ALMA
+--------------------------------------------------------------------
+3.1 Panelden: Yönetim → Yedekleme ve dışa aktarma → "Şimdi yedek al".
+    "İndir" ile bilgisayarınıza alın.
+3.2 Komutla (sunucuda, server/ klasöründe):
+      docker compose exec server flask --app wsgi backup
+    Yedek, SQLite'ın çevrimiçi yedekleme API'siyle alınır: sunucu çalışırken
+    tutarlı bir kopya oluşur, uygulamayı durdurmanız gerekmez.
+3.3 Zamanlanmış (önerilir), crontab -e:
+      15 3 * * * cd /opt/qiblio/server && docker compose exec -T server flask --app wsgi backup && docker compose exec -T server flask --app wsgi cleanup --keep-backups 30
+    cleanup, süresi dolan oturumları siler ve en yeni 30 yedeği bırakır.
+3.4 Ezan dosyaları: Veritabanı yedeği /data/uploads içindeki ses dosyalarını
+    İÇERMEZ. Panelden ezan yüklediyseniz bunları da yedekleyin:
+      docker compose exec -T server tar czf - -C /data uploads > qiblio-uploads-$(date +%F).tgz
+3.5 Sunucu dışına kopyalama: Yedek dosyalarını (ve .env'in şifreli bir
+    kopyasını) başka bir yerde saklayın. Örnek: her gece rclone/rsync ile
+    şifreli bir depolamaya. Yalnızca aynı sunucuda duran yedek, sunucu
+    kaybında işe yaramaz.
+3.6 Dosya adları: qiblio-YYYYAAGG-SSDDss[-etiket].db
+      -elle ..................... panelden alınan
+      -geri-yukleme-oncesi ...... geri yüklemeden hemen önce otomatik alınan
+
+4. GERİ YÜKLEME
+--------------------------------------------------------------------
+4.1 Panelden (yalnız süper yönetici): Yedekleme ve dışa aktarma →
+    "Yedekten geri yükle" → sunucudaki yedeği seçin veya .db dosyası yükleyin
+    → şifreniz → GERİ YÜKLE yazın → "Geri yükle".
+4.2 Komutla:
+      docker compose exec server flask --app wsgi restore /data/backups/DOSYA.db --yes
+    Bilgisayarınızdaki bir dosyayı önce konteynere kopyalayın:
+      docker compose cp ./DOSYA.db server:/data/backups/DOSYA.db
+4.3 Geri yükleme her iki yolda da:
+  • Yedeği önce denetler: SQLite bütünlük kontrolü, gerekli Qıblio tabloları,
+    şema sürümü ve en az bir etkin süper yönetici. Uymayan dosya reddedilir.
+  • Mevcut veritabanını "…-geri-yukleme-oncesi.db" adıyla yedekler.
+  • Tüm yönetici oturumlarını kapatır (yeniden giriş gerekir).
+4.4 Şifreli alanlar yalnızca yedeğin alındığı sunucudaki QIBLIO_DATA_KEY ile
+    okunabilir. Başka bir sunucuya taşırken .env'deki QIBLIO_DATA_KEY'i de
+    taşıyın. (QIBLIO_SECRET_KEY farklı olursa yalnızca hız sınırı sayaçları
+    ve anonim istatistiklerdeki IP özetleri sıfırdan başlar; veriler
+    etkilenmez.)
+4.5 Ezan dosyalarını geri koymak:
+      docker compose exec -T server tar xzf - -C /data < qiblio-uploads-TARIH.tgz
+
+5. İÇERİK DIŞA / İÇE AKTARMA (JSON)
+--------------------------------------------------------------------
+  • "İçerikleri JSON olarak indir": tüm içerikleri, dilleri, Hicri
+    düzeltmeleri ve namaz kurallarını tek dosyada verir (ör. başka bir
+    sunucuya taşıma, arşiv, toplu çeviri).
+  • "İçe aktar (İncelemede olarak)": JSON'daki içerikler "İncelemede"
+    durumunda eklenir, asla doğrudan yayınlanmaz; aynı tür/grup/dilde
+    zaten var olan içerik atlanır.
+  JSON dışa aktarma bir veritabanı yedeğinin YERİNİ TUTMAZ (kullanıcılar,
+  abonelikler, kayıtlar içinde yoktur).
+
+6. TAŞIMA (YENİ SUNUCUYA)
+--------------------------------------------------------------------
+  1) Eski sunucuda: backup + uploads arşivi alın, .env'i güvenli kopyalayın.
+  2) Yeni sunucuda kurulum (UYGULAMA_KURULUM_KILAVUZU §4) — aynı .env ile.
+  3) docker compose up -d --build, ardından yedeği 4.2'deki gibi geri yükleyin
+     ve ezan dosyalarını 4.5'teki gibi açın.
+  4) DNS'i yeni sunucuya yönlendirin. Uygulama aynı alan adını kullandığı
+     için yeniden derleme gerekmez.
+
+7. UYGULAMA (CİHAZ) TARAFINDAKİ VERİLER
+--------------------------------------------------------------------
+  qiblio_learning.db ... (2.1.0) Eğitim Merkezi dersleri, bilgi yarışması
+                         soruları (uygulamayla gelen sürümlü paketlerden
+                         yüklenir; paket sürümü değişince yeniden yüklenir)
+                         ve son 30 yarışma denemesi ile cevapları. Eski
+                         uygulama sürümleri bu dosyayı kullanmaz.
+  qiblio.db ............ Kur'an metni ve mealleri (doğrulanarak indirilir),
+                         yer işaretleri, favoriler, okuma geçmişi, ibadet takibi
+  qiblio_platform.db ... zikir geçmişi, özel zikirler, kaza, hatim, hedefler,
+                         panel içerikleri önbelleği, duyurular, tefsir ve
+                         kelime anlamı önbelleği
+  DataStore ............ ayarlar; "qiblio_secure" içinde hesap jetonu
+                         (Android Keystore anahtarıyla AES-GCM şifreli)
+  Yedekleme yolları:
+  • Profil → Hesap ve yedekleme → "Dosyaya kaydet" / "Dosyadan geri yükle":
+    zikir geçmişi, kaza, hatim, hedefler ve ibadet takibi kayıtlarını
+    qiblio-yedek.json dosyasına yazar. Geri yüklerken mevcut kayıtlarla
+    BİRLEŞTİRİR (hiçbir kayıt kaybolmaz; çakışmada büyük sayı/yeni kayıt
+    alınır). Hesap veya internet gerekmez.
+  • Bulut eşitleme (hesap ile, premium özelliği olabilir): aynı veriler
+    sunucuya şifreli olarak yazılır; diğer cihazda birleştirilir. Bu
+    sürümde silinen kayıtlar diğer cihazlara "silindi" olarak taşınmaz
+    (birleştirme ekleme yönlüdür).
+  • Android otomatik yedeği: ayarlar ve iki veritabanı dahil edilir; hesap
+    jetonu, indirilen sesler, yazı tipleri, ezan dosyaları ve önbellekler
+    hariç tutulur (yeniden indirilebilir; jeton cihaz dışına çıkamaz).
+  • Hesabı silmek: Profil → Hesap ve yedekleme → "Hesabı sil" (şifre ile).
+    Sunucudaki hesap, cihaz oturumları ve eşitleme kopyası silinir; cihazdaki
+    kayıtlar kalır.
+
+8. ŞEMA DEĞİŞİKLİĞİ KURALI (UYGULAMA)
+--------------------------------------------------------------------
+  qiblio.db kullanıcı verisi taşır (ibadet takibi, yer işaretleri,
+  favoriler, okuma geçmişi). 2.1.0'dan itibaren "yıkıcı geçiş" kapalıdır:
+  bir Room şema sürümü artırılırsa mutlaka bir Migration yazılmalıdır;
+  yazılmazsa uygulama test sırasında açıkça hata verir (kullanıcı verisi
+  sessizce silinmez). Üç veritabanı da şu an sürüm 1'dedir. Geçiş
+  testleri için room.schemaLocation ile şema dışa aktarımının açılması
+  önerilir.

@@ -1,0 +1,63 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf, field, badge, danger_delete with context %}
+{% block title %}{{ ct.label }}{% endblock %}
+{% block heading %}<a href="{{ url_for('admin.content_list', ctype=ct.key) }}">{{ ct.plural }}</a> › {{ row.title if row else 'Yeni' }}{% endblock %}
+{% block content %}
+{% if row %}
+<section class="card status-bar">
+  <div>Durum: {{ badge(row.status, row.published_snapshot is not none) }} · Sürüm {{ row.version }} · Son güncelleme {{ fmt_ts(row.updated_at) }}
+    {% if row.published_at %} · Son yayın {{ fmt_ts(row.published_at) }}{% endif %}</div>
+  {% if row.review_note and row.status == 'draft' %}<div class="flash warning">Düzeltme notu: {{ row.review_note }}</div>{% endif %}
+  {% if row.published_snapshot and row.status != 'published' %}<div class="flash info">Uygulamada önceki onaylı sürüm görünmeye devam ediyor. Değişikliklerin yayına girmesi için onay gerekir.</div>{% endif %}
+  <div class="actions">
+    <a class="btn ghost" href="{{ url_for('admin.content_preview', ctype=ct.key, item_id=row.id) }}">Önizle</a>
+    {% if row.published_snapshot %}<a class="btn ghost" href="{{ url_for('admin.content_preview', ctype=ct.key, item_id=row.id, v='live') }}">Yayındaki sürüm</a>{% endif %}
+    {% set act = url_for('admin.content_action', ctype=ct.key, item_id=row.id) %}
+    {% if row.status == 'draft' and can('content.edit') %}<form method="post" action="{{ act }}">{{ csrf() }}<input type="hidden" name="action" value="submit"><button class="btn primary" type="submit">İncelemeye gönder</button></form>{% endif %}
+    {% if (row.status == 'review' or (row.status == 'draft' and direct_publish)) and can('content.publish') %}<form method="post" action="{{ act }}" data-confirm="Bu içerik onaylanıp uygulamada yayınlanacak. Kaynakları ve metni kontrol ettiniz mi?">{{ csrf() }}<input type="hidden" name="action" value="approve"><button class="btn gold" type="submit">Onayla ve yayınla</button></form>{% endif %}
+    {% if row.status == 'archived' and can('content.edit') %}<form method="post" action="{{ act }}">{{ csrf() }}<input type="hidden" name="action" value="restore"><button class="btn" type="submit">Taslağa geri al</button></form>{% endif %}
+  </div>
+  {% if row.status == 'review' and can('content.publish') %}
+  <form method="post" action="{{ act }}" class="inline-form">{{ csrf() }}<input type="hidden" name="action" value="reject">
+    <input name="note" placeholder="Düzeltme sebebi (editöre gösterilir)" required><button class="btn" type="submit">Düzeltme için geri gönder</button></form>
+  {% endif %}
+  {% if row.published_snapshot and can('content.publish') %}
+  <form method="post" action="{{ act }}" class="inline-form" data-confirm="İçerik uygulamalardan kaldırılacak. Emin misiniz?">{{ csrf() }}<input type="hidden" name="action" value="unpublish">
+    <label class="check"><input type="checkbox" name="confirm_unpublish" value="1" required> Uygulamalardan kaldırılacağını anlıyorum</label><button class="btn" type="submit">Yayından kaldır</button></form>
+  {% endif %}
+</section>
+{% endif %}
+<div class="grid-form">
+<section class="card">
+  <form method="post" class="stack" action="{{ request.path }}">{{ csrf() }}
+    {% if row and row.status == 'archived' %}<div class="flash info">Yayından kaldırılmış içerik düzenlenemez. Önce "Taslağa geri al" kullanın.</div>{% endif %}
+    <div class="row2">
+      <label class="field req"><span>Başlık *</span><input name="title" value="{{ values.title }}" maxlength="300" {{ 'required' if ct.key != 'ayah_note' }}></label>
+      <label class="field req"><span>Dil *</span>
+        {% if row %}<input value="{{ row.lang }}" disabled>{% else %}
+        <select name="lang">{% for l in languages %}<option value="{{ l.code }}" {{ 'selected' if values.lang == l.code }}>{{ l.native_name }} ({{ l.code }})</option>{% endfor %}</select>{% endif %}</label>
+    </div>
+    {% if not row %}<label class="field"><span>Çeviri grubu</span><input name="group_key" value="{{ values.group_key }}" placeholder="Boş bırakılırsa otomatik oluşturulur">
+      <small class="help">Aynı içeriğin farklı dillerdeki sürümleri aynı grup anahtarını paylaşır.</small></label>{% endif %}
+    {% for f in ct.fields %}{{ field(f, values[f.name]) }}{% endfor %}
+    <label class="field {{ 'req' if ct.religious }}"><span>Kaynaklar{% if ct.religious %} *{% endif %}</span>
+      <textarea name="sources" rows="4" placeholder="Kaynak adı | https://bağlantı (isteğe bağlı) | not (isteğe bağlı)">{{ values.sources }}</textarea>
+      <small class="help">Her satıra bir kaynak. Dini içeriklerde en az bir kaynak zorunludur. Telifli metinleri izinsiz kullanmayın.</small></label>
+    <label class="check"><input type="checkbox" name="machine_translation" value="1" {{ 'checked' if values.machine_translation }}> Bu metin makine çevirisidir (uygulamada "makine çevirisi — doğrulanmamış" uyarısıyla gösterilir)</label>
+    {% if can('content.edit') and not (row and row.status == 'archived') %}<button class="btn primary" type="submit">Kaydet (taslak)</button>{% endif %}
+  </form>
+</section>
+{% if row %}
+<aside class="card side">
+  <h3>Diğer diller</h3>
+  <ul class="plain">{% for s in siblings %}<li><a href="{{ url_for('admin.content_edit', ctype=ct.key, item_id=s.id) }}">{{ s.lang }} — {{ s.title }}</a> {{ badge(s.status) }}</li>{% else %}<li class="muted">Başka dilde sürüm yok.</li>{% endfor %}</ul>
+  {% if can('content.edit') %}<form method="get" action="{{ url_for('admin.content_new', ctype=ct.key) }}" class="inline-form"><input type="hidden" name="translate_from" value="{{ row.id }}">
+    <select name="lang">{% for l in languages %}{% if l.code != row.lang %}<option value="{{ l.code }}">{{ l.native_name }}</option>{% endif %}{% endfor %}</select>
+    <button class="btn small" type="submit">Çeviri ekle</button></form>{% endif %}
+  <h3>Sürüm geçmişi</h3>
+  <ul class="plain small">{% for r in revisions %}<li>{{ fmt_ts(r.changed_at) }} · {{ r.changed_by_name }} · {{ r.action }}
+    {% if can('content.edit') and row.status != 'archived' and not loop.first %}<form method="post" action="{{ url_for('admin.content_revert', ctype=ct.key, item_id=row.id, rev_id=r.id) }}" class="inline" data-confirm="Bu sürüm taslak olarak geri yüklensin mi?">{{ csrf() }}<button class="link" type="submit">geri yükle</button></form>{% endif %}</li>{% endfor %}</ul>
+  {% if can('content.delete') %}{{ danger_delete(url_for('admin.content_action', ctype=ct.key, item_id=row.id), 'İçeriği sil', 'İçerik uygulamalardan da kaldırılır.') }}{% endif %}
+</aside>
+{% endif %}
+</div>
+{% endblock %}

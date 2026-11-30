@@ -1,0 +1,391 @@
+QIBLIO – KURULUM VE YAPILANDIRMA KILAVUZU
+Sürüm 2.0.0
+====================================================================
+
+Qıblio iki parçadan oluşur:
+
+  1) Android uygulaması (klasör: app/)
+     Namaz vakitleri, kıble, Kur'an, dualar, tesbih, takvim, takip ve diğer
+     tüm temel özellikler SUNUCU OLMADAN, cihazda çalışır.
+
+  2) Qıblio sunucusu = yönetim paneli + uygulama API'si (klasör: server/)
+     İsteğe bağlıdır. Şunlar için gereklidir: panelden içerik yayınlama
+     (eğitim, hadis, dua, tefsir, dini günler, yarışma), duyurular, resmî
+     Hicri takvim düzeltmeleri, namaz kuralları, ek ezan sesleri, kullanıcı
+     hesabı ve eşitleme, anonim istatistikler, premium abonelik doğrulaması.
+
+Sunucu adresi uygulamaya DERLEME sırasında verilir (bölüm 3.3). Adres
+verilmezse uygulama tamamen çevrimdışı/sunucusuz çalışır ve sunucu gerektiren
+ekranlarda bunu açıkça belirtir.
+
+İÇİNDEKİLER
+  1. Gereksinimler
+  2. Hızlı başlangıç (özet)
+  3. Android uygulamasını derleme
+  4. Sunucuyu kurma (Docker)
+  5. HTTPS (yerleşik Caddy veya kendi ters vekiliniz)
+  6. Google Play abonelikleri (premium) kurulumu
+  7. Quran Foundation (kelime kelime anlamlar) kurulumu
+  8. Cami haritası karo sunucusu
+  9. Güncelleme
+  10. Kurulumu doğrulama listesi
+  11. Sorun giderme
+
+--------------------------------------------------------------------
+1. GEREKSİNİMLER
+--------------------------------------------------------------------
+Android uygulaması için:
+  • Android Studio Ladybug (2024.2) veya daha yeni
+  • İnternet bağlantısı (ilk derlemede kütüphaneler indirilir)
+  • Ya da yalnızca bir GitHub hesabı (bölüm 3.2, bilgisayara kurulum gerekmez)
+
+Sunucu için:
+  • Linux bir sunucu (ör. Ubuntu 22.04/24.04), en az 1 GB RAM, 5 GB disk
+  • Docker Engine ve Docker Compose eklentisi (docker compose komutu)
+  • Bir alan adı (ör. panel.alanadiniz.com) ve HTTPS (bölüm 5)
+
+Sunucu gerektirmez: Hiçbir harici veritabanı (PostgreSQL vb.) gerekmez;
+sunucu SQLite kullanır ve tüm verileri tek bir Docker biriminde (/data) tutar.
+
+--------------------------------------------------------------------
+2. HIZLI BAŞLANGIÇ (ÖZET)
+--------------------------------------------------------------------
+Sunucu (Ubuntu sunucuda, ZIP'teki server/ klasörünün içinde):
+  sudo bash kurulum.sh
+  → Alan adını sorar, Docker'ı kurar, anahtarları üretir, HTTPS'i (Caddy)
+    ve sunucuyu başlatır, başlangıç verilerini yükler, ilk yöneticiyi
+    oluşturur, gece yedeğini zamanlar.
+  → https://panel.alanadiniz.com/admin
+
+Uygulama:
+  GitHub'a GitHub Desktop ile yükleyin → Actions → Artifacts → Qiblio.apk
+  (sunucuya bağlamak için depo değişkeni QIBLIO_SERVER_URL)
+  ya da Android Studio → Build → Build APK(s)
+
+--------------------------------------------------------------------
+3. ANDROID UYGULAMASINI DERLEME
+--------------------------------------------------------------------
+3.1 Android Studio ile
+  1) ZIP'i açın. İçinden QiblioAndroid klasörü çıkar.
+  2) Android Studio → File → Open → QiblioAndroid klasörünü seçin → OK.
+     "Trust project" sorulursa Trust deyin.
+  3) Gradle senkronizasyonunun bitmesini bekleyin (ilk seferde birkaç dakika).
+     JDK uyarısı çıkarsa: Settings → Build, Execution, Deployment → Build
+     Tools → Gradle → Gradle JDK = Android Studio'nun JDK'sı (jbr-17/jbr-21).
+  4) Çalıştırma: telefon (USB hata ayıklama açık) veya emülatör seçip ▶ Run.
+  5) APK: Build → Build App Bundle(s) / APK(s) → Build APK(s).
+     Dosya: app/build/outputs/apk/debug/Qiblio.apk
+
+3.2 Bilgisayara Android Studio kurmadan (GitHub Actions)
+  1) https://github.com adresinden ücretsiz hesap açın.
+  2) GitHub Desktop uygulamasını kurun (https://desktop.github.com) ve
+     GitHub hesabınızla giriş yapın.
+  3) ZIP'i açın. GitHub Desktop'ta File → Add local repository… →
+     QiblioAndroid klasörünü seçin. "This directory does not appear to be a
+     Git repository" uyarısında mavi "create a repository" bağlantısına,
+     açılan pencerede "Create repository" düğmesine basın.
+  4) Üstteki "Publish repository" düğmesine basın. "Keep this code private"
+     işaretli kalsın (kodunuz yalnızca size görünür) → Publish repository.
+     (Tarayıcıdan yükleme tek seferde en fazla 100 dosya kabul ettiği için
+     250'den fazla dosyası olan bu proje için GitHub Desktop daha kolaydır.)
+  5) github.com'da deponuzu açın → Actions sekmesi. "Build Qiblio APK" işi
+     yüklemeyle birlikte kendiliğinden başlar (elle: Run workflow).
+     Yaklaşık 10-15 dakika sürer.
+  6) Yeşil tik çıkınca işe tıklayın → sayfanın altındaki Artifacts →
+     Qiblio-debug-apk. İnen ZIP'in içinde Qiblio.apk vardır.
+  Aynı akış uygulama ve sunucu testlerini de çalıştırır.
+
+3.3 Uygulamayı sunucunuza bağlama (derleme ayarları)
+  Ayar dosyası: QiblioAndroid/gradle.properties
+    qiblio.serverUrl=https://panel.alanadiniz.com
+    qiblio.mapTileUrl=          (boş = OpenStreetMap karoları; bkz. bölüm 8)
+  • Adres https:// ile başlamalıdır. (Yalnızca debug derlemelerinde test için
+    http:// kabul edilir; yayın sürümü http adresine bağlanmaz.)
+  • Sondaki "/" önemli değildir. "/api/v1" EKLEMEYİN; uygulama ekler.
+  • GitHub Actions ile derliyorsanız gradle.properties'i değiştirmek yerine
+    depo değişkeni tanımlayın: Settings → Secrets and variables → Actions →
+    Variables → New repository variable:
+      QIBLIO_SERVER_URL   = https://panel.alanadiniz.com
+      QIBLIO_MAP_TILE_URL = (isteğe bağlı)
+  Bu değerler gizli değildir (uygulamanın içinde zaten görünür); API anahtarı
+  veya şifre İÇERMEZ.
+
+3.4 İmza: test APK'ları ve Google Play sürümü
+  Test (debug) APK'ları projedeki ortak test anahtarıyla imzalanır
+  (app/signing/debug.keystore). Bu sayede Android Studio'da veya GitHub
+  Actions'ta üretilen yeni bir test APK'sı, eskisini silmeden üzerine kurulur
+  ve telefondaki kayıtlarınız korunur. Bu anahtar gizli değildir; Google
+  Play'de KULLANILMAZ.
+  Google Play için:
+  1) Build → Generate Signed App Bundle / APK → Android App Bundle →
+     Create new… ile bir yükleme anahtarı (.jks) oluşturun.
+  2) app/build.gradle.kts içindeki release bloğunda
+     signingConfig = signingConfigs.getByName("debug") satırını kendi
+     imza ayarınızla değiştirin (ya da yalnızca Android Studio sihirbazıyla
+     imzalayın).
+  3) .jks dosyasını ve şifrelerini asla paylaşmayın ve depoya eklemeyin
+     (.gitignore bu dosyaları zaten hariç tutar). Google Play App Signing'i
+     kullanmanız önerilir.
+  4) Her yeni sürümde app/build.gradle.kts içindeki versionCode değerini
+     1 artırın (şu an 2, sürüm adı 2.0.0).
+
+3.5 İzinler (Play Console "Veri güvenliği" formu için)
+  INTERNET, ACCESS_NETWORK_STATE, ACCESS_COARSE/FINE_LOCATION (yalnızca
+  kullanıcı "konumumu kullan" dediğinde, amaç açıklandıktan sonra istenir),
+  POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM, RECEIVE_BOOT_COMPLETED, VIBRATE,
+  FOREGROUND_SERVICE + FOREGROUND_SERVICE_MEDIA_PLAYBACK (Kur'an sesi ve
+  ezan çalma), WAKE_LOCK. Google Play Billing kütüphanesi derlemede
+  com.android.vending.BILLING iznini kendisi ekler.
+  Kişiler, kamera, mikrofon, dosya erişimi İSTENMEZ.
+
+--------------------------------------------------------------------
+4. SUNUCUYU KURMA (DOCKER)
+--------------------------------------------------------------------
+4.1 Sunucu ve alan adı
+  • Bir bulut sağlayıcıdan en küçük boyutta bir Ubuntu 24.04 LTS sanal
+    sunucu (VPS) kiralayın (1-2 GB RAM yeterli). Sunucunun IP adresini ve
+    root şifresini (veya SSH anahtarını) not edin.
+  • Alan adınızın yönetim panelinde (alan adını aldığınız firma) bir DNS
+    kaydı ekleyin:  Tür: A   Ad: panel   Değer: SUNUCU_IP
+    Böylece panel.alanadiniz.com sunucunuzu gösterir (yayılması genellikle
+    birkaç dakika, bazen birkaç saat sürer).
+  • Sağlayıcının güvenlik duvarı varsa yalnızca 22 (SSH), 80 ve 443
+    portlarını açık bırakın.
+
+4.2 Dosyaları sunucuya kopyalama
+  Bilgisayarınızda (Windows: PowerShell, Mac: Terminal), ZIP'in bulunduğu
+  klasörde:
+    scp Qiblio_Platform_v2.0.zip root@SUNUCU_IP:/root/
+  (İsterseniz WinSCP/FileZilla gibi bir programla da sürükleyip
+  bırakabilirsiniz.) Sonra sunucuya bağlanın:
+    ssh root@SUNUCU_IP
+  Şifre yazılırken ekranda görünmez; bu normaldir. Sunucuda:
+    apt update && apt install -y unzip
+    unzip -q Qiblio_Platform_v2.0.zip
+    mkdir -p /opt/qiblio && cp -r QiblioAndroid/server /opt/qiblio/server
+    cd /opt/qiblio/server
+
+4.3 Rehberli kurulum (önerilen)
+    sudo bash kurulum.sh
+  Betik sırasıyla şunları yapar ve yalnızca birkaç soru sorar:
+    1) Docker yoksa kurar.
+    2) .env dosyasını oluşturur, alan adını sorar (ör. panel.ornek.com).
+    3) Gizli anahtarları üretip .env'e yazar (var olanları DEĞİŞTİRMEZ).
+    4) Sunucuyu ve yerleşik HTTPS ters vekilini (Caddy) başlatır; Caddy
+       Let's Encrypt sertifikasını otomatik alır ve yeniler.
+    5) Başlangıç verilerini yükler (hepsi "İncelemede").
+    6) İlk yöneticiyi oluşturur (kullanıcı adı, ad soyad, şifre sorulur).
+    7) İsterseniz her gece 03:15'te otomatik yedeği zamanlar.
+  Betiği tekrar çalıştırmak güvenlidir (verileri ve anahtarları korur).
+  Bitince: https://panel.alanadiniz.com/admin
+
+  Önemli: Kurulumdan sonra .env dosyasının bir kopyasını güvenli bir yerde
+  (parola kasası) saklayın. Görüntülemek için:  cat /opt/qiblio/server/.env
+  QIBLIO_DATA_KEY kaybolursa şifreli veriler (eşitleme verileri, 2FA,
+  satın alma jetonları) okunamaz.
+
+4.4 Elle kurulum (betik yerine, aynı adımlar)
+    curl -fsSL https://get.docker.com | sh
+    cp .env.example .env && chmod 600 .env
+    nano .env          → QIBLIO_DOMAIN satırına alan adınızı yazın
+                         (kaydet: Ctrl+O, Enter; çık: Ctrl+X)
+    docker compose build server
+    docker compose run --rm -T --no-deps server python -m qiblio_server.keys
+                       → çıkan iki satırı .env'deki boş QIBLIO_SECRET_KEY= ve
+                         QIBLIO_DATA_KEY= satırlarının yerine yazın
+    docker compose up -d
+    docker compose exec server flask --app wsgi seed
+    docker compose exec server flask --app wsgi create-admin
+  Kontrol:  docker compose ps   (server "healthy", caddy "running")
+            curl http://127.0.0.1:8000/healthz   → {"ok": true, ...}
+
+  Sunucu güvenlik nedeniyle yalnızca 127.0.0.1:8000'de dinler; dışarıya
+  80/443 portlarındaki Caddy açılır. Üretim ortamında (QIBLIO_ENV=production)
+  anahtarlar eksikse veya QIBLIO_SECRET_KEY 32 karakterden kısaysa sunucu
+  BAŞLAMAZ (bilinçli güvenlik önlemi). Varsayılan yönetici/şifre YOKTUR.
+  Google Play ve Quran Foundation satırları isteğe bağlıdır (bölüm 6, 7).
+
+4.5 Otomatik yedek (betikte "e" dediyseniz hazırdır)
+  Elle: /etc/cron.d/qiblio-yedek dosyasına (tek satır):
+  15 3 * * * root cd /opt/qiblio/server && docker compose exec -T server flask --app wsgi backup && docker compose exec -T server flask --app wsgi cleanup --keep-backups 30
+  Yedekleri düzenli olarak sunucu dışına da kopyalayın (VERITABANI_VE_YEDEKLEME.txt).
+
+--------------------------------------------------------------------
+5. HTTPS
+--------------------------------------------------------------------
+Panel ve API mutlaka HTTPS üzerinden yayınlanmalıdır (çerezler "Secure",
+uygulama yalnızca https adresine bağlanır).
+
+Yol A – Yerleşik Caddy (varsayılan; ek kurulum yok)
+  docker-compose.yml içindeki "caddy" servisi, .env'deki QIBLIO_DOMAIN için
+  sertifikayı otomatik alır, yeniler ve http'yi https'e yönlendirir
+  (yapılandırma: server/Caddyfile; yükleme sınırı 20 MB). Gerekenler:
+  alan adının DNS A kaydı sunucuyu göstermeli; 80 ve 443 portları açık olmalı;
+  sunucuda bu portları kullanan başka bir web sunucusu olmamalı.
+  Sertifika durumunu görmek için:  docker compose logs caddy
+
+Yol B – Kendi ters vekiliniz (Nginx veya sunucuya kurulu Caddy)
+  Yalnızca uygulama sunucusunu başlatın:
+    docker compose up -d --build server
+  ve kendi vekilinizi 127.0.0.1:8000'e yönlendirin. Nginx örneği:
+    server {
+        server_name panel.alanadiniz.com;
+        client_max_body_size 20m;
+        location / {
+            proxy_pass http://127.0.0.1:8000;
+            proxy_set_header Host $host;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Proto $scheme;
+        }
+        listen 80;
+    }
+    sudo certbot --nginx -d panel.alanadiniz.com
+  Not: Caddy, Ubuntu'nun standart paket deposunda bulunmayabilir; sunucuya
+  doğrudan kurmak isterseniz Caddy'nin resmî kurulum sayfasındaki
+  (caddyserver.com/docs/install) paket deposu adımlarını izleyin.
+
+Her iki yolda da .env'de QIBLIO_TRUST_PROXY=true olmalıdır (gerçek ziyaretçi
+IP'si ve https bilgisi için; hız sınırları IP'ye göre çalışır). Ters vekil
+KULLANMADAN doğrudan yayınlıyorsanız false yapın.
+
+--------------------------------------------------------------------
+6. GOOGLE PLAY ABONELİKLERİ (PREMIUM) KURULUMU
+--------------------------------------------------------------------
+Bu kurulum yapılmadan uygulamada satın alma AÇILMAZ; uygulama bunu
+"Premium şu anda kullanılamıyor; bu nedenle tüm özellikler ücretsiz" diye
+belirtir. Sahte/deneme satın alma gösterilmez.
+
+6.1 Play Console
+  1) Play Console'da uygulamayı com.qiblio.app paket adıyla oluşturun.
+  2) İmzalı bir sürümü (AAB) en az "Dahili test" kanalına yükleyin
+     (abonelik ürünleri, faturalandırma kütüphanesi içeren bir sürüm
+     yüklenmeden oluşturulamaz).
+  3) Para kazanma → Ürünler → Abonelikler bölümünde iki abonelik oluşturun:
+       Ürün kimliği: qiblio_premium_monthly  → aylık, otomatik yenilenen
+                     bir temel plan (base plan)
+       Ürün kimliği: qiblio_premium_yearly   → yıllık, otomatik yenilenen
+                     bir temel plan
+     Fiyatları belirleyip temel planları ETKİNLEŞTİRİN.
+     (Farklı kimlik kullanırsanız panelde Ayarlar → Premium → Ürünler
+     listesini aynı kimliklerle güncelleyin.)
+  4) Lisans testi: Ayarlar → Lisans testi bölümüne test edecek Gmail
+     hesaplarını ekleyin. Bu hesapların alımları "test satın alımı" olur
+     ve ücret çekilmez.
+
+6.2 Google Cloud hizmet hesabı
+  1) https://console.cloud.google.com → yeni proje (ör. qiblio-billing).
+  2) API'ler ve Hizmetler → Kitaplık → "Google Play Android Developer API"
+     → Etkinleştir.
+  3) IAM ve Yönetici → Hizmet hesapları → Hizmet hesabı oluştur (rol
+     vermeniz gerekmez).
+  4) Hesaba tıklayın → Anahtarlar → Anahtar ekle → JSON. İnen dosyayı
+     play-service-account.json adıyla kaydedin.
+  5) Play Console → Kullanıcılar ve izinler → Yeni kullanıcı davet et →
+     hizmet hesabının e-postasını girin → uygulamayı seçin → şu izinleri
+     verin: "Finansal verileri görüntüleme" ve "Siparişleri ve abonelikleri
+     yönetme". (İzin adları Play Console sürümüne göre küçük farklılık
+     gösterebilir.) İzinlerin etkinleşmesi birkaç saat sürebilir.
+
+6.3 Sunucu
+  1) JSON dosyasını sunucuda server/secrets/ klasörüne koyun ve izinlerini
+     daraltın:
+       sudo chown 10001:10001 secrets/play-service-account.json
+       sudo chmod 400 secrets/play-service-account.json
+  2) .env:
+       PLAY_PACKAGE_NAME=com.qiblio.app
+       PLAY_SERVICE_ACCOUNT_FILE=/run/secrets/qiblio/play-service-account.json
+       ALLOW_TEST_PURCHASES=false     (canlı sunucu)
+  3) docker compose up -d   (ayarları yeniden okumak için)
+  4) Panel → Yönetim → Premium ve abonelikler: "Google Play doğrulaması:
+     Hazır" görünmeli. Ayarlar → Premium → "Premium satışını aç" → Kaydet.
+
+6.4 Test ve canlı ortamı ayırma
+  • Önerilen: ayrı bir TEST sunucusu (ayrı alan adı, ayrı .env, ayrı
+    veritabanı) kurun ve orada ALLOW_TEST_PURCHASES=true yapın. Test
+    derlemesini qiblio.serverUrl=https://test-panel.alanadiniz.com ile alın.
+  • Canlı sunucuda ALLOW_TEST_PURCHASES=false kalmalıdır: lisans testçisi
+    alımları reddedilir ve premium açmaz; panelde "Test: Evet" olarak görünür.
+  • Abonelik yenilemeleri ve iadeler: Google Play uygulamaya haber vermeden
+    yenileme/iade yapar. Sunucu, uygulama premium durumunu sorduğunda
+    abonelikleri Google Play'den yeniden denetler: süresi dolmuş görünen
+    otomatik yenilenenleri en fazla saatte bir, etkin olanları en fazla
+    günde bir. Gerçek zamanlı geliştirici bildirimleri (RTDN, Pub/Sub) bu
+    sürümde kullanılmaz.
+
+--------------------------------------------------------------------
+7. QURAN FOUNDATION (KELİME KELİME ANLAMLAR)
+--------------------------------------------------------------------
+İsteğe bağlıdır. Tanımlanmazsa Ayet incelemesindeki kelime anlamları
+"şu anda kullanılamıyor" olarak görünür; diğer her şey çalışır.
+  1) https://api-docs.quran.foundation adresinden geliştirici hesabı açıp
+     bir uygulama (client) oluşturun; client ID ve client secret alın.
+     Kullanım koşullarını (atıf vb.) okuyup kabul edin.
+  2) .env:
+       QF_CLIENT_ID=…
+       QF_CLIENT_SECRET=…
+       QF_ENV=production     (test anahtarları için: prelive)
+  3) docker compose up -d
+  Anahtarlar YALNIZCA sunucuda durur; uygulama kelime anlamlarını sunucu
+  üzerinden alır (uygulamanın içinde anahtar yoktur). Sonuçlar sunucuda 7 gün,
+  cihazda 30 gün önbelleklenir.
+
+--------------------------------------------------------------------
+8. CAMİ HARİTASI KARO SUNUCUSU
+--------------------------------------------------------------------
+Varsayılan olarak OpenStreetMap karoları (tile.openstreetmap.org) kullanılır.
+OSM'nin kullanım politikası yoğun/ticari kullanımı kısıtlar; uygulamanız çok
+kullanıcıya ulaşırsa bir karo sağlayıcısı (ör. MapTiler, Stadia Maps,
+Thunderforest veya kendi karo sunucunuz) kullanın:
+    qiblio.mapTileUrl=https://karo.saglayici.com/stil/      (sonunda / olmalı;
+    uygulama {z}/{x}/{y}.png ekler)
+Sağlayıcı anahtar istiyorsa ve anahtar URL'de geçiyorsa, bu anahtar
+uygulamanın içinde görünür olur: yalnızca alan adı/paket adı kısıtlaması
+yapılabilen, harita karosu için ayrılmış bir anahtar kullanın.
+Cami verileri Overpass API'den (OpenStreetMap) gelir; sahte veri üretilmez.
+Ayrıntı: API_VE_SERVISLER.txt.
+
+--------------------------------------------------------------------
+9. GÜNCELLEME
+--------------------------------------------------------------------
+Sunucu:
+  1) Önce yedek: docker compose exec server flask --app wsgi backup
+  2) Yeni server/ dosyalarını kopyalayın (.env ve secrets/ klasörünüze
+     dokunmayın).
+  3) docker compose up -d --build
+  Veritabanı şeması açılışta otomatik doğrulanır; veriler qiblio-data
+  biriminde, sertifikalar caddy-data biriminde kalır.
+Uygulama: versionCode'u artırıp yeni sürümü Play Console'a yükleyin.
+
+--------------------------------------------------------------------
+10. KURULUMU DOĞRULAMA LİSTESİ
+--------------------------------------------------------------------
+  [ ] https://panel.alanadiniz.com/healthz → {"ok": true, ...}
+  [ ] https://panel.alanadiniz.com/admin → giriş sayfası açılıyor (kilit simgesi)
+  [ ] İlk yönetici ile giriş yapıldı, Hesabım → 2FA açıldı
+  [ ] Gösterge panelinde sarı uyarı kalmadı (ya da bilinçli olarak kabul edildi)
+  [ ] Onay kuyruğundaki içerikler kontrol edilip onaylandı
+  [ ] Uygulama sunucu adresiyle derlendi; Profil → Eğitim merkezi'nde
+      onaylanan içerikler görünüyor
+  [ ] .env'in bir kopyası güvenli yerde; gece yedeği zamanlandı
+  [ ] (Premium) Lisans testçisi hesabıyla TEST sunucusunda satın alma
+      denendi; canlı sunucuda ALLOW_TEST_PURCHASES=false
+
+--------------------------------------------------------------------
+11. SORUN GİDERME
+--------------------------------------------------------------------
+  • Panel açılmıyor / sertifika hatası: DNS A kaydı sunucu IP'sini mi
+    gösteriyor (https://dnschecker.org ile bakabilirsiniz)? 80 ve 443 açık mı?
+    Ayrıntı: docker compose logs caddy. DNS düzelince Caddy kendiliğinden
+    yeniden dener; isterseniz: docker compose restart caddy
+  • Sunucu başlamıyor: docker compose logs server. "Eksik ortam
+    değişkeni" görüyorsanız .env'deki anahtarları kontrol edin (ya da
+    sudo bash kurulum.sh'yi yeniden çalıştırın; eksikleri tamamlar).
+  • Panelde giriş yapınca hemen çıkış oluyor: HTTPS olmadan
+    QIBLIO_COOKIE_SECURE=true çerezi engeller. Adrese https:// ile girin.
+  • Uygulama sunucuya bağlanmıyor: adres https ile mi başlıyor, sertifika
+    geçerli mi, APK bu adresle mi derlendi?
+  • "Google Play doğrulaması: Yapılandırılmadı": JSON dosyası yolu, dosya
+    izinleri (UID 10001) ve PLAY_PACKAGE_NAME'i kontrol edin.
+  • Ezan dosyası yüklenmiyor (413 hatası): kendi ters vekilinizi
+    kullanıyorsanız gövde sınırını (client_max_body_size) 20 MB yapın.
+  • Diğer konular: SIK_SORULAN_SORULAR.txt

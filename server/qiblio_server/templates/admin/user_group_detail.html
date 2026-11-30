@@ -1,0 +1,29 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf, danger_delete with context %}
+{% block title %}{{ group.name }}{% endblock %}{% block heading %}<a href="{{ url_for('admin.user_groups') }}">Kullanıcı grupları</a> › {{ group.name }}{% endblock %}
+{% block content %}
+<div class="grid2">
+<section class="card"><h2>Üyeler ({{ members|length }})</h2>
+  {% if used %}<p class="small">Bu grup Mevlid-i Şerif erişiminde seçili.</p>{% endif %}
+  <table><tr><th>E-posta</th><th>Eklenme</th><th>Durum</th>{% if can('users.manage') %}<th></th>{% endif %}</tr>
+  {% for m in members %}<tr><td><a href="{{ url_for('admin.user_detail', uid=m.id) }}">{{ m.email }}</a></td><td>{{ fmt_ts(m.added_at) }}</td><td>{{ 'Etkin' if m.is_active else 'Devre dışı' }}</td>
+    {% if can('users.manage') %}<td><form method="post" action="{{ url_for('admin.user_group_action', gid=group.id) }}">{{ csrf() }}<input type="hidden" name="action" value="remove_member"><input type="hidden" name="user_id" value="{{ m.id }}"><button class="btn ghost small" type="submit">Çıkar</button></form></td>{% endif %}</tr>
+  {% else %}<tr><td colspan="4" class="muted">Bu grupta üye yok.</td></tr>{% endfor %}</table>
+  {% if can('users.manage') %}
+  <form method="post" action="{{ url_for('admin.user_group_action', gid=group.id) }}">{{ csrf() }}<input type="hidden" name="action" value="add_member">
+    <label class="field"><span>Üye ekle (uygulama hesabının e-postası)</span><input type="email" name="email" maxlength="254" required></label>
+    <button class="btn" type="submit">Ekle</button>
+  </form>
+  {% endif %}
+</section>
+{% if can('users.manage') %}
+<section class="card"><h2>Grup bilgileri</h2>
+  <form method="post" action="{{ url_for('admin.user_group_action', gid=group.id) }}">{{ csrf() }}<input type="hidden" name="action" value="update">
+    <label class="field req"><span>Grup adı *</span><input type="text" name="name" value="{{ group.name }}" maxlength="80" required></label>
+    <label class="field"><span>Açıklama</span><input type="text" name="description" value="{{ group.description or '' }}" maxlength="300"></label>
+    <button class="btn" type="submit">Kaydet</button>
+  </form>
+  {{ danger_delete(url_for('admin.user_group_action', gid=group.id), 'Grubu sil', 'Grup ve üyelik kayıtları silinir; kullanıcı hesapları silinmez.') }}
+</section>
+{% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import pager with context %}
+{% block title %}Kullanıcılar{% endblock %}{% block heading %}Kullanıcılar{% endblock %}
+{% block content %}
+<section class="card">
+  <form method="get" class="filters"><input name="q" value="{{ q }}" placeholder="E-posta veya ad ara"><button class="btn" type="submit">Ara</button></form>
+  <p class="muted small">Toplam {{ total }} hesap. Kullanıcıların ibadet kayıtları şifreli saklanır ve bu panelde gösterilmez.</p>
+  <table><tr><th>E-posta</th><th>Kayıt</th><th>Son giriş</th><th>Son eşitleme</th><th>Cihaz</th><th>Durum</th></tr>
+  {% for u in rows %}<tr><td><a href="{{ url_for('admin.user_detail', uid=u.id) }}">{{ u.email }}</a></td><td>{{ fmt_ts(u.created_at, False) }}</td><td>{{ fmt_ts(u.last_login_at) }}</td><td>{{ fmt_ts(u.last_sync_at) }}</td><td>{{ u.devices }}</td><td>{% if u.is_active %}<span class="badge s-published">Etkin</span>{% else %}<span class="badge s-archived">Devre dışı</span>{% endif %}</td></tr>
+  {% else %}<tr><td colspan="6" class="muted">Kayıtlı kullanıcı yok.</td></tr>{% endfor %}
+  </table>
+  {{ pager(page, pages) }}
+</section>
+{% endblock %}

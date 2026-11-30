@@ -1,0 +1,11 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import badge with context %}
+{% block title %}Duyurular{% endblock %}{% block heading %}Duyurular ve bildirimler{% endblock %}
+{% block content %}
+<section class="card">
+  <p>Yayınlanan duyurular uygulamanın Duyurular ekranında görünür. "Bildirim olarak göster" seçilirse uygulama, bir sonraki eşitlemede (uygulama açıldığında veya öne getirildiğinde, en fazla saatte bir denetlenir) yerel bildirim gösterir. Anlık (push) bildirim altyapısı kullanılmaz.</p>
+  <p><a class="btn primary" href="{{ url_for('admin.announcement_form') }}">+ Yeni duyuru</a></p>
+  <table><tr><th>Başlık</th><th>Dil</th><th>Yayın aralığı</th><th>Bildirim</th><th>Durum</th></tr>
+  {% for a in rows %}<tr><td><a href="{{ url_for('admin.announcement_form', nid=a.id) }}">{{ a.title }}</a></td><td>{{ a.lang }}</td><td class="small">{{ fmt_ts(a.starts_at) }} – {{ fmt_ts(a.ends_at) }}</td><td>{{ 'Evet' if a.notify else 'Hayır' }}</td><td>{{ badge(a.status) }}{% if a.status == 'published' and a.ends_at and a.ends_at < now %} <span class="badge s-archived">süresi doldu</span>{% endif %}</td></tr>
+  {% else %}<tr><td colspan="5" class="muted">Duyuru yok.</td></tr>{% endfor %}</table>
+</section>
+{% endblock %}

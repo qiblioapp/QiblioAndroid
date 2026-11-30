@@ -1,0 +1,189 @@
+QIBLIO – SIK SORULAN SORULAR
+Sürüm 2.0.0
+====================================================================
+
+GENEL
+--------------------------------------------------------------------
+S: Uygulama sunucu olmadan çalışır mı?
+C: Evet. Namaz vakitleri, kıble, Kur'an (ilk açılışta bir kez indirilir),
+   dualar, tesbih, Esmâ-ül Hüsnâ, Hicri takvim, Ramazan, kaza/hatim/hedef
+   takibi, zekât hesaplayıcı ve cami haritası sunucusuz çalışır. Sunucu;
+   panel içerikleri (eğitim, hadis, tefsir, dini gün açıklamaları,
+   yarışma), duyurular, hesap/eşitleme, premium ve kelime anlamları içindir.
+
+S: APK neden ZIP'in içinde yok?
+C: Proje, Android SDK'sı ve internet erişimi olmayan bir ortamda hazırlandı;
+   bu yüzden derlenmiş APK eklenmedi (derlenmemiş bir dosyayı APK diye
+   vermek yanıltıcı olurdu). Android Studio ile veya GitHub Actions ile
+   birkaç dakikada üretebilirsiniz (UYGULAMA_KURULUM_KILAVUZU.txt §3).
+
+S: iPhone (iOS) sürümü var mı?
+C: Hayır. Bu proje Android uygulamasıdır; Apple StoreKit kullanılmaz.
+   Yönetim paneli ve API, ileride bir iOS uygulaması tarafından da
+   kullanılabilecek şekilde tasarlanmıştır.
+
+İÇERİK VE DİNİ DOĞRULUK
+--------------------------------------------------------------------
+S: Kur'an metnini panelden düzeltebilir miyim?
+C: Hayır, bilinçli olarak. Arapça metin Tanzil'in doğrulanmış metnidir;
+   indirilirken 114 sure / 6236 ayet ve sure başına ayet sayıları
+   denetlenir. Panelde yalnızca ayet AÇIKLAMASI, tefsir pasajı ve nüzul
+   bilgisi girilir.
+
+S: Hangi meal kullanılıyor, ticari kullanım serbest mi?
+C: Mealler Tanzil'in çeviri koleksiyonundan AlQuran.cloud üzerinden gelir
+   (Türkçe için Diyanet meali vb.). Tanzil'in koşullarına göre bu mealler
+   YALNIZCA TİCARİ OLMAYAN amaçlarla kullanılabilir; başka kullanım için
+   mütercimden veya yayıncıdan izin gerekir. Uygulamada ücretli abonelik
+   satacaksanız, yayından önce kullandığınız meallerin sahiplerinden
+   (ör. Diyanet İşleri Başkanlığı) yazılı izin alın veya kamu malı / açık
+   lisanslı bir meal seçin. Kıraat sesleri için de ticari kullanım izni
+   kontrol edilmelidir.
+
+S: Nüzul sebebi bilinmeyen ayette ne görünür?
+C: "Bu ayetin iniş sebebine dair güvenilir bir rivayet kaydı bulunmuyor."
+   Panel, "Bilinmiyor" seçiliyken metin girilmesine izin vermez; tahmin
+   yazılamaz. Tartışmalı rivayetler ayrıca işaretlenir.
+
+S: Zayıf veya uydurma hadisler nasıl gösterilir?
+C: Derecesiyle ve dereceyi veren kaynakla birlikte, uyarı kutusu içinde:
+   "bilgi amacıyla gösterilir, sahih kabul edilmemelidir". Panelde derece
+   seçmeden ve dereceyi veren kaynağı yazmadan hadis kaydedilemez.
+
+S: Tefsir ile meal karışıyor mu?
+C: Hayır. Meal (çeviri) ayetin altında meal adıyla, tefsirler ayrı bölümde
+   eser ve müellif adıyla gösterilir. Panelde de ayrı türlerdir.
+
+S: Eğitim içeriklerini kim yazdı? Doğruluğundan emin miyiz?
+C: Başlangıç içerikleri genel kabul görmüş bilgilere ve belirtilen kaynaklara
+   dayanılarak taslak olarak hazırlanmıştır ve hepsi "İncelemede" durumunda
+   gelir: hiçbiri editör kontrolü ve onayı olmadan yayınlanmaz. Lütfen her
+   birini kaynaklarıyla karşılaştırıp onaylayın, gerekirse düzeltin.
+
+S: Makine çevirisi kullanabilir miyim?
+C: Eğitim gibi açıklayıcı içeriklerde kullanabilirsiniz, ama formda
+   "Bu metin makine çevirisidir" işaretlenmelidir; uygulama metnin üstünde
+   "Makine çevirisi – editör tarafından doğrulanmadı" uyarısını gösterir.
+   Kur'an meali veya hadis metni için makine çevirisi kullanmayın.
+
+S: Hicri tarih Diyanet takviminden bir gün farklı görünüyor.
+C: Türkiye için 1447-1449 yıllarının Diyanet ay başları yerleşiktir. Başka
+   yıl veya ülke için panelde Takvim ve vakitler → Hicri takvim
+   düzeltmeleri'nden resmî ay başlangıcını girin (ayın bitişi için sonraki
+   ayın başını da). Kullanıcı ayrıca kendi cihazında ±gün düzeltmesi
+   yapabilir. Tarihler yerel gözleme göre değişebilir; uygulama bunu belirtir.
+
+NAMAZ VAKİTLERİ, KIBLE, EZAN
+--------------------------------------------------------------------
+S: Vakitler Diyanet'le birebir aynı mı?
+C: Diyanet yöntemi (açılar + temkin) uygulanır; İstanbul karşılaştırmasında
+   genellikle ±1-2 dakika içindedir. Panelde şehir için dakika düzeltmesi
+   tanımlayabilir (Namaz vakti kuralları), kullanıcı da kendi düzeltmesini
+   yapabilir.
+
+S: Kıble yönü yanlış görünüyor.
+C: Telefonu metal eşyalardan, mıknatıslı kılıflardan ve şarj aletinden
+   uzaklaştırın, uygulamadaki kalibrasyon yönergesiyle (8 çizerek) kalibre
+   edin. Pusula manyetik sapmayı otomatik düzeltir; sensör yoksa derece
+   bilgisi ve yön tarifi gösterilir.
+
+S: Ezan çalmadı, sadece bildirim geldi.
+C: Ezan dosyası indirilmemiş olabilir (Profil → Ayarlar → Ezan ve uyarı
+   sesi → İndir), o vakit "Bildirim" kipinde olabilir veya sessiz saatlerin
+   içindesiniz. Telefonun alarm ses düzeyini kontrol edin; pil
+   optimizasyonunu kapatın ve "Alarm ve hatırlatıcılar" iznini verin.
+
+S: Panelden yeni ezan sesi ekleyebilir miyim?
+C: Evet, yalnızca lisansı açık kayıtlarla (CC0, kamu malı, CC BY, CC BY-SA,
+   kendi kaydınız, yazılı izin). Kaynak sayfası ve atıf zorunludur. YouTube
+   gibi lisansı belirsiz kayıtları eklemeyin.
+
+CAMİ HARİTASI
+--------------------------------------------------------------------
+S: Bazı camiler haritada yok.
+C: Veriler OpenStreetMap'ten gelir; uygulama cami uydurmaz. Eksik camileri
+   openstreetmap.org'a herkes ekleyebilir (amenity=place_of_worship,
+   religion=muslim). Eklenen veri birkaç dakika–saat içinde görünür.
+
+S: Harita "çok fazla istek" diyor.
+C: Overpass servisi yoğun olabilir veya kısa sürede çok arama yapıldı;
+   biraz bekleyip tekrar deneyin. Çok kullanıcıya ulaştığınızda kendi karo
+   sağlayıcınızı tanımlayın (UYGULAMA_KURULUM_KILAVUZU §8).
+
+YÖNETİM PANELİ
+--------------------------------------------------------------------
+S: Panel adresine girince "güvenli değil" / sertifika hatası çıkıyor.
+C: Yerleşik Caddy sertifikayı ilk açılışta alır. Alan adının DNS A kaydı
+   sunucu IP'sini göstermiyorsa veya 80/443 portları kapalıysa alamaz.
+   DNS'i ve sağlayıcınızın güvenlik duvarını kontrol edin, sonra sunucuda:
+   cd /opt/qiblio/server && docker compose restart caddy
+   Ayrıntı için: docker compose logs caddy
+
+S: Panelin varsayılan şifresi nedir?
+C: Yoktur. İlk yönetici kurulumda (kurulum.sh sorar) veya "create-admin"
+   komutuyla, sizin belirlediğiniz şifreyle oluşturulur.
+
+S: Şifremi ve 2FA telefonumu kaybettim.
+C: Başka bir süper yönetici "Yöneticiler ve roller" sayfasından şifrenizi ve
+   2FA'nızı sıfırlayabilir. Tek süper yönetici sizseniz sunucuda:
+   docker compose exec server flask --app wsgi reset-admin-password KULLANICIADI
+
+S: Yayınladığım içerik uygulamada görünmüyor.
+C: İçerik "Yayında" mı? Uygulama içerikleri açılışta ve öne getirildiğinde
+   (en fazla saatte bir) alır; Eğitim merkezindeki yenile simgesi anında
+   alır. İçeriğin dili kullanıcının dilinde yoksa Türkçe sürümü uyarıyla
+   gösterilir.
+
+S: Bir içeriği düzenledim, uygulamada hâlâ eski hâli var.
+C: Doğru davranış: yayındaki içerik düzenlenince yeni hâli yeniden onaylanana
+   kadar eski onaylı sürüm yayında kalır. İçeriği incelemeye gönderip onaylayın.
+
+S: Editör bir içeriği silebilir mi?
+C: Hayır. Editör taslak hazırlar ve incelemeye gönderir; yayınlama, yayından
+   kaldırma ve silme yönetici yetkisidir.
+
+S: Kullanıcıların namaz kayıtlarını panelde görebilir miyim?
+C: Hayır. Kişisel ibadet kayıtları gizlidir: eşitleme verisi şifreli
+   saklanır ve panelde gösterilmez. İbadet istatistikleri yalnızca izin
+   veren cihazların anonim günlük toplamlarıdır.
+
+S: Anlık bildirim (push) gönderebilir miyim?
+C: Bu sürümde hayır (Firebase kullanılmaz). "Bildirim olarak göster"
+   işaretli duyurular, uygulama açıldığında/öne getirildiğinde yerel bildirim
+   olarak gösterilir.
+
+PREMIUM VE ÖDEME
+--------------------------------------------------------------------
+S: Premium satın alma neden görünmüyor?
+C: Google Play hizmet hesabı tanımlanmamış veya Ayarlar → Premium'da satış
+   kapalı. Bu durumda uygulama satın alma göstermez ve tüm özellikler
+   ücretsizdir. Kurulum: UYGULAMA_KURULUM_KILAVUZU §6.
+
+S: Test satın alımlarını nasıl yaparım?
+C: Play Console'da lisans testçisi ekleyin; ALLOW_TEST_PURCHASES=true olan
+   AYRI bir test sunucusu kullanın. Canlı sunucu test alımlarını reddeder.
+
+S: Abonelik yenilenince/iptal edilince sunucu nasıl öğrenir?
+C: Uygulama premium durumunu sorduğunda sunucu Google Play'den denetler:
+   süresi dolmuş görünen otomatik yenilenen abonelikleri saatte bir, etkin
+   olanları günde bir. Panelde "Yeniden doğrula" anında denetler.
+
+S: Kullanıcı başka telefona geçti, premium'u kayboldu.
+C: Aynı Qıblio hesabıyla giriş yapıp Premium ekranında "Satın alımları geri
+   yükle"ye basmalıdır (aynı Google hesabı gerekir).
+
+HESAP VE VERİLER
+--------------------------------------------------------------------
+S: Kullanıcı şifresini unuttu.
+C: Bu sürümde e-posta ile şifre sıfırlama yoktur. Kullanıcı yeni hesap
+   açabilir; cihazdaki kayıtları silinmez, "Dosyaya kaydet" yedeğiyle de
+   taşınabilir. İsterse eski hesabı panelden silebilirsiniz.
+
+S: Kayıtlar bir cihazda silinince diğerinde de silinir mi?
+C: Hayır. Eşitleme birleştirme yönlüdür; silme işlemleri diğer cihaza
+   taşınmaz (bilinen sınırlama).
+
+S: Sunucu verilerini nasıl yedeklerim?
+C: VERITABANI_VE_YEDEKLEME.txt — panelden "Şimdi yedek al", komutla
+   "backup", gece zamanlanmış görev; ezan dosyalarını ayrıca arşivleyin;
+   .env'deki QIBLIO_DATA_KEY'i kaybetmeyin.

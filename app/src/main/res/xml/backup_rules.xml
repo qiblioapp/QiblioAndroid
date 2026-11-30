@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Backup rules for Android 11 and lower (same policy as data_extraction_rules.xml). -->
+<full-backup-content>
+    <include domain="file" path="datastore/" />
+    <exclude domain="file" path="datastore/qiblio_secure.preferences_pb" />
+    <include domain="database" path="qiblio.db" />
+    <include domain="database" path="qiblio_platform.db" />
+</full-backup-content>

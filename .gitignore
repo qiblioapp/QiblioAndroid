@@ -1,0 +1,27 @@
+# Gradle / Android Studio
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+# Signing keys must never be committed
+*.jks
+*.keystore
+keystore.properties
+# …except the shared DEBUG key (test builds only, not secret; see app/signing/README.txt)
+!app/signing/debug.keystore
+# Server secrets and runtime data must never be committed
+server/.env
+server/secrets/*
+!server/secrets/README.txt
+server/data/
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+.pytest_cache/

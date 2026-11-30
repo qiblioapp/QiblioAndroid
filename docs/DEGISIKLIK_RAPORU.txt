@@ -1,0 +1,214 @@
+NOT (2.1.0): Bu dosya 2.0.0 sürümünün eksiklik analizini ve değişikliklerini
+anlatır. 2.1.0 çalışmasının raporu (özellik bazında durumlar, düzeltilen
+hatalar, veritabanı, güvenlik, lisanslar, testler ve bekleyen işler):
+docs/GELISTIRME_RAPORU.md
+
+QIBLIO 2.0.0 – EKSİKLİK ANALİZİ VE DEĞİŞİKLİK RAPORU
+====================================================================
+
+1. BAŞLANGIÇ DURUMU (SÜRÜM 1.0.0) VE TESPİT EDİLEN EKSİKLER
+--------------------------------------------------------------------
+Mimari: Kotlin + Jetpack Compose (Material 3), MVVM + temiz mimari
+(domain/data/ui), Hilt, Room, DataStore, Retrofit, Coroutines/Flow, Media3.
+Sunucu, yönetim paneli ve hesap sistemi yoktu; tüm veriler cihazdaydı.
+
+Talimatın bölümlerine göre v1 durumu:
+  §1 Tasarım ........... Zümrüt/altın tema, açık/koyu, RTL vardı.
+                         EKSİK: lacivert ve krem dengesi, yazı boyutu ayarı.
+  §2 Yönetim paneli .... YOKTU.
+  §3 Kıble ............. Vardı (sensör, manyetik sapma, kalibrasyon, manuel
+                         konum, testli). Korundu.
+  §4 Namaz vakitleri ... Vardı (saniyeli sayaç, 16 yöntem, Hanefi/standart,
+                         düzeltmeler, şehir seçimi, çevrimdışı, bildirim,
+                         yaz saati). EKSİK: ezanlı bildirim, merkezî
+                         (ülke/şehir) kural yönetimi.
+  §5 Ezan .............. YOKTU (telif nedeniyle hiç kayıt yoktu).
+  §6 Cami haritası ..... YOKTU.
+  §7 Tesbih ............ Temel sayaç vardı. EKSİK: Salavat, Lâ ilâhe
+                         illallah, özel zikir, ses, günlük/haftalık
+                         istatistik, geçmiş.
+  §8 Günün ayeti/hadisi  Vardı (kaynaklı). EKSİK: açıklama, tefsir, nüzul,
+                         bağlam, hadis derecesinin ayrıntılı gösterimi,
+                         yönetilebilir içerik.
+  §9 Kur'an ............ Okuma, meal, arama, favori, son okunan, paylaşım
+                         vardı. EKSİK: kelime anlamları, tefsir, nüzul,
+                         iniş sırası, hatim takibi.
+  §10 Dualar ........... Kur'an + Sünnet duaları vardı. EKSİK: 10 kategori.
+  §11 Hicri takvim ..... Ümmü'l-Kurâ + elle kaydırma. HATA: Türkiye'deki
+                         resmî tarihlerle 1 gün fark (ör. Ramazan 1447);
+                         yönetilebilir düzeltme sistemi yoktu.
+  §12 Eğitim ........... YOKTU.
+  §13 Kişisel takip .... Günlük namaz takibi vardı. EKSİK: aylık istatistik,
+                         kaza, hatim, hedefler.
+  §14 Çoklu dil ........ 12 dil + eksik çeviri denetleyen üreteç vardı.
+                         EKSİK: panel içerikleri için çok dilli yapı ve
+                         makine çevirisi işareti.
+  §15 Ek özellikler .... Esmâ (99 isim), Ramazan imsakiyesi, favoriler,
+                         bildirimler vardı. EKSİK: sahur/iftar geri sayımı,
+                         zekât/fitre, rehberler, çocuk içerikleri, yarışma,
+                         genel arama, hesap/eşitleme, yedekleme, geri
+                         bildirim, yazı boyutu.
+  §16 Satın alma ....... YOKTU.
+  §17 Güvenlik ......... Uygulama tarafı iyi (anahtar yok, izinler asgari).
+                         Sunucu olmadığı için sunucu güvenliği yoktu.
+  §19 Testler .......... Uygulama birim testleri vardı; panel/sunucu yoktu.
+  §20 Belgeler ......... Yalnızca README.
+
+2. YAPILAN GELİŞTİRMELER
+--------------------------------------------------------------------
+2.1 Yeni: Qıblio sunucusu ve yönetim paneli (server/)
+  • Flask 3.1 + SQLite (WAL), Docker/Compose, gunicorn, root olmayan
+    kullanıcı, sağlık denetimi. Ayrıntı: ADMIN_KULLANIM_KILAVUZU.txt.
+  • 6 menü grubu, 23 menü girişi; tüm sayılar veritabanından; sahte istatistik
+    veya işlevsiz düğme yok (bkz. 3. bölümdeki doğrulamalar).
+  • İçerik iş akışı, rol tabanlı yetki, kayıt (audit), yedekleme,
+    içe/dışa aktarma, premium yönetimi, ayarlar.
+  • Uygulama API'si: yapılandırma, artımlı içerik eşitleme (ETag), duyurular,
+    ezan dosyaları, hesap, şifreli eşitleme, satın alma doğrulama,
+    geri bildirim, anonim istatistik, kelime anlamı vekili.
+  • 109 başlangıç içeriği "İncelemede" (otomatik yayın yok).
+
+2.2 Android uygulaması (mevcut yapı korunarak eklendi)
+  • data/platform/: ikinci Room veritabanı (qiblio_platform.db, yıkıcı
+    göç yok), Retrofit API, şifreli jeton deposu (Keystore AES-GCM),
+    yedek birleştirme, ezan kataloğu, faturalandırma (Play Billing 8),
+    cami/tefsir/ezan servisleri.
+  • domain/: resmî Hicri takvim motoru (Diyanet 1447-1449 yerleşik + sunucu
+    düzeltmeleri), namaz kuralları, zekât hesaplayıcı, ayet referansı ve
+    iniş sırası, Ramazan geri sayımı, dini gün anahtarları.
+  • ui/platform/: cami haritası, eğitim merkezi, makale, yarışma, ayet
+    incelemesi, konulara göre dualar, genel arama, zekât, kaza, hatim,
+    hedefler, istatistikler, hesap, premium, geri bildirim, duyurular, ezan
+    ayarları, görünüm ayarları.
+  • Mevcut ekranlara entegrasyon: ana sayfa (Ramazan modu, bakım uyarısı),
+    Kur'an okuyucu (ayet incelemesi düğmesi), tesbih (istatistik, ses, özel
+    zikir), Hicri takvim (resmî takvim notu, gün açıklamaları), Ramazan
+    (canlı sayaç), profil (yeni bölümler, panel özellik anahtarları), bildirim
+    zamanlayıcı (ezan kipleri, sessiz saatler), kaynaklar ekranı.
+  • i18n: tüm yeni metinler 12 dilde (689 anahtar); RTL korunur.
+
+2.3 Bu teslimattaki son düzeltmeler (son denetimde bulunan hatalar)
+  1) Panel: incelemeye gönderilmemiş taslakta "Onayla ve yayınla" düğmesi
+     görünüyor, basınca hata veriyordu → yalnızca yayın mümkünse görünüyor
+     (test eklendi).
+  2) Panelde Ayarlar → Özellikler anahtarları ve Bakım duyurusu uygulamada
+     hiçbir etki yapmıyordu (işlevsiz ayar) → uygulama artık bu ayarlara
+     uyuyor: ilgili girişleri gizliyor, kelime anlamlarını kapatıyor,
+     hesap/eşitlemeyi kapatıyor (dosya yedeği açık kalıyor), duyuruları
+     durduruyor, ana sayfada bakım uyarısı gösteriyor.
+  3) Uygulama panel verilerini yalnızca süreç ilk açıldığında alıyordu →
+     uygulama öne geldiğinde de (bölüm başına en fazla saatte bir) alıyor.
+  4) Abonelik yenilemeleri sunucuya hiç yansımıyordu (ilk dönem sonunda
+     premium düşüyordu) → sunucu süresi dolan otomatik yenilenen abonelikleri
+     saatte bir, etkin abonelikleri günde bir Google Play'den denetliyor;
+     iade/iptal de yakalanıyor (3 test eklendi).
+  5) Kurulum belgesindeki anahtar üretme komutu, anahtarlar henüz yokken
+     sunucu başlamadığı için çalışmıyordu → ayar gerektirmeyen
+     "python -m qiblio_server.keys" eklendi (test eklendi).
+  6) Yedekten geri yüklemede yedekteki eski yönetici oturumları geçerli
+     kalabiliyordu → geri yüklemeden sonra tüm yönetici oturumları siliniyor
+     (test eklendi).
+  7) Hicri takvim notu, Diyanet tarihleri kullanılırken bile "Ümmü'l-Kurâ'ya
+     göre hesaplanır" diyordu → resmî takvim kullanılan bölgede doğru not.
+  8) Sahur/iftar geri sayımı yoktu → Ramazan ekranında ve Ramazan boyunca
+     ana sayfada saniyeli sayaç (yaz saati testli).
+  9) Panelden girilen dini gün açıklamaları ve hadisler uygulamada yalnızca
+     aramayla bulunabiliyordu → Eğitim merkezinde "Hadisler" ve "Mübarek gün
+     ve geceler" listeleri; takvimdeki gün kartından açıklamaya geçiş.
+  10) Yarışmada "Tekrar oyna" aynı 10 soruyu karıştırıyordu → her oyunda
+      tüm sorulardan yeni 10 soru.
+  11) Süresiz yönetici premium'u "— tarihine kadar" görünüyordu →
+      "(süresiz)".
+  12) Panel hadis kaynağı uygulamada ham anahtar ("bukhari 1") olarak
+      görünüyordu → 12 dilde eser adı.
+  13) Tanzil meal koşulları (yalnızca ticari olmayan kullanım, kaynağa
+      bağlantı) uygulamada belirtilmiyordu → kaynaklar ekranında 12 dilde
+      açıklama ve tanzil.net/trans bağlantısı; OSM/Overpass/ezan/tefsir
+      kaynakları eklendi.
+  14) Konteyner kullanıcısının sabit UID'si yoktu (Play anahtar dosyası
+      izinleri ayarlanamıyordu) → UID/GID 10001; kullanılmayan
+      QIBLIO_PUBLIC_BASE_URL kaldırıldı; .env.example tamamlandı; CI'ye
+      harita karo değişkeni eklendi.
+  15) Kurulum kılavuzundaki "sudo apt install caddy" adımı standart Ubuntu'da
+      çalışmayabiliyordu (Caddy varsayılan paket deposunda yok) ve kurulum
+      çok sayıda elle adım içeriyordu → HTTPS için yerleşik Caddy konteyneri
+      (sertifika otomatik) ve tek komutluk rehberli kurulum betiği
+      (server/kurulum.sh) eklendi; kılavuz buna göre yeniden yazıldı.
+  16) GitHub Actions her derlemede yeni bir test imza anahtarı ürettiği için
+      sonraki test APK'ları eskisinin üzerine kurulamıyordu (önce silmek,
+      yani kayıtları kaybetmek gerekiyordu) → projeye ortak test imza
+      anahtarı (app/signing/debug.keystore) eklendi.
+
+2.4 Geliştirme sırasında giderilen diğer hatalar (özet)
+  Jinja makrolarında CSRF bağlamı, API gövde doğrulaması, yedek adı
+  çakışması, Room @Transaction kullanımı, işlem içinde VACUUM tetikleyen
+  tablo temizleme, eşitleme 409 döngüsü, GlobalScope kullanımı, K2 akıllı
+  dönüşüm riski, ezan listesi yenilenmemesi, yinelenen çeviri anahtarları,
+  Android metinlerinde ham "%" karakteri, Arapça meal etiketinin
+  (Tefsîr el-Müyesser) yanlış adlandırılması, doğrulanamayan kaynak
+  bağlantısının kaldırılması.
+
+3. DOĞRULAMALAR
+--------------------------------------------------------------------
+  • Panelde her menü sayfası ve her form uçtan uca test istemcisiyle
+    çalıştırıldı (50 sayfa yüklendi; iş akışı, yetki, yedek, yükleme,
+    satın alma testleri). Ayrıntı: TEST_SONUCLARI.txt.
+  • Kılavuzdaki her menü, düğme ve alan adı şablonlardaki gerçek metinlerle
+    karşılaştırıldı.
+  • Diyanet 1447/1448 ay başları ve dini günleri (Miraç 4 Ocak, Berat
+    22 Ocak, Kadir 5 Mart, Kurban 16 Mayıs, Aşure 15 Haziran 2027) testle
+    doğrulandı; takvimin gün atlamadığı denetlendi.
+
+4. BİLİNEN EKSİKLER VE SINIRLAR (GİZLENMEDEN)
+--------------------------------------------------------------------
+  1) Android derlemesi (Gradle) bu ortamda çalıştırılamadı: Android SDK ve
+     internet yok. Etki alanı mantığı 45 birim testiyle derlenip çalıştırıldı;
+     arayüz kodu sözdizimi ve içe aktarma denetimlerinden geçti, ancak tam
+     derleme Android Studio'da veya GitHub Actions'ta yapılmalıdır. İlk
+     derlemede bir kütüphane sürümü/API uyumsuzluğu çıkarsa düzeltilmesi
+     gerekebilir.
+  2) Yeni ekranlar için cihaz üstü (instrumented) uçtan uca test yazılmadı;
+     yalnızca mevcut açılış testi var. Sunucu tarafında uçtan uca akışlar
+     test istemcisiyle sınanıyor.
+  3) Anlık bildirim (FCM) ve arka planda periyodik eşitleme (WorkManager)
+     yok: içerik/duyuru, uygulama açılınca veya öne gelince alınır.
+  4) Google Play RTDN (Pub/Sub) yok; yerine periyodik yeniden denetim var.
+  5) Bulut eşitleme silmeleri diğer cihazlara taşımaz.
+  6) Esmâ-ül Hüsnâ sesli okuma yok (lisanslı kayıt bulunmadı).
+  7) Namaz/abdest rehberi resimsiz, numaralı adım kartlarıdır; görsel/
+     animasyon eklemek için lisanslı veya özgün çizim gerekir.
+  8) Uygulama hesaplarında e-posta doğrulama ve şifre sıfırlama yok.
+  9) Eğitim başlangıç içerikleri yalnızca Türkçe; diğer diller için çeviri
+     ve tüm içerikler için editör kontrolü gerekir. Panel hadis/dua
+     başlangıç içeriği örnek düzeyindedir (uygulamanın kendi doğrulanmış
+     dua kataloğu ve günün hadisi kaynağı ayrıca vardır).
+  10) Resmî Hicri düzeltmeler yalnızca Türkiye 1447-1449 için yerleşik;
+      sonraki yıllar panelden girilmelidir.
+  11) Mealler (Tanzil koleksiyonu) yalnızca ticari olmayan kullanım içindir:
+      ücretli abonelik satmadan önce meal sahiplerinden izin alınmalı veya
+      kamu malı/açık lisanslı meal seçilmelidir. Kıraat seslerinin ticari
+      kullanım izni de kontrol edilmelidir.
+  12) "8K" görsel hedefi: arayüz vektörel (Compose) çizildiği için her
+      çözünürlükte keskindir; projede yüksek çözünürlüklü fotoğraf/illüstrasyon
+      dosyası yoktur.
+  13) iOS sürümü (StoreKit) ve web ödeme altyapısı kapsam dışıdır; proje
+      Android uygulamasıdır.
+  14) OpenStreetMap karo ve Overpass kullanım politikaları geçerlidir;
+      yüksek trafikte ücretli karo sağlayıcısı gerekir.
+
+5. TAMAMLAMAK İÇİN GEREKENLER (ANAHTARLAR VE SERVİSLER)
+--------------------------------------------------------------------
+  Zorunlu (sunucu ve yayın için):
+    • Linux sunucu + Docker, alan adı, HTTPS sertifikası
+    • QIBLIO_SECRET_KEY ve QIBLIO_DATA_KEY (komutla üretilir)
+    • Google Play Console geliştirici hesabı ve imza anahtarı
+  Premium için:
+    • Play Console'da qiblio_premium_monthly / qiblio_premium_yearly
+      abonelikleri
+    • Google Cloud hizmet hesabı JSON anahtarı (Android Publisher API,
+      Play Console'da finansal veri + sipariş/abonelik yönetimi izinleri)
+  İsteğe bağlı:
+    • Quran Foundation client ID/secret (kelime kelime anlamlar)
+    • Harita karo sağlayıcısı (yüksek trafik)
+    • Her yıl Diyanet'in açıkladığı fitre tutarı (panelden)
+    • Meal ve kıraat sesi ticari kullanım izinleri (ücretli dağıtım için)

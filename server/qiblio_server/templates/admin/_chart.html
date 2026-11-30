@@ -1,0 +1,7 @@
+{% macro bars(title, values, heights, unit='') %}
+<figure class="chart"><figcaption>{{ title }}</figcaption>
+<svg viewBox="0 0 {{ values | length * 12 }} 130" preserveAspectRatio="none" role="img" aria-label="{{ title }}">
+  {% for h in heights %}<rect x="{{ loop.index0 * 12 + 1 }}" y="{{ 125 - h }}" width="10" height="{{ h if h > 0 else 0 }}" rx="2"><title>{{ values[loop.index0] }}{{ unit }}</title></rect>{% endfor %}
+  <line x1="0" y1="125.5" x2="{{ values | length * 12 }}" y2="125.5"/>
+</svg></figure>
+{% endmacro %}

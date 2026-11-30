@@ -1,0 +1,19 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Geri bildirimler{% endblock %}{% block heading %}Geri bildirimler{% endblock %}
+{% block content %}
+{% set labels = {'new': 'Yeni', 'in_progress': 'İnceleniyor', 'done': 'Tamamlandı', 'spam': 'İstenmeyen'} %}
+{% set kinds = {'wish': 'Dilek', 'idea': 'Öneri', 'complaint': 'Şikâyet', 'bug': 'Hata bildirimi', 'content_error': 'İçerik hatası', 'other': 'Diğer'} %}
+<section class="card">
+  <p class="muted">Gizlilik politikası gereği <b>Tamamlandı</b> veya <b>İstenmeyen</b> olarak işaretlenen geri bildirimler, gönderildikleri tarihten 30 gün sonra otomatik olarak silinir. Yeni ve incelenen kayıtlar silinmez.</p>
+  <nav class="tabs">{% for k, v in labels.items() %}<a class="{{ 'active' if status == k }}" href="{{ url_for('admin.feedback', status=k) }}">{{ v }}</a>{% endfor %}<a class="{{ 'active' if status == 'all' }}" href="{{ url_for('admin.feedback', status='all') }}">Tümü</a></nav>
+  {% for f in rows %}
+  <article class="feedback">
+    <header><b>{{ kinds.get(f.kind, f.kind) }}</b> · {{ fmt_ts(f.created_at) }} · {{ f.lang or '' }} · v{{ f.app_version or '?' }} {% if f.contact %}· İletişim: {{ f.contact }}{% endif %}</header>
+    <p class="pre">{{ f.message }}</p>
+    <form method="post" action="{{ url_for('admin.feedback_update', fid=f.id, status=status) }}" class="inline-form">{{ csrf() }}
+      <select name="status">{% for k, v in labels.items() %}<option value="{{ k }}" {{ 'selected' if f.status == k }}>{{ v }}</option>{% endfor %}</select>
+      <input name="note" value="{{ f.note or '' }}" placeholder="İç not"><button class="btn small" type="submit">Güncelle</button></form>
+  </article>
+  {% else %}<p class="muted">Bu durumda geri bildirim yok.</p>{% endfor %}
+</section>
+{% endblock %}

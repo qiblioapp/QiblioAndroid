@@ -1,0 +1,15 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Doğrulama kodu{% endblock %}
+{% block auth %}
+<div class="auth-card">
+  <h1>İki adımlı doğrulama</h1>
+  <p class="muted">Kimlik doğrulayıcı uygulamanızdaki 6 haneli kodu girin.</p>
+  {% if error %}<div class="flash error">{{ error }}</div>{% endif %}
+  <form method="post" class="stack">
+    {{ csrf() }}
+    <label class="field"><span>Kod</span><input name="code" inputmode="numeric" pattern="[0-9 ]{6,7}" autocomplete="one-time-code" required autofocus></label>
+    <button class="btn primary wide" type="submit">Doğrula</button>
+  </form>
+  <form method="post" action="{{ url_for('admin.logout') }}">{{ csrf() }}<button class="btn ghost wide" type="submit">Vazgeç</button></form>
+</div>
+{% endblock %}

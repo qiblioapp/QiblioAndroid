@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{% block title %}Yönetim{% endblock %} · Qıblio</title>
+<link rel="stylesheet" href="{{ url_for('admin.static', filename='admin.css') }}">
+<script src="{{ url_for('admin.static', filename='admin.js') }}" defer></script>
+</head>
+<body>
+{% if g.admin %}
+<div class="layout">
+  <aside class="sidebar">
+    <a class="brand" href="{{ url_for('admin.dashboard') }}">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M40 10a22 22 0 1 0 14 39A18 18 0 1 1 40 10z" fill="currentColor"/><path d="M46 22l2.4 5 5.5.8-4 3.9.9 5.4-4.8-2.6-4.9 2.6.9-5.4-3.9-3.9 5.4-.8z" fill="currentColor"/></svg>
+      <span>Qıblio<small>Yönetim Paneli</small></span>
+    </a>
+    <input type="checkbox" id="navcb" class="nav-cb">
+    <label for="navcb" class="nav-btn">☰ Menü</label>
+    <nav class="nav">
+      {% for group, items in NAV %}
+        {% set shown = [] %}
+        {% for perm, ep, label in items %}{% if can(perm) %}{% set _ = shown.append((ep, label)) %}{% endif %}{% endfor %}
+        {% if shown %}
+        <div class="nav-group"><div class="nav-title">{{ group }}</div>
+          {% for ep, label in shown %}<a href="{{ nav_url(ep) }}" class="{% if request.path == nav_url(ep) %}active{% endif %}">{{ label }}</a>{% endfor %}
+        </div>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="crumb">{% block heading %}{% endblock %}</div>
+      <div class="who">
+        <a href="{{ url_for('admin.account') }}">{{ g.admin.display_name }} · {{ ROLE_LABELS[g.admin.role] }}</a>
+        <form method="post" action="{{ url_for('admin.logout') }}" class="inline">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <button class="btn ghost small" type="submit">Çıkış</button>
+        </form>
+      </div>
+    </header>
+    <main class="content">
+      {% include "admin/_flash.html" %}
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+</div>
+{% else %}
+<main class="auth">
+  {% include "admin/_flash.html" %}
+  {% block auth %}{% endblock %}
+</main>
+{% endif %}
+</body>
+</html>

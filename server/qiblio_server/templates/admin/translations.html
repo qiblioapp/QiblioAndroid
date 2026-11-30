@@ -1,0 +1,13 @@
+{% extends "admin/base.html" %}
+{% block title %}Çeviri durumu{% endblock %}{% block heading %}Çeviri durumu{% endblock %}
+{% block content %}
+<section class="card">
+  <form method="get" class="filters"><select name="type">{% for k, ct in CONTENT_TYPES.items() %}<option value="{{ k }}" {{ 'selected' if ctype == k }}>{{ ct.plural }}</option>{% endfor %}</select><button class="btn" type="submit">Göster</button></form>
+  <p class="muted small">✓ yayında · ○ taslak/incelemede · M makine çevirisi · – eksik. Eksik diller uygulamada "bu dilde henüz yok" uyarısıyla gösterilir; içerik sessizce başka dile çevrilmez.</p>
+  <div class="scroll"><table class="matrix"><tr><th>İçerik ({{ total }})</th>{% for l in langs %}<th>{{ l }}<br><small>{{ coverage[l] }}/{{ total }}</small></th>{% endfor %}</tr>
+  {% for key, gr in groups.items() %}<tr><td>{{ gr.title }}</td>{% for l in langs %}{% set it = gr.langs.get(l) %}
+    <td>{% if it %}<a href="{{ url_for('admin.content_edit', ctype=ctype, item_id=it.id) }}" title="{{ STATUS_LABELS[it.status] }}">{{ '✓' if it.live else '○' }}{{ 'M' if it.machine_translation }}</a>{% else %}–{% endif %}</td>{% endfor %}</tr>
+  {% else %}<tr><td class="muted">İçerik yok.</td></tr>{% endfor %}</table></div>
+  <p class="muted small">Uygulama arayüz metinleri (menüler, düğmeler) uygulamanın içinde derlenir; bunların çevirisi proje klasöründeki tools/i18n dosyalarıyla yapılır ve yeni uygulama sürümü gerektirir (bkz. Yönetici Kılavuzu).</p>
+</section>
+{% endblock %}

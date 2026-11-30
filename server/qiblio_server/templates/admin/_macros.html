@@ -1,0 +1,47 @@
+{% macro csrf() %}<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">{% endmacro %}
+
+{% macro badge(status, live=False) -%}
+<span class="badge s-{{ status }}">{{ STATUS_LABELS.get(status, status) }}</span>{% if live and status != 'published' %} <span class="badge s-live" title="Uygulamada önceki onaylı sürüm görünür">Yayında (eski sürüm)</span>{% endif %}
+{%- endmacro %}
+
+{% macro field(f, value, disabled=False) %}
+<label class="field {{ 'req' if f.required }}">
+  <span>{{ f.label }}{% if f.required %} *{% endif %}</span>
+  {% if f.kind in ('textarea', 'lines', 'steps') %}
+    <textarea name="{{ f.name }}" rows="{{ 8 if f.kind == 'textarea' else 5 }}" {{ 'disabled' if disabled }}>{{ value }}</textarea>
+  {% elif f.kind == 'arabic' %}
+    <textarea name="{{ f.name }}" rows="4" dir="rtl" lang="ar" class="arabic" {{ 'disabled' if disabled }}>{{ value }}</textarea>
+  {% elif f.kind == 'select' %}
+    <select name="{{ f.name }}" {{ 'disabled' if disabled }}>
+      <option value="">— Seçin —</option>
+      {% for k, label in f.options %}<option value="{{ k }}" {{ 'selected' if value == k }}>{{ label }}</option>{% endfor %}
+    </select>
+  {% elif f.kind == 'bool' %}
+    <span class="check"><input type="checkbox" name="{{ f.name }}" value="1" {{ 'checked' if value }} {{ 'disabled' if disabled }}> Evet</span>
+  {% elif f.kind == 'int' %}
+    <input type="number" name="{{ f.name }}" value="{{ value }}" {% if f.min is not none %}min="{{ f.min }}"{% endif %} {% if f.max is not none %}max="{{ f.max }}"{% endif %} {{ 'disabled' if disabled }}>
+  {% else %}
+    <input type="text" name="{{ f.name }}" value="{{ value }}" maxlength="{{ f.max_length }}" {{ 'disabled' if disabled }}>
+  {% endif %}
+  {% if f.help %}<small class="help">{{ f.help }}</small>{% endif %}
+</label>
+{% endmacro %}
+
+{% macro pager(page, pages) %}
+{% if pages > 1 %}
+<nav class="pager">
+  {% if page > 1 %}<a class="btn ghost small" href="?{{ request.args | merge_page(page - 1) }}">‹ Önceki</a>{% endif %}
+  <span>Sayfa {{ page }} / {{ pages }}</span>
+  {% if page < pages %}<a class="btn ghost small" href="?{{ request.args | merge_page(page + 1) }}">Sonraki ›</a>{% endif %}
+</nav>
+{% endif %}
+{% endmacro %}
+
+{% macro danger_delete(action_url, label='Sil', extra='') %}
+<form method="post" action="{{ action_url }}" class="danger-box" data-confirm="Bu işlem geri alınamaz. Emin misiniz?">
+  {{ csrf() }}<input type="hidden" name="action" value="delete">
+  <p>{{ extra or 'Silme işlemi geri alınamaz.' }} Onaylamak için kutuya <b>SİL</b> yazın.</p>
+  <input type="text" name="confirm" placeholder="SİL" autocomplete="off" required>
+  <button class="btn danger" type="submit">{{ label }}</button>
+</form>
+{% endmacro %}

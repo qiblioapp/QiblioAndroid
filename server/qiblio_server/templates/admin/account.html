@@ -1,0 +1,44 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Hesabım{% endblock %}{% block heading %}Hesabım{% endblock %}
+{% block content %}
+{% if me.must_change_password %}<div class="flash warning">Güvenliğiniz için devam etmeden önce şifrenizi değiştirin.</div>{% endif %}
+<div class="grid2">
+<section class="card">
+  <h2>Şifre değiştir</h2>
+  <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="action" value="password">
+    <label class="field"><span>Mevcut şifre</span><input type="password" name="current_password" autocomplete="current-password" required></label>
+    <label class="field"><span>Yeni şifre (en az 12 karakter, harf ve rakam)</span><input type="password" name="new_password" autocomplete="new-password" minlength="12" required></label>
+    <label class="field"><span>Yeni şifre (tekrar)</span><input type="password" name="new_password2" autocomplete="new-password" minlength="12" required></label>
+    <button class="btn primary" type="submit">Şifreyi değiştir</button>
+  </form>
+</section>
+<section class="card">
+  <h2>İki adımlı doğrulama (2FA)</h2>
+  {% if me.totp_enabled %}
+    <p class="ok">Açık. Girişte kimlik doğrulayıcı uygulamanızdaki kod istenir.</p>
+    <form method="post" class="stack" data-confirm="İki adımlı doğrulama kapatılsın mı?">{{ csrf() }}<input type="hidden" name="action" value="totp_disable">
+      <label class="field"><span>Kapatmak için şifreniz</span><input type="password" name="current_password" required></label>
+      <button class="btn danger" type="submit">2FA'yı kapat</button></form>
+  {% elif new_secret %}
+    <ol class="steps-list">
+      <li>Telefonunuzda bir kimlik doğrulayıcı uygulama açın (ör. Google Authenticator, Microsoft Authenticator, Aegis).</li>
+      <li>"Kurulum anahtarı gir" seçeneğiyle şu anahtarı ekleyin: <code class="secret">{{ new_secret }}</code><br><small>Hesap adı: {{ me.username }} · Tür: zamana dayalı</small></li>
+      <li>Uygulamanın gösterdiği 6 haneli kodu aşağıya yazın.</li>
+    </ol>
+    <details><summary>Bağlantı (otpauth)</summary><code class="wrap">{{ totp_uri }}</code></details>
+    <form method="post" class="stack">{{ csrf() }}<input type="hidden" name="action" value="totp_confirm">
+      <label class="field"><span>Doğrulama kodu</span><input name="code" inputmode="numeric" required></label>
+      <button class="btn primary" type="submit">Etkinleştir</button></form>
+  {% else %}
+    <p class="warn">Kapalı. Yönetici hesapları için açmanız önerilir.</p>
+    <form method="post">{{ csrf() }}<input type="hidden" name="action" value="totp_start"><button class="btn primary" type="submit">2FA kurulumunu başlat</button></form>
+  {% endif %}
+</section>
+</div>
+<section class="card"><h2>Açık oturumlarım</h2>
+  <table><tr><th>Başlangıç</th><th>Son işlem</th><th>IP</th><th>Tarayıcı</th></tr>
+  {% for s in sessions %}<tr><td>{{ fmt_ts(s.created_at) }}{% if s.id_hash == current_session %} <span class="badge s-published">bu oturum</span>{% endif %}</td><td>{{ fmt_ts(s.last_seen_at) }}</td><td>{{ s.ip }}</td><td class="small">{{ s.user_agent[:80] }}</td></tr>{% endfor %}
+  </table>
+  <form method="post">{{ csrf() }}<input type="hidden" name="action" value="end_sessions"><button class="btn ghost" type="submit">Diğer oturumları kapat</button></form>
+</section>
+{% endblock %}

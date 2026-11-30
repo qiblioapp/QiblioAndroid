@@ -1,0 +1,236 @@
+QIBLIO – GÜVENLİK KILAVUZU
+Sürüm 2.0.0
+====================================================================
+
+Bu belge, sistemde uygulanan güvenlik önlemlerini ve sunucuyu işleten kişinin
+yapması gerekenleri anlatır.
+
+1. YÖNETİCİ KİMLİK DOĞRULAMASI (PANEL)
+--------------------------------------------------------------------
+  • Varsayılan kullanıcı/şifre yoktur; ilk yönetici komut satırından
+    oluşturulur. Şifre en az 12 karakter, harf ve rakam içermelidir.
+  • Şifreler scrypt (N=16384, r=8, p=1, rastgele tuz) ile özetlenir.
+    Kullanıcı yoksa da aynı süre harcanır (kullanıcı adı tahminine karşı).
+  • Kaba kuvvet koruması: IP başına dakikada 5 giriş denemesi; hesapta
+    art arda 5 hatalı şifrede 15 dakika kilit. Hata mesajı geneldir
+    ("kullanıcı adı veya şifre hatalı").
+  • İki adımlı doğrulama (TOTP, RFC 6238): ±30 sn tolerans, aynı kodun
+    ikinci kez kullanılması engellenir. Ayarlar → Güvenlik'ten tüm
+    yöneticiler için zorunlu yapılabilir. Şifre doğrulandıktan sonra kod
+    adımı için 5 dakika süre vardır.
+  • Oturumlar sunucu tarafındadır: tarayıcıda yalnızca rastgele bir kimlik
+    (çerez "qiblio_admin") bulunur, veritabanında bu kimliğin SHA-256 özeti
+    tutulur. 30 dakika işlem yapılmazsa ve en geç 12 saatte oturum biter.
+    Şifre değişince, rol değişince, hesap devre dışı kalınca ve yedekten
+    geri yüklemede oturumlar kapatılır. "Diğer oturumları kapat" düğmesi
+    vardır.
+  • Çerezler: HttpOnly, SameSite=Strict, Secure (HTTPS), yol /admin.
+  • Geçici şifreyle oluşturulan veya şifresi sıfırlanan yönetici, ilk
+    girişte şifresini değiştirmeden panelde işlem yapamaz.
+
+2. YETKİLENDİRME
+--------------------------------------------------------------------
+  • Rol tabanlı: Editör / Yönetici / Süper yönetici. Her panel adresi
+    sunucu tarafında yetki denetimi yapar (yalnızca menüyü gizlemek
+    değil). Yetkisiz deneme 403 döner ve "access.denied" olarak kayda geçer.
+  • Editör yayınlayamaz, silemez; yayın için yönetici onayı gerekir.
+    "Dört göz ilkesi" açılırsa kişi kendi değişikliğini onaylayamaz.
+  • Kritik işlemler ek onay ister: silme (SİL yazma), geri yükleme (şifre
+    + GERİ YÜKLE), yönetici işlemleri ve ödemesiz premium (şifre yeniden
+    girişi), yayından kaldırma (onay kutusu).
+  • Son etkin süper yönetici silinemez, devre dışı bırakılamaz, rolü
+    düşürülemez. Kimse kendi hesabını silemez/devre dışı bırakamaz.
+  • Uygulama kullanıcıları ile yöneticiler AYRI tablolardadır; bir uygulama
+    hesabı panele hiçbir şekilde giriş yapamaz.
+
+3. UYGULAMA HESAPLARI VE API
+--------------------------------------------------------------------
+  • Şifre en az 8 karakter, harf + rakam; scrypt ile özetlenir.
+  • 10 hatalı denemede hesap 15 dakika kilitlenir; IP başına dakikada 10
+    giriş, saatte 5 kayıt.
+  • Cihaz jetonu rastgele 256 bit; sunucuda yalnızca SHA-256 özeti tutulur;
+    180 gün geçerli; çıkışta, hesap silinince, devre dışı bırakılınca ve
+    yönetici "Tüm cihazlardan çıkış yaptır" dediğinde geçersizleşir.
+  • Cihazda jeton, Android Keystore'daki (cihaz dışına çıkamayan) bir AES-GCM
+    anahtarıyla şifreli saklanır ve Android yedeğine dahil edilmez.
+  • Tüm giriş verileri şema ile doğrulanır (pydantic): tür, uzunluk, aralık.
+    Geçersiz istek 400 invalid_request döner.
+
+4. CSRF, XSS VE SQL INJECTION
+--------------------------------------------------------------------
+  • CSRF: panelde her form oturuma bağlı gizli bir jeton taşır; giriş
+    sayfasında çift gönderimli (double-submit) jeton kullanılır. Jeton
+    tutmazsa işlem yapılmaz. SameSite=Strict çerezleri ek koruma sağlar.
+    API (uygulama) çerez değil Bearer jeton kullandığından CSRF'ye açık
+    değildir.
+  • XSS: tüm şablonlarda Jinja otomatik kaçışlama açıktır. İçeriklerdeki
+    basit biçim (paragraf, ## başlık, - madde) önce kaçışlanır, sonra
+    biçimlendirilir; ham HTML kabul edilmez. Panelde Content-Security-Policy:
+    default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none';
+    frame-ancestors 'none'; form-action 'self'; base-uri 'none' (satır içi
+    betik yoktur). Uygulama içerikleri HTML olarak değil düz metin olarak
+    çizer.
+  • SQL injection: tüm sorgular parametrelidir; kullanıcı girdisi hiçbir
+    zaman SQL metnine eklenmez. Dinamik IN listeleri yalnızca yer
+    tutucularla (?) kurulur ve değerler önce biçim denetiminden geçer.
+
+5. HIZ SINIRLARI (RATE LIMITING)
+--------------------------------------------------------------------
+  Panel girişi ............ IP başına 5/dk; hesapta 5 hata → 15 dk kilit
+  API genel ............... IP başına 120/dk
+  Hesap kaydı ............. IP başına 5/saat
+  Uygulama girişi ......... IP başına 10/dk; hesapta 10 hata → 15 dk kilit
+  Satın alma doğrulama .... IP başına 30/saat
+  Geri bildirim ........... IP başına 5/saat
+  Anonim istatistik ....... IP başına günde 1 rapor
+  Kelime anlamları ........ IP başına 60/dk
+  Sayaçlarda IP adresinin kendisi değil, sunucu anahtarıyla alınmış HMAC özeti
+  tutulur. Bu özetler, son istekten sonra en fazla 2 gün içinde silinir
+  (security.privacy_sweep: saatlik, rastgeleliğe bağlı değil; konteynerin
+  sağlık denetimi her 30 sn'de bir /healthz'i çağırdığı için trafik olmasa
+  da çalışır). Ters vekil arkasında doğru IP için QIBLIO_TRUST_PROXY=true olmalı;
+  ters vekil yoksa false olmalı (sahte X-Forwarded-For'a karşı).
+
+6. DOSYA YÜKLEME
+--------------------------------------------------------------------
+  • Yalnızca ezan sesi (MP3/OGG/M4A) ve yedek (.db) yüklenebilir.
+  • Ses dosyalarının uzantısına değil İÇERİĞİNE bakılır (ID3/MPEG, OggS,
+    ftyp imzaları); en fazla QIBLIO_MAX_UPLOAD_MB (15 MB).
+  • Dosyalar rastgele adlarla (uuid) /data/uploads'a yazılır; kullanıcının
+    verdiği dosya adı diskte kullanılmaz; SHA-256 özeti saklanır.
+  • Dosyalar sabit ses MIME türüyle sunulur, çalıştırılamaz; X-Content-Type-
+    Options: nosniff.
+  • Yedek yükleme: geçici dosyaya yazılır, SQLite bütünlüğü, Qıblio tabloları,
+    şema sürümü ve süper yönetici varlığı denetlenir; geçersizse reddedilir
+    ve silinir. Yedek dosya adları kalıpla denetlenir (dizin geçişi yok).
+
+7. GİZLİ ANAHTARLAR
+--------------------------------------------------------------------
+  • Kaynak kodda hiçbir API anahtarı, şifre veya gizli değer yoktur.
+    (Tek istisna, bilinçli olarak eklenen ortak TEST imza anahtarıdır:
+    app/signing/debug.keystore, şifresi Android'in standart "android"
+    değeridir. Yalnızca test APK'larının birbirinin üzerine kurulabilmesi
+    içindir; Google Play sürümü kendi gizli yükleme anahtarınızla imzalanır.)
+  • Sunucu sırları yalnızca server/.env ve server/secrets/ içindedir; ikisi de
+    .gitignore ile hariç tutulur ve ZIP'e eklenmez. Örnek dosya:
+    server/.env.example (boş değerlerle).
+  • Uygulamaya derlemede yalnızca herkese açık bilgiler verilir (sunucu
+    adresi, harita karo adresi).
+  • Quran Foundation ve Google Play anahtarları yalnızca sunucuda durur;
+    uygulama bu servislere sunucu üzerinden erişir.
+  • Üretimde anahtarlar eksik veya zayıfsa sunucu başlamaz.
+  • Anahtar dönüşümü:
+      QIBLIO_SECRET_KEY değiştirilebilir (yalnızca hız sınırı/istatistik IP
+      özetleri sıfırlanır).
+      QIBLIO_DATA_KEY DEĞİŞTİRİLMEMELİDİR: şifreli veriler eski anahtarla
+      şifrelidir. Sızdığından şüpheleniyorsanız yazılımcınızla birlikte
+      verileri yeni anahtarla yeniden şifreleyen bir geçiş yapın.
+      Play hizmet hesabı anahtarı Google Cloud'dan iptal edilip yenisi
+      oluşturulabilir.
+
+8. KULLANICI VERİLERİNİN KORUNMASI VE GİZLİLİK
+--------------------------------------------------------------------
+  • Konum yalnızca kullanıcı "konumumu kullan" dediğinde, amacı açıklandıktan
+    sonra istenir; cihazda kullanılır, hiçbir sunucuya gönderilmez. Cami
+    aramasında yalnızca harita bölgesinin koordinatları OpenStreetMap
+    Overpass servisine gider. İzin verilmezse şehir araması kullanılabilir.
+  • İbadet kayıtları (namaz, kaza, hatim, zikir, hedefler) varsayılan olarak
+    yalnızca cihazdadır. Kullanıcı hesap açıp eşitlerse sunucuda Fernet ile
+    şifreli saklanır; panelde içerik gösteren bir ekran yoktur. Bu, sunucu
+    tarafında şifrelemedir (uçtan uca değil): sunucu anahtarına sahip kişi
+    teknik olarak çözebilir — erişimi kısıtlayın.
+  • Anonim istatistik yalnızca kullanıcı açarsa gönderilir (varsayılan
+    kapalı) ve yalnızca günlük toplamlardan oluşur.
+  • Konum ve ibadet verileri üçüncü taraflarla paylaşılmaz; analiz/izleme
+    SDK'sı yoktur.
+  • Kullanıcı hesabını uygulamadan silebilir; yönetici de silebilir. Satın
+    alma kayıtları muhasebe için kişiden ayrılarak (anonim) kalır.
+  • Uygulamada gizlilik politikası sayfası vardır (Profil → Gizlilik
+    politikası); Google Play için aynı metni bir web sayfasında yayımlayın.
+
+9. GÜVENLİK BAŞLIKLARI
+--------------------------------------------------------------------
+  Tüm yanıtlar: X-Content-Type-Options: nosniff, X-Frame-Options: DENY,
+  Referrer-Policy: no-referrer, Permissions-Policy (konum/kamera/mikrofon/
+  ödeme kapalı), Cross-Origin-Opener-Policy: same-origin; HTTPS'te HSTS
+  (1 yıl). Panel: yukarıdaki CSP ve Cache-Control: no-store. API: CSP
+  default-src 'none'.
+
+10. KAYIT, HATA YÖNETİMİ VE İZLEME
+--------------------------------------------------------------------
+  • Yönetici işlemleri (giriş/başarısız giriş, içerik onayı, silme, rol
+    değişikliği, yedek, geri yükleme, ayar değişikliği, yetkisiz erişim
+    denemesi…) zaman, kişi, hedef, ayrıntı ve IP ile audit_log'a yazılır;
+    panelden silinemez.
+  • Beklenmeyen hatalar error_log'a yazılır; kullanıcıya teknik ayrıntı
+    (yığın izi) gösterilmez, genel bir mesaj ve hata kodu döner.
+  • Loglara hassas bilgi yazılmaz (2.1.0):
+      - Google Play'e ağ hatasında hata metni istek adresini (yani satın alma
+        jetonunu) içerebiliyordu; artık jetonsuz "play_unreachable" hatası
+        döner, zincirlenmiş istisna da kaydedilmez (tests/test_secret_logging).
+      - gunicorn erişim logunda yalnızca zaman, yöntem, yol, durum, boyut ve
+        süre vardır: istemci IP'si, sorgu dizesi (ör. Mevlid'in imzalı ses
+        bağlantıları), referer ve tarayıcı bilgisi yazılmaz.
+      - Docker logları 3 × 10 MB ile sınırlıdır; Caddy erişim logu tutmaz.
+      - Uygulamada log çağrısı yoktur; HTTP logu yalnızca debug derlemesinde,
+        başlıklar olmadan açılır.
+  • Saklama süreleri kesin olarak uygulanır: IP özetleri 2 gün, işlem görmüş
+    (Tamamlandı / İstenmeyen) geri bildirimler 30 gün, error_log 180 gün.
+  • /healthz ile izleme yapılabilir (ör. UptimeRobot).
+  • Docker konteyneri root olmayan kullanıcıyla (UID 10001) çalışır; uygulama
+    sunucusu yalnızca 127.0.0.1'de dinler. Dışarıya yalnızca yerleşik Caddy
+    (80/443) açılır; sertifikayı Let's Encrypt'ten otomatik alır, yeniler ve
+    http'yi https'e yönlendirir.
+
+11. İŞLETME KONTROL LİSTESİ (DÜZENLİ)
+--------------------------------------------------------------------
+  [ ] Panel ve API yalnızca HTTPS ile erişilebilir; 8000 portu dışarıya kapalı
+  [ ] Ayarlar → Güvenlik → 2FA zorunlu açık
+  [ ] Ekip birden fazla kişiyse Ayarlar → Yayın akışı → Dört göz ilkesi açık
+  [ ] Her kişinin kendi hesabı var; ortak hesap yok; gereken en düşük rol
+  [ ] Ayrılan yöneticiler devre dışı bırakıldı/silindi
+  [ ] Canlı sunucuda ALLOW_TEST_PURCHASES=false
+  [ ] Gece yedeği çalışıyor ve sunucu dışına kopyalanıyor; geri yükleme ayda
+      bir test sunucusunda denendi
+  [ ] .env ve Play JSON anahtarı parola kasasında; sunucuda izinleri dar
+  [ ] İşletim sistemi ve Docker güncellemeleri yapılıyor; sunucu imajı
+      yeni sürümlerle yeniden derleniyor (docker compose up -d --build)
+  [ ] Sistem ve hata kayıtları haftalık gözden geçiriliyor (login.failed,
+      access.denied yoğunluğu)
+
+12. OLAY MÜDAHALESİ (ŞÜPHELİ ERİŞİM)
+--------------------------------------------------------------------
+  1) Şüpheli yönetici hesabını devre dışı bırakın (Yöneticiler ve roller).
+  2) Tüm yöneticilerin şifrelerini değiştirin, 2FA'larını sıfırlatıp yeniden
+     kurdurun; "Diğer oturumları kapat".
+  3) Sistem ve hata kayıtlarından ne yapıldığını inceleyin; yayınlanan
+     içerikleri onay kuyruğu ve sürüm geçmişinden kontrol edin, gerekirse
+     "geri yükle" ile eski sürüme dönün veya yedekten geri yükleyin.
+  4) Sunucuya erişim şüphesi varsa: Play hizmet hesabı anahtarını Google
+     Cloud'dan iptal edip yenileyin, QF anahtarlarını yenileyin, SSH
+     anahtarlarını değiştirin.
+  5) Kişisel veri sızıntısı varsa yürürlükteki mevzuata (ör. KVKK/GDPR)
+     göre bildirim yükümlülüklerinizi değerlendirin.
+
+12A. GİZLİ BİLGİ DENETİMLERİ
+--------------------------------------------------------------------
+  • SecretsExposureTest (uygulama, her derlemede): Katkıda Bulunanlar
+    ekranında, 12 dilin bütün metinlerinde ve uygulamanın kaynak/içerik
+    dosyalarında API anahtarı, jeton, özel anahtar, IP adresi veya özel uç
+    nokta bulunmadığını denetler. Mobil uygulamaya gömülen her şeyin
+    çıkarılabileceği varsayılır; bu yüzden uygulamada hiç gizli değer yoktur.
+    Google Play ve Quran Foundation erişimi yalnızca sunucudadır (vekil).
+  • Yayından önce depoda elle tarama: .env, *.jks, *.pem, service-account
+    dosyaları ZIP'e/depoya girmemelidir (yalnızca .env.example).
+
+13. BİLİNEN SINIRLAR
+--------------------------------------------------------------------
+  • Uygulama hesaplarında e-posta doğrulaması ve "şifremi unuttum" (e-posta
+    ile sıfırlama) yoktur; e-posta gönderim servisi kullanılmaz. Şifresini
+    unutan kullanıcı yeni hesap açabilir; cihazdaki kayıtları kaybolmaz ve
+    dosya yedeğiyle taşınabilir. Eski hesabı yönetici silebilir.
+  • Eşitleme verisi sunucu tarafında şifrelidir, uçtan uca değildir.
+  • SQLite tek sunucu içindir; yatay ölçekleme (birden çok sunucu) için
+    veritabanı katmanının değiştirilmesi gerekir.
+  • Web uygulama güvenlik duvarı (WAF) veya DDoS koruması içermez; gerekirse
+    ters vekil önünde bir CDN/WAF kullanın.

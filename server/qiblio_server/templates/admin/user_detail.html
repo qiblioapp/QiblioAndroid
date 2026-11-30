@@ -1,0 +1,28 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf, danger_delete with context %}
+{% block title %}{{ user.email }}{% endblock %}{% block heading %}<a href="{{ url_for('admin.users') }}">Kullanıcılar</a> › {{ user.email }}{% endblock %}
+{% block content %}
+<div class="grid2">
+<section class="card"><h2>Hesap</h2>
+  <dl class="kv"><dt>E-posta</dt><dd>{{ user.email }}</dd><dt>Ad</dt><dd>{{ user.display_name or '—' }}</dd>
+  <dt>Kayıt</dt><dd>{{ fmt_ts(user.created_at) }}</dd><dt>Son giriş</dt><dd>{{ fmt_ts(user.last_login_at) }}</dd>
+  <dt>Durum</dt><dd>{{ 'Etkin' if user.is_active else 'Devre dışı' }}</dd>
+  <dt>Gruplar</dt><dd>{% for gr in groups %}<a href="{{ url_for('admin.user_group_detail', gid=gr.id) }}">{{ gr.name }}</a>{{ ', ' if not loop.last }}{% else %}—{% endfor %}</dd>
+  <dt>Eşitleme verisi</dt><dd>{% if sync %}Sürüm {{ sync.version }} · {{ fmt_size(sync.size) }} · {{ fmt_ts(sync.updated_at) }} <small class="muted">(şifreli; içerik görüntülenemez)</small>{% else %}Yok{% endif %}</dd></dl>
+  {% if can('users.manage') %}
+  <div class="actions">
+    <form method="post" action="{{ url_for('admin.user_action', uid=user.id) }}">{{ csrf() }}<input type="hidden" name="action" value="{{ 'disable' if user.is_active else 'enable' }}"><button class="btn" type="submit">{{ 'Devre dışı bırak' if user.is_active else 'Etkinleştir' }}</button></form>
+    <form method="post" action="{{ url_for('admin.user_action', uid=user.id) }}">{{ csrf() }}<input type="hidden" name="action" value="logout_all"><button class="btn ghost" type="submit">Tüm cihazlardan çıkış yaptır</button></form>
+  </div>
+  {{ danger_delete(url_for('admin.user_action', uid=user.id), 'Hesabı kalıcı olarak sil', 'Hesap, cihaz oturumları ve şifreli eşitleme verisi silinir; satın alma kayıtları anonim olarak saklanır.') }}
+  {% endif %}
+</section>
+<section class="card"><h2>Cihaz oturumları</h2>
+  <table><tr><th>Cihaz</th><th>Oluşturma</th><th>Son kullanım</th><th>Bitiş</th></tr>
+  {% for t in tokens %}<tr><td>{{ t.device or '—' }}</td><td>{{ fmt_ts(t.created_at) }}</td><td>{{ fmt_ts(t.last_used_at) }}</td><td>{{ fmt_ts(t.expires_at, False) }}</td></tr>{% else %}<tr><td colspan="4" class="muted">Açık oturum yok.</td></tr>{% endfor %}</table>
+  <h2>Satın almalar</h2>
+  <table><tr><th>Ürün</th><th>Durum</th><th>Bitiş</th><th>Test</th></tr>
+  {% for p in purchases %}<tr><td>{{ p.product_id }}</td><td><code>{{ p.state }}</code></td><td>{{ fmt_ts(p.expires_at) }}</td><td>{{ 'Evet' if p.is_test else 'Hayır' }}</td></tr>{% else %}<tr><td colspan="4" class="muted">Satın alma yok.</td></tr>{% endfor %}</table>
+  {% for gr in grants %}<p class="small">Manuel yetki: {{ gr.reason }} · {{ 'geri alındı' if gr.revoked_at else ('bitiş ' ~ fmt_ts(gr.expires_at) if gr.expires_at else 'süresiz') }}</p>{% endfor %}
+</section>
+</div>
+{% endblock %}

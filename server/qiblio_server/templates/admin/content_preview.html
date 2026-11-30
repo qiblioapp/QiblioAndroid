@@ -1,0 +1,25 @@
+{% extends "admin/base.html" %}
+{% block title %}Önizleme{% endblock %}
+{% block heading %}<a href="{{ url_for('admin.content_edit', ctype=ct.key, item_id=row.id) }}">{{ row.title }}</a> › {{ 'Yayındaki sürüm' if which == 'live' else 'Önizleme (çalışma kopyası)' }}{% endblock %}
+{% block content %}
+{% set d = snap.data %}
+<article class="card preview" {% if snap.lang in ('ar', 'ur', 'fa') %}dir="rtl"{% endif %}>
+  <h1>{{ snap.title }}</h1>
+  {% if snap.machine_translation %}<div class="flash warning">Makine çevirisi — doğrulanmamış</div>{% endif %}
+  {% if d.arabic %}<p class="arabic big" dir="rtl" lang="ar">{{ d.arabic }}</p>{% endif %}
+  {% if d.transliteration %}<p class="muted"><i>{{ d.transliteration }}</i></p>{% endif %}
+  {% for key, label in [('summary','Özet'), ('question','Soru'), ('translation','Anlamı / çeviri'), ('explanation','Açıklama'), ('description','Açıklama'), ('tafsir_summary','Tefsir özeti'), ('text','Tefsir metni'), ('context','Bağlam'), ('worship','Tavsiye edilen ibadetler'), ('scholars','Alimlerin görüşleri'), ('note','Not')] %}
+    {% if d[key] %}<h3>{{ label }}</h3><div>{{ render_body(d[key]) }}</div>{% endif %}
+  {% endfor %}
+  {% if d.nuzul_status %}<h3>Nüzul sebebi</h3><p>{% if d.nuzul_status == 'unknown' %}<i>Bu ayet için güvenilir bir nüzul sebebi kaydı bulunmuyor.</i>{% else %}{{ d.nuzul }}{% if d.nuzul_status == 'disputed' %} <span class="badge s-warn">tartışmalı</span>{% endif %}{% endif %}</p>{% endif %}
+  {% if d.context_status == 'unknown' %}<h3>Söyleniş sebebi</h3><p><i>Bu hadisin söyleniş sebebine dair güvenilir bir kayıt bulunmuyor.</i></p>{% elif d.context_status == 'disputed' %}<p><span class="badge s-warn">Söyleniş sebebi rivayeti tartışmalı</span></p>{% endif %}
+  {% if d.grade %}<p><b>Derece:</b> {{ d.grade }}{% if d.grade_source %} ({{ d.grade_source }}){% endif %}{% if d.grade in ('daif', 'mawdu', 'disputed') %} <span class="badge s-warn">Dikkat: güvenilir kabul edilmeyen veya tartışmalı rivayet</span>{% endif %}</p>{% endif %}
+  {% if d.body %}<div class="body">{{ render_body(d.body) }}</div>{% endif %}
+  {% if d.options %}<ol>{% for o in d.options %}<li {% if loop.index == d.correct %}class="ok"{% endif %}>{{ o }}</li>{% endfor %}</ol>{% endif %}
+  {% if d.steps %}<ol class="steps-list">{% for s in d.steps %}<li><b>{{ s.title }}</b> — {{ s.text }}</li>{% endfor %}</ol>{% endif %}
+  {% if d.madhhab_note %}<h3>Mezhep farklılıkları</h3><div>{{ render_body(d.madhhab_note) }}</div>{% endif %}
+  {% if d.quran_refs %}<p class="small">İlgili ayetler: {{ d.quran_refs | join(', ') }}</p>{% endif %}
+  <h3>Kaynaklar</h3>
+  <ul>{% for s in snap.sources %}<li>{{ s.title }}{% if s.url %} — <a href="{{ s.url }}" rel="noopener noreferrer" target="_blank">{{ s.url }}</a>{% endif %}{% if s.note %} <span class="muted">({{ s.note }})</span>{% endif %}</li>{% else %}<li class="warn">Kaynak yok</li>{% endfor %}</ul>
+</article>
+{% endblock %}

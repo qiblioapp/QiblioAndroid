@@ -1,0 +1,23 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Hicri takvim{% endblock %}{% block heading %}Hicri takvim düzeltmeleri{% endblock %}
+{% block content %}
+<section class="card">
+  <p>Uygulama Hicri tarihi Ümmü'l-Kurâ takvimine göre hesaplar. Resmî kurumun (ör. Diyanet) ilan ettiği ay başlangıcı farklıysa buraya girin. Uygulama, kullanıcının bölgesine ait düzeltmeleri, yoksa GLOBAL düzeltmeleri kullanır ve "tarihler yerel gözleme göre değişebilir" uyarısını gösterir.</p>
+  <table><tr><th>Bölge</th><th>Hicri yıl/ay</th><th>Ayın 1. günü (miladi)</th><th>Kaynak</th><th>Not</th><th></th></tr>
+  {% for r in rows %}<tr><td>{{ r.region }}</td><td>{{ r.hijri_year }}/{{ r.hijri_month }}</td><td>{{ r.gregorian_start }}</td><td>{{ r.source }}</td><td class="small">{{ r.note or '' }}</td>
+    <td><form method="post" action="{{ url_for('admin.hijri_delete', cid=r.id) }}" data-confirm="Bu düzeltme silinsin mi?">{{ csrf() }}<button class="link danger" type="submit">Sil</button></form></td></tr>
+  {% else %}<tr><td colspan="6" class="muted">Düzeltme yok.</td></tr>{% endfor %}</table>
+</section>
+<section class="card narrow"><h2>Ay başlangıcı ekle / güncelle</h2>
+  <form method="post" class="stack">{{ csrf() }}
+    <div class="row3"><label class="field"><span>Bölge</span><input name="region" value="TR" pattern="[A-Za-z]{2}|GLOBAL" required></label>
+      <label class="field"><span>Hicri yıl</span><input type="number" name="hijri_year" min="1400" max="1600" required></label>
+      <label class="field"><span>Hicri ay (1-12)</span><input type="number" name="hijri_month" min="1" max="12" required></label></div>
+    <label class="field"><span>Ayın ilk günü (miladi)</span><input type="date" name="gregorian_start" required></label>
+    <label class="field"><span>Kaynak *</span><input name="source" placeholder="Diyanet İşleri Başkanlığı 2028 dini günler takvimi" required></label>
+    <label class="field"><span>Not</span><input name="note"></label>
+    <button class="btn primary" type="submit">Kaydet</button>
+  </form>
+  <p class="muted small">Güvenlik denetimi: girilen tarih, hesaplanan ay başından en fazla 3 gün farklı olabilir. Aylar: 1 Muharrem, 2 Safer, 3 Rebîülevvel, 4 Rebîülâhir, 5 Cemâziyelevvel, 6 Cemâziyelâhir, 7 Recep, 8 Şaban, 9 Ramazan, 10 Şevval, 11 Zilkade, 12 Zilhicce.</p>
+</section>
+{% endblock %}

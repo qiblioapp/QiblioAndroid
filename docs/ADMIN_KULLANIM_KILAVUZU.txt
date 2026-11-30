@@ -1,0 +1,838 @@
+QIBLIO YÖNETİM PANELİ – YÖNETİCİ KULLANIM KILAVUZU
+Sürüm 2.2.0
+====================================================================
+
+Bu kılavuz, Qıblio yönetim panelinin (sunucu adresiniz/admin) her ekranını,
+düğmesini ve işlemini adım adım anlatır. Kılavuzda adı geçen her menü ve düğme
+panelde gerçekten vardır; yazılan adlar ekrandaki adlarla birebir aynıdır.
+
+İÇİNDEKİLER
+  1.  Panelin genel yapısı
+  2.  İlk kurulum: ilk yöneticiyi oluşturma
+  3.  Giriş, çıkış, şifre ve iki adımlı doğrulama (Hesabım)
+  4.  Roller ve yetkiler
+  5.  Gösterge paneli
+  6.  İçerik yayın akışı (taslak → inceleme → yayın)
+  7.  Ayet açıklamaları (meal dışı açıklama, nüzul)
+  8.  Tefsir pasajları
+  9.  Hadisler
+  10. Dualar
+  11. Eğitim içerikleri (peygamberler, siyer, ilmihal, rehberler…)
+  12. Bilgi yarışması
+  13. Dini günler
+  14. Onay kuyruğu
+  15. Çeviriler ve yeni dil ekleme
+  16. Hicri takvim düzeltmeleri
+  17. Namaz vakti kuralları
+  18. Ezan sesleri
+  19. Duyurular ve bildirimler
+  20. Geri bildirimler
+  21. Kullanıcılar
+  22. Yöneticiler ve roller
+  23. İbadet istatistikleri
+  24. Premium ve abonelikler
+  25. Yedekleme, geri yükleme, dışa/içe aktarma
+  26. Sistem ve hata kayıtları
+  27. Ayarlar
+  28. Komut satırı (sunucu) komutları
+  29. Dini içerik hazırlarken uyulması gereken kurallar
+  30. Sorun giderme
+
+--------------------------------------------------------------------
+1. PANELİN GENEL YAPISI
+--------------------------------------------------------------------
+Panel üç bölümden oluşur:
+
+  • Sol menü (lacivert şerit). Telefonda "☰ Menü" düğmesine dokunarak açılır.
+    Menü grupları ve içindekiler:
+      Genel ............ Gösterge paneli, Onay kuyruğu, İbadet istatistikleri
+      İçerik ........... Ayet açıklamaları, Tefsir, Hadisler, Dualar,
+                         Eğitim (peygamberler, siyer, ilmihal…),
+                         Bilgi yarışması, Dini günler
+      Takvim ve vakitler Hicri takvim düzeltmeleri, Namaz vakti kuralları,
+                         Ezan sesleri
+      İletişim ......... Duyurular ve bildirimler, Geri bildirimler
+      Diller ........... Çeviri durumu, Diller
+      Yönetim .......... Kullanıcılar, Yöneticiler ve roller,
+                         Premium ve abonelikler, Yedekleme ve dışa aktarma,
+                         Sistem ve hata kayıtları, Ayarlar
+    Rolünüzün yetkisi olmayan menüler sol menüde hiç görünmez.
+
+  • Üst çubuk: sayfa başlığı; sağda "Ad Soyad · Rol" bağlantısı (Hesabım
+    sayfasını açar) ve "Çıkış" düğmesi.
+
+  • İçerik alanı: tablolar, formlar ve uyarılar. Yeşil kutular başarı,
+    kırmızı kutular hata, sarı kutular uyarı, mavi kutular bilgi mesajıdır.
+
+Kritik işlemlerde (silme, geri yükleme, yayından kaldırma) tarayıcı ayrıca
+"Emin misiniz?" diye sorar. Bazı işlemler ek olarak kutuya bir onay kelimesi
+yazmanızı (SİL veya GERİ YÜKLE) ya da kendi şifrenizi girmenizi ister.
+
+Güvenlik nedeniyle 30 dakika işlem yapmazsanız veya girişinizin üzerinden
+12 saat geçerse oturum kapanır; yeniden giriş yapmanız gerekir.
+
+--------------------------------------------------------------------
+2. İLK KURULUM: İLK YÖNETİCİYİ OLUŞTURMA
+--------------------------------------------------------------------
+Panelde varsayılan bir kullanıcı adı veya şifre YOKTUR. İlk süper yönetici,
+sunucuda oluşturulur (kurulum adımları için UYGULAMA_KURULUM_KILAVUZU.txt).
+Rehberli kurulum (sudo bash kurulum.sh) bunu sizin için sorar; aşağıdaki
+komut, betik kullanmadıysanız veya sonradan yönetici eklemek için geçerlidir.
+
+  1) Sunucu klasöründe (server/) şu komutu çalıştırın:
+       docker compose exec server flask --app wsgi create-admin
+  2) Sırayla sorulanları girin:
+       Kullanıcı adı : (ör. yonetici — küçük harf, rakam, . - _)
+       Ad soyad      : (panelde görünen ad)
+       Şifre         : en az 12 karakter, en az bir harf ve bir rakam
+       Şifre (tekrar)
+  3) "Yönetici oluşturuldu" mesajını görünce tarayıcıda
+     https://alanadiniz/admin/login adresini açın.
+
+Henüz hiç yönetici yoksa giriş sayfası bu komutu hatırlatan mavi bir kutu
+gösterir. Ardından içerik başlangıç verilerini yüklemek için (bir kez):
+       docker compose exec server flask --app wsgi seed
+Bu komut dilleri, varsayılan ayarları, Diyanet Hicri düzeltmelerini, Türkiye
+namaz kuralını, lisanslı ezan kaydını ve 109 Türkçe eğitim içeriğini
+"İncelemede" durumunda yükler. Hiçbir içerik kendiliğinden yayınlanmaz.
+
+--------------------------------------------------------------------
+3. GİRİŞ, ÇIKIŞ, ŞİFRE VE İKİ ADIMLI DOĞRULAMA
+--------------------------------------------------------------------
+3.1 Giriş
+  1) /admin/login sayfasında "Kullanıcı adı" ve "Şifre" alanlarını doldurun.
+  2) "Giriş yap" düğmesine basın.
+  3) İki adımlı doğrulama açıksa "İki adımlı doğrulama" sayfası gelir;
+     telefonunuzdaki uygulamanın gösterdiği 6 haneli kodu "Kod" alanına yazıp
+     "Doğrula"ya basın. Vazgeçmek için "Vazgeç".
+  Güvenlik kuralları:
+    • Aynı bilgisayardan dakikada 5'ten fazla deneme yapılamaz.
+    • Bir hesapta art arda 5 hatalı şifre girilirse hesap 15 dakika kilitlenir.
+    • Tüm başarılı/başarısız girişler "Sistem ve hata kayıtları" sayfasına yazılır.
+
+3.2 Çıkış
+  Üst çubukta "Çıkış" düğmesine basın. Oturum sunucuda da silinir.
+
+3.3 Hesabım sayfası (üst çubukta adınıza tıklayın)
+  a) Şifre değiştir
+     "Mevcut şifre", "Yeni şifre" (en az 12 karakter, harf ve rakam) ve
+     "Yeni şifre (tekrar)" alanlarını doldurup "Şifreyi değiştir"e basın.
+     Şifre değişince diğer cihazlardaki oturumlarınız kapatılır.
+     Size başka bir yönetici geçici şifre verdiyse, ilk girişte panel sizi bu
+     sayfaya yönlendirir ve şifrenizi değiştirmeden başka sayfaya geçemezsiniz.
+  b) İki adımlı doğrulama (2FA) – şiddetle önerilir
+     1) "2FA kurulumunu başlat" düğmesine basın.
+     2) Telefonunuzda Google Authenticator, Microsoft Authenticator veya Aegis
+        gibi bir uygulama açın, "Kurulum anahtarı gir" seçeneğini seçin ve
+        ekranda gösterilen anahtarı girin (tür: zamana dayalı).
+     3) Uygulamanın ürettiği 6 haneli kodu "Doğrulama kodu" alanına yazıp
+        "Etkinleştir"e basın.
+     Kapatmak için şifrenizi girip "2FA'yı kapat". (Ayarlar → Güvenlik'te
+     2FA zorunlu yapılmışsa kapatılamaz.)
+     Telefonunuzu kaybederseniz başka bir süper yönetici "Yöneticiler ve
+     roller" sayfasından 2FA'nızı sıfırlayabilir; tek süper yönetici sizseniz
+     28. bölümdeki reset-admin-password komutunu kullanın.
+  c) Açık oturumlarım
+     Hangi tarayıcılarda açık oturumunuz olduğunu (başlangıç, son işlem, IP)
+     gösterir. "Diğer oturumları kapat" ile bu oturum dışındakileri kapatırsınız.
+
+--------------------------------------------------------------------
+4. ROLLER VE YETKİLER
+--------------------------------------------------------------------
+Üç rol vardır:
+  • Editör ......... İçerik hazırlar, düzenler, "İncelemeye gönder"ir;
+                     duyuru taslağı yazar; istatistikleri görür.
+                     YAYINLAYAMAZ, SİLEMEZ, kullanıcı/ayar/yedek göremez.
+  • Yönetici ....... Editörün her şeyine ek olarak içerik onaylar/yayınlar,
+                     yayından kaldırır, siler; Hicri düzeltme, namaz kuralı,
+                     dil, ezan, duyuru yayını, kullanıcılar, geri bildirim,
+                     kayıtlar, yedek alma ve premium görüntüleme.
+  • Süper yönetici . Her şey; ek olarak yöneticileri ve rolleri yönetir,
+                     yedekten geri yükler, ayarları değiştirir, ödemesiz
+                     premium yetkisi tanımlar.
+Ayrıntılı yetki tablosu "Yöneticiler ve roller" sayfasının altında "Rol
+yetkileri" başlığıyla görünür. Yetkiniz olmayan bir adrese girmeye
+çalışırsanız "Hata 403" sayfası görünür ve deneme kayda geçer.
+
+--------------------------------------------------------------------
+5. GÖSTERGE PANELİ
+--------------------------------------------------------------------
+Menü: Genel → Gösterge paneli. Buradaki bütün sayılar veritabanından anlık
+hesaplanır; örnek veya sahte sayı yoktur.
+  • Kayıtlı kullanıcı / son 30 günde aktif kişi sayısı
+  • Yayındaki içerik / incelemede / taslak
+  • Aktif premium abone (Google Play ile doğrulanmış)
+  • Yeni geri bildirim / aktif duyuru
+  • Son 7 gündeki sunucu hatası
+  • "Onay bekleyen içerikler" listesi ve "Tüm onay kuyruğu →" bağlantısı
+  • "İçerik durumu" tablosu (tür başına yayında/incelemede/taslak)
+  • "Son yönetici işlemleri" (kayıt görme yetkisi olanlara)
+Sarı uyarı kutuları eksik yapılandırmayı gösterir: Google Play doğrulaması
+yok, Quran Foundation anahtarı yok, hesabınızda 2FA kapalı, güvenli çerez
+(HTTPS) kapalı, son 7 günde yedek alınmamış gibi.
+
+--------------------------------------------------------------------
+6. İÇERİK YAYIN AKIŞI (TÜM İÇERİK TÜRLERİ İÇİN ORTAK)
+--------------------------------------------------------------------
+Her içerik dört durumdan birindedir:
+  Taslak ............... kaydedilmiş, uygulamada görünmez
+  İncelemede ........... onay bekliyor, uygulamada görünmez
+  Yayında .............. onaylanmış, uygulamada görünür
+  Yayından kaldırıldı .. uygulamalardan silinir (bir sonraki eşitlemede)
+
+Akış:
+  1) Editör veya yönetici: ilgili menü → "+ Yeni …" → formu doldurur →
+     "Kaydet (taslak)".
+  2) Aynı sayfanın üstündeki "İncelemeye gönder".
+  3) Yönetici: "Onayla ve yayınla". Bu düğme yalnızca içerik "İncelemede"
+     iken görünür (Ayarlar → Yayın akışı'nda doğrudan yayına izin verildiyse
+     taslakta da görünür). Tarayıcı "Kaynakları ve metni kontrol ettiniz mi?"
+     diye sorar. Onaydan sonra uygulamalar içeriği ilk eşitlemede alır:
+     uygulama açılırken veya öne getirildiğinde, en fazla saatte bir
+     denetlenir. (Uygulama hiç açılmazsa içerik de inmez; anlık bildirim
+     altyapısı kullanılmaz.)
+  4) Uygun değilse: "Düzeltme sebebi" kutusuna açıklama yazıp
+     "Düzeltme için geri gönder". İçerik taslağa döner, editör notu görür.
+
+Önemli kurallar:
+  • Yayındaki bir içerik düzenlenirse uygulamada ESKİ onaylı sürüm görünmeye
+    devam eder; yeni hâli yeniden onaylanana kadar yayına girmez. Sayfada
+    "Yayında (eski sürüm)" etiketi ve mavi bilgi kutusu bunu belirtir.
+  • "Yayından kaldır" için önce "Uygulamalardan kaldırılacağını anlıyorum"
+    kutusunu işaretlemelisiniz.
+  • Yayından kaldırılan içerik düzenlenemez; önce "Taslağa geri al".
+  • Silmek için sağdaki kırmızı çerçeveli kutuya SİL yazıp "İçeriği sil".
+  • "Önizle": çalışma kopyasının uygulamadaki görünümü.
+    "Yayındaki sürüm": uygulamanın şu an gösterdiği onaylı sürüm.
+  • "Sürüm geçmişi": her kayıt, gönderim, onay ve geri alma burada zaman ve
+    kişi bilgisiyle listelenir. Eski bir sürümün yanındaki "geri yükle"
+    o sürümü taslak olarak geri getirir (yeniden onay gerekir).
+  • Ayarlar → Yayın akışı'nda "Dört göz ilkesi" açılırsa, içeriği son
+    düzenleyen kişi kendi değişikliğini onaylayamaz; başka bir yönetici
+    onaylamalıdır. Ekibiniz birden fazla kişiyse açmanız önerilir.
+
+Formlardaki ortak alanlar:
+  • Başlık * ........ listelerde ve uygulamada görünen başlık
+  • Dil * ........... içeriğin dili (sonradan değiştirilemez)
+  • Çeviri grubu .... aynı içeriğin farklı dillerdeki sürümlerini bağlar;
+                      boş bırakılırsa otomatik oluşturulur
+  • Kaynaklar * ..... her satıra bir kaynak:
+                        Kaynak adı | https://bağlantı | not
+                      Bağlantı ve not isteğe bağlıdır. Örnek:
+                        Buhârî, Bed'ü'l-vahy, 1
+                        Kur'ân-ı Kerîm, Bakara 2:255 | https://quran.com/2/255
+                      Dini içeriklerde en az bir kaynak zorunludur.
+  • "Bu metin makine çevirisidir" kutusu: işaretlenirse uygulama metnin
+    üstünde "Makine çevirisi – editör tarafından doğrulanmadı" uyarısı
+    gösterir. Makine çevirisini asla doğrulanmış meal gibi sunmayın.
+
+--------------------------------------------------------------------
+7. AYET AÇIKLAMALARI
+--------------------------------------------------------------------
+Menü: İçerik → Ayet açıklamaları → "+ Yeni ayet açıklaması".
+Kur'an metninin kendisi panelde DÜZENLENMEZ; uygulama doğrulanmış Tanzil
+metnini kullanır. Burada yalnızca ayetin açıklaması girilir.
+Alanlar:
+  • Sure no / Ayet no ......... ayet sayısı denetlenir (ör. 112. surede 4)
+  • Açıklama / anlam * ........ meal değil, kaynaklı açıklama
+  • Tefsir özeti .............. hangi tefsirden özetlendiği kaynakta yazılmalı
+  • Nüzul sebebi * ............ "Bilinmiyor / kayıt yok", "Biliniyor
+                                (kaynakla)" veya "Tartışmalı"
+  • Nüzul bilgisi ............. yalnız biliniyor/tartışmalı ise doldurulur
+  • Bağlam / ilgili ayetler
+Kurallar (panel zorlar):
+  • "Bilinmiyor" seçiliyken nüzul metni girilemez. Uygulama bu durumda
+    "Bu ayetin iniş sebebine dair güvenilir bir rivayet kaydı bulunmuyor"
+    yazar. ASLA tahmin veya uydurma nüzul yazmayın.
+  • "Biliniyor" veya "Tartışmalı" seçilirse nüzul metni zorunludur;
+    tartışmalı olanlar uygulamada ayrıca uyarıyla gösterilir.
+Başlık boş bırakılırsa otomatik "112:1" biçiminde oluşturulur.
+Uygulamada: Kur'an okuma ekranında ayetin altındaki kep simgesi (Ayet
+incelemesi) bu içeriği gösterir.
+
+--------------------------------------------------------------------
+8. TEFSİR PASAJLARI
+--------------------------------------------------------------------
+Menü: İçerik → Tefsir → "+ Yeni tefsir pasajı".
+Alanlar: Sure no, İlk ayet, Son ayet, Tefsir eseri *, Müellif *, Tefsir
+metni *, "Bu metin bir çeviridir" (işaretliyse Çevirmen zorunlu),
+Telif / izin durumu * (ör. "Kamu malı (müellif 1505'te vefat etti)" veya
+"Yayınevi izni: …").
+Telif hakkı süren bir tefsiri veya meali İZİNSİZ girmeyin. Uygulama tefsiri
+mealden ayrı bir bölümde, eser ve müellif adıyla gösterir: Ayet incelemesi
+ekranında, girdiğiniz ayet aralığındaki (İlk ayet – Son ayet) her ayette
+görünür. İlk ayet Son ayetten büyük olamaz; panel bunu denetler.
+Not: Uygulama ayrıca AlQuran.cloud'dan üç klasik Arapça tefsiri (Celâleyn,
+Kurtubî, Begavî; kamu malı) doğrudan gösterir; bunlar panelden yönetilmez.
+
+--------------------------------------------------------------------
+9. HADİSLER
+--------------------------------------------------------------------
+Menü: İçerik → Hadisler → "+ Yeni hadis".
+Alanlar:
+  • Kaynak eser * (Sahîh-i Buhârî, Sahîh-i Müslim, Sünen-i Ebû Dâvûd,
+    Sünen-i Tirmizî, Sünen-i Nesâî, Sünen-i İbn Mâce, Muvatta, Müsned
+    (Ahmed b. Hanbel), Diğer (kaynakta belirtin))
+  • Hadis no / bölüm * (kullandığınız numaralandırmayı kaynakta belirtin)
+  • Arapça metin * (sağdan sola kutu)  • Türkçe / dil çevirisi *
+  • Açıklama
+  • Söyleniş sebebi (vürûd) * — Bilinmiyor / Biliniyor / Tartışmalı
+  • Söyleniş sebebi / bağlam (yalnız biliniyor veya tartışmalıysa)
+  • Sıhhat derecesi * — Sahih, Hasen, Zayıf, Mevzu (uydurma) — uyarı amaçlı,
+    Tartışmalı, Derecelendirilmemiş
+  • Dereceyi veren alim / eser (derece seçildiyse zorunlu)
+  • Alimlerin görüşleri
+Uygulama Zayıf, Mevzu ve Tartışmalı rivayetleri uyarı kutusuyla gösterir
+("bilgi amacıyla gösterilir, sahih kabul edilmemelidir") ve asla sahih gibi
+sunmaz. Arapça metni mutlaka asıl kaynakla karakter karakter karşılaştırın.
+Uygulamada: Profil → Eğitim merkezi → "Hadisler" listesinde ve genel
+aramada görünür. (Ana sayfadaki "günün hadisi" ayrı bir doğrulanmış açık
+kaynaktan gelir; panelden değiştirilmez.)
+
+--------------------------------------------------------------------
+10. DUALAR
+--------------------------------------------------------------------
+Menü: İçerik → Dualar → "+ Yeni dua".
+Alanlar: Kategori * (Sabah, Akşam, Yemek, Yolculuk, Uyku, Hastalık / şifa,
+Korunma, Namaz sonrası, Huzur ve sabır, Anne ve baba için, Aile, Bereket ve
+rızık, Peygamber duaları, Günlük hayat — uygulamadaki 14 konunun aynısı),
+Arapça metin *,
+Okunuş, Anlamı *, Açıklama, Ne zaman / bağlam, Referans * (ör. "Buhârî,
+Deavât 5743"), Kaynak türü * (Kur'an ayeti, Sahih hadis, Hasen hadis,
+Zayıf rivayet, Diğer).
+Uygulamada "Konulara göre dualar" ekranında, seçilen kategorinin altında
+"Editörler tarafından eklenenler" başlığıyla görünür. Uygulamanın kendi
+doğrulanmış dua kataloğu ayrıca gösterilir.
+
+--------------------------------------------------------------------
+11. EĞİTİM İÇERİKLERİ
+--------------------------------------------------------------------
+Menü: İçerik → Eğitim (peygamberler, siyer, ilmihal…) → "+ Yeni eğitim
+içeriği". Filtrelerden "Tüm bölümler" ile bölüm seçebilirsiniz.
+Bölümler: Peygamberler, Siyer, İlmihal, İslam tarihi, Sahabe, Ahlak, Sık
+sorulan sorular, Kavramlar, Çocuklar için, Rehberler (namaz/abdest).
+Alanlar:
+  • Bölüm * • Sıra (listede sıralama; küçük sayı önce)
+  • Kısa özet
+  • Metin * — basit biçim:
+        boş satır  → yeni paragraf
+        ## Başlık  → ara başlık
+        - madde    → madde işaretli liste (bloktaki tüm satırlar "- " ile)
+  • Mezhep farklılıkları — görüşleri mezhep adıyla ayrı ayrı yazın
+    (ör. "Hanefî mezhebinde …; Şâfiî mezhebinde …"). Görüşleri birbirine
+    karıştırmayın.
+  • Adımlar (rehberler için) — her satıra "Başlık :: Açıklama"
+    (uygulama numaralı adım kartları çizer; abdest/namaz rehberi böyledir)
+  • İlgili ayetler — her satıra bir ayet, ör. 2:255 (uygulamada tıklanabilir)
+Başlangıç verisi: 25 peygamber, 9 siyer, 11 ilmihal, 2 rehber, 6 kavram,
+3 ahlak, 4 sahabe, 2 tarih, 4 SSS, 4 çocuk içeriği "İncelemede" yüklenir.
+Lütfen her birini kaynaklarıyla kontrol edip onaylayın.
+
+--------------------------------------------------------------------
+12. BİLGİ YARIŞMASI
+--------------------------------------------------------------------
+Menü: İçerik → Bilgi yarışması → "+ Yeni bilgi yarışması sorusu".
+Alanlar: Bölüm * (Kur'an, Peygamberler tarihi, İslam tarihi, İbadetler,
+Hadis, Siyer, Temel bilgiler, Ahlak), Soru *, Seçenekler * (her satıra bir
+seçenek; TAM OLARAK 4 farklı seçenek), Doğru seçenek no * (1–4), Açıklama *,
+Kaynak * (ör. "Bakara 2:183" veya "Buhârî, Savm 1"), Zorluk *.
+Kurallar:
+  • Tek doğru cevabı olan sorular yazın; mezhepler arasında farklı cevabı
+    olan veya birden fazla yoruma açık sorular kullanmayın.
+  • Kaynaksız veya 4 seçenekli olmayan soru kaydedilmez. Bu kurallardan
+    önce girilmiş eski sorular silinmez, ama uygulamada gösterilmez;
+    düzenleyip kaydettiğinizde doğrulanır.
+Uygulamada: Cihazda kurulumla gelen yerel soru havuzu (Türkçe 1.253 soru) ve
+yayındaki panel soruları birlikte kullanılır. Her deneme 20 sorudur,
+bölümlere dengeli dağıtılır ve son denemelerde sorulanlar mümkün olduğunca
+tekrar edilmez. Cevaptan hemen sonra doğru/yanlış ve açıklama gösterilir;
+kullanıcı son 10 denemesini soru bazında görebilir. Altı bölümde (Kur'an ve
+temel bilgiler dışında) yerel havuz küçüktür (21–25 soru): yeni soruları
+öncelikle bu bölümlere ekleyin.
+
+--------------------------------------------------------------------
+12.1 DİNİ ÖZLÜ SÖZLER
+--------------------------------------------------------------------
+Menü: İçerik → Dini özlü sözler → "+ Yeni dini özlü söz".
+Uygulamada ana sayfanın en altında, görsel kartlar olarak görünür.
+Alanlar: Türü * (Kur'an ayeti, Hadis (sahih/hasen), Âlim sözü (kaynaklı)),
+Söz / anlam *, Arapça metin, Referans * (ör. "Ra'd 13:28" veya "Buhârî,
+no. 6114"), Kaynak eser / meal, Arka plan teması * (Dağlar ve gökyüzü,
+Kuşlar, Doğa, Gece göğü, Deniz, Atlar), Fotoğraf (https), Fotoğraf lisansı,
+Fotoğrafçı / hak sahibi, Fotoğrafın lisans sayfası.
+Kurallar:
+  • Fotoğraf eklerseniz lisans, hak sahibi ve lisans sayfası ZORUNLUDUR.
+    Yalnızca ticari uygulama içi kullanımı serbest lisanslar seçilebilir
+    (CC0, kamu malı, CC BY, CC BY-SA, Pexels, Unsplash, kendi çekiminiz,
+    yazılı izin). Filigran lisansın yerine geçmez.
+  • "Atlar" teması yalnızca fotoğrafla kullanılabilir.
+  • Fotoğrafsız kartlarda uygulama, Qıblio için çizilmiş özgün arka planı
+    kullanır. Uygulama fotoğrafı yalnızca https adresinden ve en fazla 2 MB
+    ise indirir (daha büyükse özgün arka plan gösterilir); fotoğrafçı adı
+    kartın altında gösterilir.
+  • Meal kullanıyorsanız mealin adını "Kaynak eser / meal" alanına yazın.
+
+--------------------------------------------------------------------
+12.2 MEVLİD-İ ŞERİF (PREMIUM)
+--------------------------------------------------------------------
+Menü: İçerik → Mevlid-i Şerif (Premium). Yetki: yönetici ve süper yönetici.
+Her bölüm (ör. Münâcât, Velâdet Bahri) ayrı bir kayıttır.
+Alanlar: Bölüm başlığı *, Sıra, Metin, Metnin alındığı neşir / baskı,
+Okuyan / icra eden, Hak sahibi *, Lisans / izin *, İzin veya lisansın
+görüldüğü sayfa *, Atıf metni *, Ses dosyası (MP3, OGG, M4A), Süre (saniye),
+Premium (Evet: yalnızca aboneler / Hayır: herkese açık).
+Yayın akışı: Taslak → İncelemede → Yayında → Yayından kaldırıldı. Yayındaki
+bir bölümü düzenlerseniz yeniden onay gerekir.
+Telif kuralları:
+  • Süleyman Çelebi'nin metni kamu malıdır (müellif 1422'de vefat etti);
+    ancak bir neşrin dizgisi, sadeleştirmesi veya açıklamaları telifli
+    olabilir. Neşri "Metnin alındığı neşir" alanına yazın.
+  • Ses kaydında hem okuyanın icrası hem kaydın kendisi haklara tabidir.
+    Yalnızca yazılı izni olan veya açık lisanslı kayıtları yükleyin; izin
+    belgesinin bağlantısını "İzin veya lisansın görüldüğü sayfa" alanına
+    girin.
+Erişim: Premium bölümlerde metin ve ses, abonelik sunucuda doğrulanmadan
+gönderilmez; ses bağlantısı 6 saat geçerli, imzalı bir bağlantıdır. Premium
+sistemi Ayarlar'da kapalıysa bütün bölümler herkese açıktır.
+
+Erişim yönetimi (2.2) — aynı sayfadaki "Erişim yönetimi" kutusu:
+  1. Bir mod seçin:
+     • Bölüm ayarına göre (varsayılan): yukarıdaki kural geçerlidir.
+     • Herkese ücretsiz: hesap gerekmez; bütün bölümler açılır.
+     • Yalnızca Premium kullanıcılar: Premium işaretine bakılmaksızın tüm
+       bölümler aboneliğe bağlanır. Elle verilen Premium hakları sayılır.
+     • Yalnızca seçili kullanıcı grupları: işaretlediğiniz grupların üyeleri
+       erişir. İsterseniz "Premium kullanıcılar da erişebilsin" kutusunu
+       işaretleyin.
+  2. "Erişim ayarını kaydet". Uygulamalar yeni ayarı bir sonraki açılışta
+     veya yenilemede görür; uygulama güncellemesi gerekmez.
+  3. Her değişiklik eski ve yeni değerle Denetim kaydına yazılır
+     ("mevlid.access").
+Güvenli varsayılan:
+  • Erişim doğrulanamazsa (ör. veritabanı hatası) içerik kilitli kalır.
+  • Geçersiz bir ayar "Bölüm ayarına göre" moduna döner.
+  • Grup modunda seçili grup kalmazsa yalnızca Premium kullanıcılar
+    erişebilir (kutu işaretliyse); diğer herkes için içerik kilitlidir.
+Uygulama, kilidin nedenini (Premium, grup veya doğrulanamadı) kullanıcıya
+ayrı mesajla gösterir.
+
+12.3 SÖZ KARTI FOTOĞRAFLARI (LİSANSLI)
+--------------------------------------------------------------------
+Menü: İçerik → Söz kartı fotoğrafları (lisanslı).
+Uygulamadaki ayet kartları ve paylaşılan JPG görseller bu havuzdan fotoğraf
+alır; havuz boşsa uygulamanın özgün çizimleri kullanılır.
+Alanlar:
+  • Tema * ve Fotoğraf bağlantısı * (https, doğrudan JPG, en fazla 12 MB)
+  • Kaynak * (Unsplash, Pexels, Pixabay, kendi çekiminiz, diğer)
+  • Lisans * (kaynağa uygun olmalı), Fotoğrafçı / hak sahibi *
+  • Fotoğrafın kaynak sayfası * (lisans kanıtı)
+  • Genişlik * ve Yükseklik * (piksel)
+Kurallar:
+  • En az 1920×1080 olmalı; uzun kenarı 3840 px ve üzeri olan 4K fotoğraf
+    tercih edilir.
+  • CC BY-SA lisanslı fotoğraflar kabul edilmez. Kullanıcının paylaştığı
+    görsel de aynı lisansa bağlanırdı.
+  • Fotoğrafta tanınabilir kişi, marka veya logo, yazı ya da dinen uygunsuz
+    öğe bulunmamalıdır.
+  • Fotoğraf sahibi ve lisans, kartta ve paylaşılan görselde yazılır.
+  • Logo filigranı lisansın yerine geçmez.
+Unsplash API'sinden alınan bağlantılarda Unsplash API koşulları (bağlantı ve
+atıf) ayrıca geçerlidir. Fotoğrafı indirip kendi sunucunuzda barındırmanız
+önerilir.
+
+--------------------------------------------------------------------
+13. DİNİ GÜNLER
+--------------------------------------------------------------------
+Menü: İçerik → Dini günler → "+ Yeni dini gün / gece".
+Alanlar: Anahtar * (ör. kadir; küçük harf), Hicri ay *, Hicri gün *, Tarih
+kuralı * (Hicri tarihin kendisi / Önceki gece (kandil) / Ayın ilk cuma gecesi
+(Regaip)), Açıklama *, Tavsiye edilen ibadetler, Not.
+Notta tarihlerin yerel gözleme göre değişebileceğini mutlaka belirtin.
+Başlangıç verisi: Regaip, Miraç, Berat, Ramazan, Kadir, Ramazan Bayramı,
+Arefe, Kurban Bayramı, Hicri yılbaşı, Aşure, Mevlid (İncelemede).
+Bu günlerin MİLADİ TARİHLERİ uygulamada Hicri takvimden hesaplanır; resmî
+ay başlangıçlarını 16. bölümden girersiniz.
+Uygulamada: Hicri takvim ekranındaki "Mübarek gün ve geceler" listesinde,
+yayındaki açıklaması olan günün kartı dokunulabilir hâle gelir (sağda ok
+işareti) ve açıklamayı açar. Ayrıca Eğitim merkezi → "Mübarek gün ve
+geceler" listesinde görünür. Kartın eşleşmesi "Anahtar" alanına göre yapılır;
+şu anahtarları kullanın: regaip, mirac, berat, ramazan, kadir,
+ramazan_bayrami, arefe, kurban_bayrami, hicri_yilbasi, asure, mevlid.
+
+--------------------------------------------------------------------
+14. ONAY KUYRUĞU
+--------------------------------------------------------------------
+Menü: Genel → Onay kuyruğu.
+  • "İncelemede bekleyenler": tüm türlerden onay bekleyen içerikler; başlığa
+    tıklayıp içeriğe gidin, kontrol edin, "Onayla ve yayınla" deyin.
+  • "Düzeltme için geri gönderilenler": editöre iade edilenler ve notlar.
+
+--------------------------------------------------------------------
+15. ÇEVİRİLER VE YENİ DİL EKLEME
+--------------------------------------------------------------------
+15.1 İçerik çevirisi ekleme
+  1) Çevirmek istediğiniz içeriği açın.
+  2) Sağdaki "Diğer diller" kutusunda dili seçip "Çeviri ekle".
+  3) Sayı, Arapça metin, kaynak gibi alanlar kopyalanır; çevrilecek metin
+     alanları boş gelir. Çeviriyi yazın, "Kaydet (taslak)", inceleme, onay.
+  Aynı içeriğin dilleri "Çeviri grubu" ile bağlıdır. Uygulama kullanıcının
+  dilindeki sürümü gösterir; yoksa Türkçe (yoksa İngilizce) sürümü
+  "Bu içerik henüz dilinizde yok. Özgün dilinde gösteriliyor" uyarısıyla
+  gösterir. İçerik sessizce başka dile çevrilmez.
+
+15.2 Çeviri durumu
+  Menü: Diller → Çeviri durumu. Türü seçip "Göster". Tabloda her içerik
+  için dil sütunları vardır: ✓ yayında, ○ taslak/incelemede, M makine
+  çevirisi, – eksik. Sütun başlığındaki sayı o dilde yayındaki içerik
+  sayısıdır.
+
+15.3 Yeni içerik dili ekleme
+  Menü: Diller → Diller → "Dil ekle / güncelle":
+    ISO 639 kodu (ör. sw), Sıra, Ad (İngilizce), Yerel ad, "Sağdan sola
+    yazılır" (Arapça, Urduca, Farsça vb. için), "Etkin" → "Kaydet".
+  Bu işlem panelde o dilde içerik yazmayı açar. Dili kapatmak için aynı
+  kodla "Etkin" işaretini kaldırıp kaydedin.
+
+15.4 Uygulama arayüzüne yeni dil ekleme (menüler, düğmeler)
+  Arayüz metinleri uygulamanın içine derlenir; panelden değiştirilemez.
+  Yeni arayüz dili için yazılımcınızın proje klasöründe şunları yapması
+  gerekir: tools/i18n/<kod>.py ve tools/i18n/v2/<kod>.py dosyalarını
+  oluşturmak, "python3 tools/i18n/gen.py" çalıştırıp "OK" sonucunu görmek,
+  locales_config.xml ve AppLanguage listesine dili eklemek ve yeni uygulama
+  sürümü yayınlamak. Eksik bir çeviri varsa üreteç hata verir; uygulama
+  eksik çeviriyle derlenmez.
+
+--------------------------------------------------------------------
+16. HİCRİ TAKVİM DÜZELTMELERİ
+--------------------------------------------------------------------
+Menü: Takvim ve vakitler → Hicri takvim düzeltmeleri.
+Uygulama Hicri tarihi Ümmü'l-Kurâ takvimiyle hesaplar. Diyanet gibi resmî
+bir kurumun ilan ettiği ay başı farklıysa buraya girersiniz. Uygulama,
+kullanıcının konum ülkesine ait düzeltmeleri, yoksa GLOBAL düzeltmeleri
+kullanır. Türkiye için 1447-1449 yıllarının Diyanet ay başları uygulamaya
+yerleşik olarak da eklenmiştir; panelden girdiğiniz değer yerleşik olanın
+yerine geçer.
+Ekleme / güncelleme ("Ay başlangıcı ekle / güncelle"):
+  • Bölge: iki harfli ülke kodu (TR) veya GLOBAL
+  • Hicri yıl (1400-1600), Hicri ay (1-12)
+  • Ayın ilk günü (miladi tarih)
+  • Kaynak * (ör. "Diyanet İşleri Başkanlığı 2028 dini günler takvimi")
+  • Not
+  Aylar: 1 Muharrem, 2 Safer, 3 Rebîülevvel, 4 Rebîülâhir, 5 Cemâziyelevvel,
+  6 Cemâziyelâhir, 7 Recep, 8 Şaban, 9 Ramazan, 10 Şevval, 11 Zilkade,
+  12 Zilhicce.
+Güvenlik denetimi: girilen tarih hesaplanan ay başından en fazla ±3 gün
+farklı olabilir; daha fazlası yanlış yıl/ay girildiğini gösterir ve reddedilir.
+Önemli: Bir ayın bitişini doğru yapmak için çoğu zaman bir sonraki ayın
+başını da girin (ör. Ramazan başı ile birlikte Şevval başı).
+Silmek için satırdaki "Sil".
+Örnek – Diyanet 2027 Ramazan'ı: Bölge TR, yıl 1448, ay 9, tarih 2027-02-08.
+Uygulama her zaman "tarihler yerel gözleme göre değişebilir" uyarısını gösterir.
+
+--------------------------------------------------------------------
+17. NAMAZ VAKTİ KURALLARI
+--------------------------------------------------------------------
+Menü: Takvim ve vakitler → Namaz vakti kuralları.
+Vakitler cihazda astronomik olarak hesaplanır. Bu sayfadaki kurallar:
+  • Ülke kuralı (Şehir boş): kullanıcı yöntemi KENDİSİ SEÇMEDİYSE o ülkede
+    kullanılacak hesaplama yöntemini ve ikindi hesabını belirler.
+  • Şehir kuralı: o şehirdeki kullanıcıların vakitlerine dakika düzeltmesi
+    ekler (kullanıcının kendi düzeltmelerine eklenir).
+Form ("Kural ekle / güncelle"): Ülke kodu, Şehir (boş = tüm ülke;
+uygulamadaki şehir adıyla aynı yazın, ör. İstanbul), Hesaplama yöntemi
+("Değiştirme" veya yöntem), İkindi hesabı ("Değiştirme", "Asr-ı evvel
+(Şâfiî, Mâlikî, Hanbelî)" veya "Asr-ı sânî (Hanefî)"), İmsak/Sabah, Güneş,
+Öğle, İkindi, Akşam, Yatsı (dk) düzeltmeleri (-30…+30), Not / kaynak, Etkin.
+Aynı ülke + şehir için yeniden kaydederseniz mevcut kural güncellenir.
+Kural listesindeki "Sil" kuralı kaldırır.
+Dakika düzeltmesi girdiyseniz not alanına sebebini (ör. "İl müftülüğü
+takvimiyle karşılaştırma") yazmanız zorunludur.
+Başlangıç verisi: TR → DIYANET yöntemi.
+
+--------------------------------------------------------------------
+18. EZAN SESLERİ
+--------------------------------------------------------------------
+Menü: Takvim ve vakitler → Ezan sesleri → "+ Ezan sesi ekle".
+Yalnızca lisansı açık olan kayıtlar eklenebilir:
+  CC0 1.0, Kamu malı, CC BY 4.0, CC BY-SA 4.0, CC BY 3.0, CC BY-SA 3.0,
+  Kendi kaydımız (tüm haklar bizde), Yazılı kullanım izni.
+Alanlar: Başlık *, Okuyan, Lisans *, Kaynak sayfası * (lisansın göründüğü
+sayfa), Atıf metni *, Ses dosyası (MP3/OGG/M4A, en fazla 15 MB) veya harici
+https bağlantısı, Süre (saniye).
+Dosya içeriği denetlenir (yalnız gerçek ses dosyaları kabul edilir) ve
+sunucuda rastgele bir adla saklanır. Kayıt sonrası sayfada ses oynatıcıyla
+dinleyebilirsiniz.
+Akış: "İncelemeye gönder" → (lisansı kaynak sayfasında kontrol edin) →
+"Onayla ve yayınla". Yayındaki bir kayıt düzenlenirse kayıt yeniden
+"İncelemede" durumuna geçer ve onaylanana kadar uygulamalara sunulmaz.
+"Yayından kaldır", "Taslağa geri al", silmek için SİL yazıp "Kaydı sil".
+Başlangıç verisi: "Ezan — Aaqib Azeez" (Wikimedia Commons, CC BY-SA 4.0,
+yükleyen Atcovi; okuyan hak sahibi olduğunu Commons'ta onaylamıştır).
+Uygulamada bu kayıt yerleşik olarak tanımlıdır; kullanıcı Profil → Ayarlar →
+"Ezan ve uyarı sesi" ekranında "İndir" ile bir kez indirir, sonra çevrimdışı
+çalışır. Dosya indirilmemişse vakitte normal bildirim gösterilir. Yayına
+aldığınız yeni kayıtlar da aynı ekranda, okuyan ve lisans bilgisiyle listelenir.
+Lisansı belirsiz kayıtları (ör. kaynağı bilinmeyen YouTube kayıtları) ASLA
+eklemeyin.
+
+--------------------------------------------------------------------
+19. DUYURULAR VE BİLDİRİMLER
+--------------------------------------------------------------------
+Menü: İletişim → Duyurular ve bildirimler → "+ Yeni duyuru".
+Alanlar: Dil (Tüm diller veya tek dil), Başlık * (120 karakter), Metin *
+(2000 karakter), Bağlantı (https), Başlangıç, Bitiş, "Bildirim olarak göster".
+Akış: editör taslak yazar ve "İncelemeye gönder"; yönetici "Yayınla"
+(yönetici kendi yazdığı taslağı incelemeye göndermeden de yayınlayabilir).
+"Yayından kaldır", "Taslağa geri al", silme (SİL yazıp "Duyuruyu sil").
+Uygulamada: Profil → Keşfet → "Duyurular".
+Uygulama duyuruları açılışta ve uygulama öne getirildiğinde, en fazla saatte
+bir denetler.
+"Bildirim olarak göster" seçiliyse uygulama yeni duyuruyu bir kez yerel
+bildirim olarak gösterir. Not: Anlık (push) bildirim altyapısı (Firebase)
+kullanılmaz; bu nedenle bildirim anında değil, uygulamanın bir sonraki
+eşitlemesinde düşer. Süresi dolan duyurular listede "süresi doldu" etiketi
+alır ve uygulamada gösterilmez.
+
+--------------------------------------------------------------------
+20. GERİ BİLDİRİMLER
+--------------------------------------------------------------------
+Menü: İletişim → Geri bildirimler.
+Sekmeler: Yeni, İnceleniyor, Tamamlandı, İstenmeyen, Tümü.
+Her mesajda tür (Dilek, Öneri, Şikayet, Hata bildirimi, İçerik hatası,
+Diğer), tarih, dil, uygulama sürümü ve kullanıcı yazdıysa iletişim bilgisi
+görünür. Durumu seçip "İç not" yazarak "Güncelle". İçerik hatası
+bildirimlerini ilgili içeriği düzelterek kapatın.
+Otomatik silme (gizlilik politikası gereği): "Tamamlandı" veya "İstenmeyen"
+durumundaki geri bildirimler, gönderildikleri tarihten 30 gün sonra
+sunucu tarafından kendiliğinden silinir. "Yeni" ve "İnceleniyor"
+durumundakiler silinmez. Saklamanız gereken bir mesaj varsa durumunu
+kapatmadan önce içeriğini kendi kaydınıza alın.
+
+--------------------------------------------------------------------
+21. KULLANICILAR
+--------------------------------------------------------------------
+Menü: Yönetim → Kullanıcılar (yönetici ve süper yönetici).
+Liste: E-posta, kayıt, son giriş, son eşitleme, cihaz sayısı, durum.
+Arama kutusuna e-posta veya ad yazıp "Ara".
+Kullanıcının e-postasına tıklayınca:
+  • Hesap bilgileri ve eşitleme verisinin yalnızca SÜRÜM, BOYUT ve TARİHİ.
+    İbadet kayıtlarının içeriği şifrelidir ve panelde görüntülenemez.
+  • "Devre dışı bırak" / "Etkinleştir" (devre dışı bırakınca tüm cihaz
+    oturumları kapanır)
+  • "Tüm cihazlardan çıkış yaptır"
+  • "Hesabı kalıcı olarak sil": SİL yazıp onaylayın. Hesap, cihaz oturumları
+    ve şifreli eşitleme verisi silinir; satın alma kayıtları muhasebe için
+    anonim olarak kalır.
+  • Cihaz oturumları ve satın almalar tabloları.
+Kullanıcılar hesaplarını uygulamadan (Hesap ve yedekleme → Hesabı sil)
+kendileri de silebilir.
+
+21.1 KULLANICI GRUPLARI (2.2)
+Menü: Yönetim → Kullanıcı grupları. Görüntüleme: kullanıcıları görebilenler.
+Değişiklik: kullanıcı yönetimi yetkisi olanlar.
+  • "Yeni grup": ad (2–80 karakter) ve isteğe bağlı açıklama.
+  • Grubun adına tıklayın:
+      – "Üye ekle": uygulama hesabının e-postası
+      – "Çıkar": üyeyi gruptan çıkarır
+      – "Kaydet": ad ve açıklamayı günceller
+  • "Grubu sil": SİL yazarak onaylayın. Üyelikler silinir; kullanıcı
+    hesapları silinmez. Grup Mevlid erişiminde seçiliyse ayardan da
+    çıkarılır.
+  • Kullanıcı ayrıntı sayfasında kişinin grupları listelenir.
+  • Bütün işlemler Denetim kaydına yazılır (group.create, group.add_member,
+    group.remove_member, group.update, group.delete).
+
+--------------------------------------------------------------------
+22. YÖNETİCİLER VE ROLLER (yalnız süper yönetici)
+--------------------------------------------------------------------
+Menü: Yönetim → Yöneticiler ve roller.
+22.1 Yeni yönetici
+  "+ Yeni yönetici": Kullanıcı adı *, Ad soyad *, E-posta, Rol * (Editör /
+  Yönetici / Süper yönetici), Geçici şifre * (12+ karakter), "Onay için
+  kendi şifreniz" → "Oluştur". Geçici şifreyi kişiye güvenli bir yoldan
+  iletin; ilk girişte değiştirmesi istenir.
+22.2 Düzenleme (kullanıcı adına tıklayın)
+  • "Bilgiler ve rol": ad, e-posta, rol; kendi şifrenizi girip "Kaydet".
+    Rol değişince kişinin açık oturumları kapatılır.
+  • "Hesap işlemleri": Devre dışı bırak/Etkinleştir, Şifreyi sıfırla (yeni
+    geçici şifre), 2FA'yı sıfırla, Yöneticiyi sil (SİL + şifreniz).
+  Korumalar: Kendinizi devre dışı bırakamaz/silemezsiniz; son etkin süper
+  yöneticinin rolü değiştirilemez, kendisi devre dışı bırakılamaz/silinemez.
+  Her işlem için kendi şifreniz istenir ve kayda geçer.
+
+--------------------------------------------------------------------
+23. İBADET İSTATİSTİKLERİ
+--------------------------------------------------------------------
+Menü: Genel → İbadet istatistikleri. "Son 7/30/90/365 gün" seçip "Göster".
+Veriler YALNIZCA uygulamada "Anonim istatistiklere katkıda bulun" seçeneğini
+açan cihazların gönderdiği günlük toplamlardır (varsayılan kapalıdır).
+Kişi, hesap, cihaz veya konum bilgisi alınmaz; aynı internet bağlantısından
+günde yalnızca bir rapor sayılır. Kutucuklar: günlük rapor, işaretlenen vakit
+namazı, zikir, okunan Kur'an sayfası, kılınan kaza, tamamlanan hedef.
+Grafikler: günlük rapor sayısı, rapor başına ortalama namaz, günlük zikir,
+günlük sayfa ve yeni hesap sayısı (çubukların üzerine gelince değer görünür).
+Tek tek kullanıcıların kayıtları hiçbir yerde görüntülenemez.
+
+--------------------------------------------------------------------
+24. PREMİUM VE ABONELİKLER
+--------------------------------------------------------------------
+Menü: Yönetim → Premium ve abonelikler.
+24.1 Yapılandırma kutusu
+  Google Play doğrulamasının hazır olup olmadığını, test satın alımlarının
+  kabul edilip edilmediğini, satışın açık olup olmadığını, ürünleri ve
+  premium özellikleri gösterir. Google Play hizmet hesabı tanımlanmadıkça
+  uygulamada satın alma AÇILMAZ (sahte satın alma gösterilmez).
+24.2 Kurulum özeti (ayrıntı: UYGULAMA_KURULUM_KILAVUZU.txt, 6. bölüm)
+  1) Google Play Console'da abonelikleri oluşturun:
+     qiblio_premium_monthly (aylık) ve qiblio_premium_yearly (yıllık).
+  2) Bir Google Cloud hizmet hesabı oluşturup Play Console'da "Finansal
+     verileri görüntüleme" ve "Siparişleri ve abonelikleri yönetme"
+     izinlerini verin; JSON anahtarını sunucuda server/secrets/ klasörüne
+     koyun ve .env'de PLAY_SERVICE_ACCOUNT_FILE'ı ayarlayın.
+  3) Panelde Ayarlar → Premium → "Premium satışını aç".
+24.3 Abonelikler tablosu
+  Kullanıcı, ürün, Google Play durumu (ör. SUBSCRIPTION_STATE_ACTIVE),
+  bitiş, yenileme, test, son doğrulama. "Yeniden doğrula" Google Play'den
+  güncel durumu çeker.
+  Test ve canlı ortam ayrımı: lisans testçisi satın alımları "Test: Evet"
+  olarak işaretlenir; canlı sunucuda (ALLOW_TEST_PURCHASES=false) reddedilir
+  ve premium açmaz.
+24.4 Ödemesiz yetkiler (yalnız süper yönetici)
+  Destek veya beta testi için: kullanıcı e-postası, gün (0 = süresiz),
+  gerekçe ve şifrenizle "Yetki tanımla". Bu bir satın alma değildir;
+  uygulamada "Yönetici tarafından tanımlanan premium" olarak görünür ve kayda
+  geçer. "Geri al" ile kaldırılır.
+Namaz vakitleri, kıble, Kur'an, dualar ve temel takip her zaman ücretsizdir.
+
+--------------------------------------------------------------------
+25. YEDEKLEME, GERİ YÜKLEME, DIŞA/İÇE AKTARMA
+--------------------------------------------------------------------
+Menü: Yönetim → Yedekleme ve dışa aktarma.
+25.1 Yedek alma: "Şimdi yedek al". Yedek, sunucuda yedek klasöründe
+  qiblio-YYYYAAGG-SSDDss-elle.db adıyla oluşur. "İndir" ile bilgisayarınıza
+  alın ve sunucu dışında (ör. şifreli bir harici disk) saklayın.
+  Otomatik günlük yedek için 28. bölümdeki "backup" komutunu zamanlayın.
+25.2 Geri yükleme (yalnız süper yönetici): "Yedekten geri yükle" kutusunda
+  sunucudaki bir yedeği seçin veya bilgisayarınızdan .db dosyası seçin,
+  şifrenizi girin, kutuya GERİ YÜKLE yazın ve "Geri yükle".
+  • Yedek önce doğrulanır (bütünlük, Qıblio tabloları, etkin süper yönetici).
+  • Mevcut veri otomatik olarak "…-geri-yukleme-oncesi.db" adıyla yedeklenir.
+  • İşlemden sonra yeniden giriş yapmanız gerekir.
+  • Şifreli alanlar (eşitleme verisi, 2FA, satın alma jetonları) yalnızca
+    aynı QIBLIO_DATA_KEY ile okunabilir. Anahtarı kaybetmeyin.
+25.3 İçerik dışa aktarma: "İçerikleri JSON olarak indir" tüm içerikleri,
+  dilleri, Hicri düzeltmeleri ve namaz kurallarını tek dosyaya yazar.
+25.4 İçe aktarma: JSON dosyası seçip "İçe aktar (İncelemede olarak)".
+  İçe aktarılan içerikler ASLA doğrudan yayınlanmaz; onay kuyruğuna düşer.
+  Aynı tür/grup/dilde var olan içerik değiştirilmez, atlanır.
+
+--------------------------------------------------------------------
+26. SİSTEM VE HATA KAYITLARI
+--------------------------------------------------------------------
+Menü: Yönetim → Sistem ve hata kayıtları.
+  • "Yönetici işlemleri": zaman, yönetici, işlem kodu (ör. content.approve,
+    user.delete, backup.restore, login.failed, access.denied), hedef,
+    ayrıntı ve IP. Arama kutusuyla filtreleyin. "Eski kayıtlar ›" ile
+    sayfalayın. Kayıtlar panelden silinemez.
+  • "Hata kayıtları": sunucuda oluşan beklenmeyen hatalar; mesaja tıklayınca
+    teknik ayrıntı açılır. Yazılımcınıza bu ayrıntıyı iletin.
+
+--------------------------------------------------------------------
+27. AYARLAR (yalnız süper yönetici)
+--------------------------------------------------------------------
+Menü: Yönetim → Ayarlar. Her kutu ayrı kaydedilir ve her değişiklik kayda geçer.
+  • Özellikler: işareti kaldırılan özellik uygulamada kapatılır:
+      Cami haritası ........ Profil → Keşfet'teki "Yakındaki camiler" ve
+                             aramadaki kısayol gizlenir.
+      Kelime anlamları ..... Ayet incelemesindeki kelime kelime anlamlar
+                             "şu anda kullanılamıyor" olur (bu özellik ayrıca
+                             sunucuda Quran Foundation anahtarı gerektirir).
+      Eğitim merkezi ....... Profil'deki "Eğitim merkezi" girişi ve aramadaki
+                             kısayol gizlenir.
+      Bilgi yarışması ...... Profil'deki ve Eğitim merkezindeki yarışma
+                             girişleri gizlenir.
+      Hesap ve senkronizasyon  Giriş/kayıt ve bulut eşitleme gizlenir;
+                             dosyaya yedekleme çalışmaya devam eder, giriş
+                             yapmış kullanıcı çıkış yapabilir ve hesabını
+                             silebilir.
+      Duyurular ............ Duyurular ekranı gizlenir, duyuru ve duyuru
+                             bildirimi alınmaz.
+    Değişiklik uygulamaya, uygulama açıldığında veya öne getirildiğinde
+    (en fazla saatte bir) alınan ayarlarla ulaşır.
+  • Premium: "Premium satışını aç", ürünler (her satıra "kimlik | süre",
+    ör. qiblio_premium_monthly | P1M), premium gerektiren özellikler
+    (Bulut senkronizasyonu ve yedekleme, Gelişmiş istatistikler, Birden fazla
+    hatim takibi, Kelime kelime anlamlar).
+  • Zekât ve fitre: altın nisabı (varsayılan 80,18 g), gümüş nisabı (561 g),
+    varsayılan ölçü, kaynak; fitre için yıl, kişi başı tutar, para birimi,
+    kaynak, not. Fitre tutarını her yıl Diyanet'in açıkladığı rakamla
+    güncelleyin. Boş bırakılırsa uygulama kullanıcıdan tutarı girmesini ister;
+    uygulama hiçbir zaman tahmini tutar göstermez.
+  • Bakım duyurusu: "Uygulamada bakım uyarısı göster" işaretlenirse ana
+    sayfanın üstünde sarı bir uyarı kutusu çıkar. "Mesaj" alanına yazdığınız
+    metin tüm dillerde aynen gösterilir; boş bırakırsanız uygulama
+    kullanıcının dilinde standart bir bakım uyarısı gösterir. Namaz vakitleri,
+    kıble ve Kur'an bakım sırasında da çalışır.
+  • Yayın akışı: "Dört göz ilkesi"; "Taslakların incelemeye gönderilmeden
+    doğrudan yayınlanmasına izin ver" (önerilmez).
+  • Güvenlik: "Tüm yöneticiler için iki adımlı doğrulamayı zorunlu tut".
+    Açıldığında 2FA'sı olmayan yöneticiler önce Hesabım sayfasında 2FA
+    kurmak zorunda kalır.
+
+--------------------------------------------------------------------
+28. KOMUT SATIRI KOMUTLARI
+--------------------------------------------------------------------
+İlk kurulumda (sunucu henüz ayarlanmamışken) anahtar üretimi:
+  docker compose run --rm server python -m qiblio_server.keys
+Diğerleri server/ klasöründe "docker compose exec server flask --app wsgi …" ile:
+  generate-keys ............ yeni QIBLIO_SECRET_KEY ve QIBLIO_DATA_KEY üretir
+                             (çalışan sunucuda; DATA_KEY'i değiştirmeyin, bkz.
+                             GUVENLIK_KILAVUZU §7)
+  create-admin ............. yönetici oluşturur (--role editor|admin|super_admin)
+  reset-admin-password AD .. şifreyi sıfırlar, kilidi ve 2FA'yı kaldırır
+  seed ..................... başlangıç verilerini yükler (tekrar çalıştırmak
+                             güvenlidir; var olanları değiştirmez)
+  backup ................... anlık yedek alır (zamanlanmış görev için)
+  restore DOSYA [--yes] .... yedekten geri yükler (önce güvenlik yedeği alır)
+  cleanup [--keep-backups 30] süresi dolan oturumları ve eski yedekleri temizler
+Örnek günlük yedek (sunucu crontab'ı, her gece 03:15):
+  15 3 * * * cd /opt/qiblio/server && docker compose exec -T server flask --app wsgi backup && docker compose exec -T server flask --app wsgi cleanup
+
+--------------------------------------------------------------------
+29. DİNİ İÇERİK KURALLARI (EDİTÖRLER İÇİN ZORUNLU)
+--------------------------------------------------------------------
+  1) Ayetleri değiştirmeyin, eksik aktarmayın; Kur'an metni panelde yoktur.
+  2) Hadis uydurmayın; Arapça metni asıl kaynakla karşılaştırın, eser ve
+     numarayı yazın, sıhhat derecesini dereceyi verenle birlikte girin.
+  3) Kaynağı belirsiz rivayeti sahih gibi göstermeyin; zayıf/mevzu/tartışmalı
+     olarak işaretleyin.
+  4) Nüzul sebebi veya hadisin söyleniş sebebi bilinmiyorsa "Bilinmiyor"
+     seçin; tahmin yazmayın.
+  5) Tefsir ile meali karıştırmayın: tefsir "Tefsir" türünde, ayet açıklaması
+     "Ayet açıklamaları" türünde girilir.
+  6) Mezhep görüşlerini mezhep adıyla ayrı ayrı yazın.
+  7) Her içeriğe kaynak yazın.
+  8) Telifli meal, tefsir, kitap veya ses kaydını izinsiz kullanmayın.
+  9) Makine çevirisini işaretleyin; doğrulanmış meal gibi sunmayın.
+  10) Yayınlamadan önce "Önizle" ile kontrol edin; mümkünse dört göz ilkesini
+      açın.
+
+--------------------------------------------------------------------
+30. SORUN GİDERME
+--------------------------------------------------------------------
+  • "Güvenlik doğrulaması (CSRF) başarısız": sayfa çok uzun süre açık kaldı
+    veya oturum kapandı. Sayfayı yenileyip tekrar deneyin.
+  • "Çok fazla deneme": bir dakika bekleyin. Hesap kilitlendiyse 15 dakika
+    bekleyin veya reset-admin-password komutunu kullanın.
+  • Uygulamada içerik görünmüyor: içerik "Yayında" mı? Uygulama açılışta
+    ve öne getirildiğinde, en fazla saatte bir eşitlenir; Eğitim
+    merkezindeki yenile simgesi anında eşitler.
+  • Hicri tarih bir gün farklı: o bölge için resmî ay başını 16. bölümden
+    girin; ayın bitişi için bir sonraki ayın başını da girin.
+  • Premium satın alma açılmıyor: Premium ve abonelikler sayfasındaki
+    yapılandırma kutusunu kontrol edin (Google Play doğrulaması "Hazır"
+    olmalı ve Ayarlar → Premium'da satış açık olmalı).
+  • Yedek geri yükleme reddedildi: hata mesajı nedeni yazar (bütünlük, eksik
+    tablo veya süper yönetici yok).
+  • Panelde beklenmeyen hata: "Sistem ve hata kayıtları → Hata kayıtları"
+    sayfasındaki ayrıntıyı yazılımcınıza iletin.

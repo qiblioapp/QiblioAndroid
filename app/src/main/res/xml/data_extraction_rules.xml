@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 12+ backup rules. Only the user's own data is backed up (settings, bookmarks, favourites,
+    tracker, tesbih history, kaza, hatim and goals). Downloaded content (audio, fonts, adhan files, map
+    tiles, caches) is excluded because it can be downloaded again. The encrypted account token is never
+    backed up: its Keystore key cannot leave the device.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="file" path="datastore/" />
+        <exclude domain="file" path="datastore/qiblio_secure.preferences_pb" />
+        <include domain="database" path="qiblio.db" />
+        <include domain="database" path="qiblio_platform.db" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="datastore/" />
+        <exclude domain="file" path="datastore/qiblio_secure.preferences_pb" />
+        <include domain="database" path="qiblio.db" />
+        <include domain="database" path="qiblio_platform.db" />
+    </device-transfer>
+</data-extraction-rules>

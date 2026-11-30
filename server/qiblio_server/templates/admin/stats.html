@@ -1,0 +1,24 @@
+{% extends "admin/base.html" %}{% from "admin/_chart.html" import bars with context %}
+{% block title %}İstatistikler{% endblock %}{% block heading %}İbadet istatistikleri{% endblock %}
+{% block content %}
+<section class="card">
+  <form method="get" class="filters"><select name="days">{% for d in (7, 30, 90, 365) %}<option value="{{ d }}" {{ 'selected' if days == d }}>Son {{ d }} gün</option>{% endfor %}</select><button class="btn" type="submit">Göster</button></form>
+  <p class="muted small">Bu veriler yalnızca "Anonim istatistiklere katkıda bulun" seçeneğini açan cihazların gönderdiği günlük toplamlardır. Kişi, cihaz veya konum bilgisi alınmaz; tek tek kullanıcıların kayıtları görüntülenemez.</p>
+  <section class="tiles">
+    <div class="tile"><b>{{ totals.reports }}</b><span>Günlük rapor</span></div>
+    <div class="tile"><b>{{ totals.prayers }}</b><span>İşaretlenen vakit namazı</span></div>
+    <div class="tile"><b>{{ totals.dhikr }}</b><span>Zikir sayısı</span></div>
+    <div class="tile"><b>{{ totals.pages }}</b><span>Okunan Kur'an sayfası</span></div>
+    <div class="tile"><b>{{ totals.kaza }}</b><span>Kılınan kaza namazı</span></div>
+    <div class="tile"><b>{{ totals.goals }}</b><span>Tamamlanan hedef</span></div>
+  </section>
+  <div class="grid2">
+    {{ bars('Günlük rapor sayısı', series | map(attribute='reports') | list, charts.reports) }}
+    {{ bars('Rapor başına ortalama vakit namazı', series | map(attribute='avg_prayers') | list, charts.avg_prayers) }}
+    {{ bars('Günlük zikir', series | map(attribute='dhikr') | list, charts.dhikr) }}
+    {{ bars('Günlük Kur\'an sayfası', series | map(attribute='pages') | list, charts.pages) }}
+    {{ bars('Yeni hesap', signups, signup_bars) }}
+  </div>
+  <p class="muted small">{{ series[0].day }} – {{ series[-1].day }}</p>
+</section>
+{% endblock %}

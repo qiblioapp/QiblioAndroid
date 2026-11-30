@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette (mirrors ui/theme/Theme.kt, §27): deep navy, petrol green, warm gold, cream. -->
+    <color name="qiblio_navy">#FF0E1A2B</color>
+    <color name="qiblio_petrol">#FF0F5257</color>
+    <color name="qiblio_petrol_dark">#FF0B3D42</color>
+    <color name="qiblio_gold">#FFC9A227</color>
+    <color name="qiblio_copper">#FFB87333</color>
+    <color name="qiblio_white">#FFFFFFFF</color>
+    <color name="qiblio_background">#FFFAF6EC</color>
+</resources>

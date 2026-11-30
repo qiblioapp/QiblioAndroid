@@ -1,0 +1,29 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import badge, csrf with context %}
+{% block title %}Mevlid-i Şerif{% endblock %}{% block heading %}Mevlid-i Şerif (Premium){% endblock %}
+{% block content %}
+<section class="card">
+  <p>Mevlid metni ve kayıtları Premium içeriktir: uygulama bu bölümleri yalnızca aboneliği sunucuda doğrulanan kullanıcılara gösterir, ses dosyaları kısa ömürlü imzalı bağlantılarla oynatılır.</p>
+  <p><strong>Haklar:</strong> Süleyman Çelebi'nin metni kamu malıdır; ancak sadeleştirilmiş/yayına hazırlanmış metinler, besteler, icralar ve ses kayıtları ayrı haklara konu olabilir. Hak sahibi, lisans ve iznin görüldüğü sayfa olmadan içerik eklemeyin.</p>
+  <p><a class="btn primary" href="{{ url_for('admin.mevlid_form') }}">+ Bölüm ekle</a></p>
+  <table><tr><th>Sıra</th><th>Başlık</th><th>Hak sahibi</th><th>Lisans</th><th>Ses</th><th>Durum</th></tr>
+  {% for m in rows %}<tr><td>{{ m.sort_order }}</td><td><a href="{{ url_for('admin.mevlid_form', mid=m.id) }}">{{ m.title }}</a></td><td>{{ m.rights_holder }}</td><td>{{ m.license }}</td><td>{{ fmt_size(m.size) if m.filename else '—' }}</td><td>{{ badge(m.status) }}</td></tr>
+  {% else %}<tr><td colspan="6" class="muted">Henüz bölüm yok. Haklar doğrulanana kadar uygulamada "içerik hazırlanıyor" bilgisi gösterilir.</td></tr>{% endfor %}</table>
+</section>
+<section class="card" id="erisim">
+  <h2>Erişim yönetimi</h2>
+  <p>Kimin erişebileceğine <strong>sunucu</strong> karar verir; uygulama yalnızca sunucunun gönderdiğini gösterir (kilitli bölümler metinsiz gelir, ses bağlantısı yalnızca yetki doğrulandıktan sonra imzalanır). Değişiklik uygulama güncellemesi gerektirmez ve kayıt altına alınır.</p>
+  {% if not premium_active %}<p class="flash warning">Premium sistemi bu sunucuda kapalı (Ayarlar › Premium veya Google Play yapılandırması). "Bölüm ayarına göre" modunda şu an her şey açıktır; "Yalnızca Premium" ve "Grup" modlarında yalnızca elle Premium verilen kullanıcılar ve grup üyeleri erişebilir.</p>{% endif %}
+  <form method="post" action="{{ url_for('admin.mevlid_access') }}">{{ csrf() }}
+    <fieldset><legend>Erişim modu</legend>
+    {% for key, label in modes.items() %}<label class="check"><input type="radio" name="mode" value="{{ key }}" {{ 'checked' if policy.mode == key }}> {{ label }}</label><br>{% endfor %}
+    </fieldset>
+    <fieldset><legend>Grup modunda izinli kullanıcı grupları</legend>
+    {% for gr in groups %}<label class="check"><input type="checkbox" name="groups" value="{{ gr.id }}" {{ 'checked' if gr.id in policy.groups }}> {{ gr.name }} <small class="muted">({{ gr.members }} üye)</small></label><br>
+    {% else %}<p class="muted">Henüz kullanıcı grubu yok. <a href="{{ url_for('admin.user_groups') }}">Kullanıcı grupları</a> sayfasından oluşturabilirsiniz.</p>{% endfor %}
+    <label class="check"><input type="checkbox" name="include_premium" value="1" {{ 'checked' if policy.include_premium }}> Premium kullanıcılar da erişebilsin</label>
+    </fieldset>
+    <p class="small muted">Güvenli varsayılan: erişim doğrulanamazsa (ör. veritabanı hatası) içerik kilitli kalır; geçersiz bir ayar "Bölüm ayarına göre" moduna döner.</p>
+    <button class="btn primary" type="submit">Erişim ayarını kaydet</button>
+  </form>
+</section>
+{% endblock %}

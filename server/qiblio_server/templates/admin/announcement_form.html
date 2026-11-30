@@ -1,0 +1,23 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf, badge, danger_delete with context %}
+{% block title %}Duyuru{% endblock %}{% block heading %}<a href="{{ url_for('admin.announcements') }}">Duyurular</a> › {{ row.title if row else 'Yeni' }}{% endblock %}
+{% block content %}
+{% if row %}<section class="card status-bar"><div>Durum: {{ badge(row.status) }}</div><div class="actions">{% set act = url_for('admin.announcement_action', nid=row.id) %}
+  {% if row.status == 'draft' %}<form method="post" action="{{ act }}">{{ csrf() }}<input type="hidden" name="action" value="submit"><button class="btn primary" type="submit">İncelemeye gönder</button></form>{% endif %}
+  {% if row.status in ('draft', 'review') and can('announce.publish') %}<form method="post" action="{{ act }}" data-confirm="Duyuru yayınlansın mı?">{{ csrf() }}<input type="hidden" name="action" value="approve"><button class="btn gold" type="submit">Yayınla</button></form>{% endif %}
+  {% if row.status == 'published' and can('announce.publish') %}<form method="post" action="{{ act }}">{{ csrf() }}<input type="hidden" name="action" value="unpublish"><button class="btn" type="submit">Yayından kaldır</button></form>{% endif %}
+  {% if row.status == 'archived' %}<form method="post" action="{{ act }}">{{ csrf() }}<input type="hidden" name="action" value="restore"><button class="btn" type="submit">Taslağa geri al</button></form>{% endif %}
+</div></section>{% endif %}
+<section class="card narrow">
+  <form method="post" class="stack">{{ csrf() }}
+    <label class="field"><span>Dil</span><select name="lang"><option value="all" {{ 'selected' if row and row.lang == 'all' }}>Tüm diller</option>{% for l in langs %}<option value="{{ l.code }}" {{ 'selected' if (row and row.lang == l.code) or (not row and l.code == 'tr') }}>{{ l.native_name }}</option>{% endfor %}</select></label>
+    <label class="field req"><span>Başlık * (en fazla 120)</span><input name="title" maxlength="120" value="{{ row.title if row else '' }}" required></label>
+    <label class="field req"><span>Metin * (en fazla 2000)</span><textarea name="body" rows="6" maxlength="2000" required>{{ row.body if row else '' }}</textarea></label>
+    <label class="field"><span>Bağlantı (https, isteğe bağlı)</span><input name="link" type="url" value="{{ row.link or '' if row else '' }}"></label>
+    <div class="row2"><label class="field"><span>Başlangıç</span><input type="datetime-local" name="starts_at" value="{{ local_input(row.starts_at) if row else '' }}"></label>
+      <label class="field"><span>Bitiş</span><input type="datetime-local" name="ends_at" value="{{ local_input(row.ends_at) if row else '' }}"></label></div>
+    <label class="check"><input type="checkbox" name="notify" value="1" {{ 'checked' if row and row.notify }}> Bildirim olarak göster</label>
+    <button class="btn primary" type="submit">Kaydet</button>
+  </form>
+  {% if row and can('announce.publish') %}{{ danger_delete(url_for('admin.announcement_action', nid=row.id), 'Duyuruyu sil') }}{% endif %}
+</section>
+{% endblock %}

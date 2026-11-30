@@ -1,0 +1,263 @@
+QIBLIO 2.2.0 – TEST SONUÇLARI
+====================================================================
+Ortam: Linux, Python 3, Kotlin 2.0.21 derleyicisi. Android SDK ve paket
+indirmek için internet yok. Bu nedenle Gradle derlemesi, Compose/Android
+derlemesi ve cihaz testleri burada ÇALIŞTIRILAMADI. İlk derleme GitHub
+Actions'ta yapılmalıdır (docs/GELISTIRME_RAPORU_2_2.md, bölüm 21).
+
+ÖZET (30 Kasım 2026)
+  Sunucu ve yönetim paneli (pytest) ............ 93 geçti, 0 başarısız
+  Android etki alanı birim testleri ............ 99 geçti, 0 başarısız
+  Çeviri üreteci (12 dil × 934 metin) .......... OK – eksik/fazla anahtar yok
+  Kotlin sözdizimi (152 dosya, gerçek ayrıştırıcı) 0 hata
+  Proje içi ad çözümleme taraması .............. çözülemeyen ad yok
+                                                  (yalnız dil yerleşikleri)
+  Kaynak referansları (R.string/drawable/...) .. eksik yok
+  Eğitim içerik paketi (118 ders) .............. geçerli; Kur'an atıfları sure
+                                                  ve ayet sınırları içinde
+  Depo gizli bilgi taraması .................... bulgu yok (yalnız belgelenmiş
+                                                  debug anahtarı)
+  Başlık görselleri (7) ........................ 4000×2400; sol-orta beyaz
+                                                  yazı kontrastı (en kötü nokta):
+                                                  gece ≥ 14:1, gündüz ≥ 5,0:1;
+                                                  uygulamadaki kartta %98 ≥ 4,8:1;
+                                                  İmsak onaylanan dosyayla birebir;
+                                                  ağaç/sarmaşık geometrisi 7'sinde aynı
+  3D ikonlar (34) .............................. 1024×1024; kenarlar saf beyaz;
+                                                  nesne kadrajın %79–80'i; uygulamada
+                                                  5 yoğunlukta 773 KB; koyu/açık temada
+                                                  görünüm kontrol edildi
+  Kaynak referansları (R.*) .................... 972 referans, eksik yok
+
+2.2.0'DA EKLENEN TESTLER
+  Android (saf Kotlin, JVM'de çalıştırıldı)
+    MosqueFetchPolicyTest .. zaman aşımı sınırları, bekleme süresi, önbellek
+                             tazeliği, hata sınıflandırması
+    HourlyAndSpecialDayTest  saat başı ayet planında tekrar olmaması ve
+                             döngü sınırı; kandil/bayram hatırlatma saatleri
+    ZoneDisplayTest ........ "GMT+3 (UTC+3)", "GMT+5:30 (UTC+5:30)", yaz saati
+                             ve sonraki geçiş, cihaz farkı
+    QuoteImageSpecTest ..... 4:5 oran, filigranın konumu ve %30 saydamlığı,
+                             şablon dağılımı, metin kutuları, fotoğraf seçimi,
+                             lisans süzgeci
+    LanguageRegistryTest ... ISO 639/15924/3166 kodları, bölge etiketleri,
+                             bayraklar, aksan ve "ı/i" duyarsız arama
+    CurriculumOutlineTest .. 25 peygamber × 17 başlık, 20+18 siyer, 4×23
+                             ilmihal, 4×16 halife; eksik başlık tespiti
+    HeaderPeriodTest ....... 7 başlık dönemi ve kısa kış sabahları
+  Sunucu (pytest)
+    test_round22.py ........ söz kartı fotoğraf kuralları (kaynak/lisans,
+                             çözünürlük, https, BY-SA); Mevlid erişim
+                             modları; hata olunca kilitli kalma; grup
+                             yönetimi ve denetim kayıtları; yetkisiz rol
+    test_content_pack.py ... eğitim paketi doğrulayıcısı (--check)
+
+ÇALIŞTIRILAMAYANLAR (Android SDK gerektirir)
+  • Gradle derlemesi, lint, Compose önizlemeleri, enstrümantasyon testleri
+  • PlatformDataTest (2 test): Android sınıflarına bağlı; yalnız CI'da
+    Gradle ile çalışır (toplam 101 birim testinin 99'u burada çalıştı)
+  • Gerçek cihazda bildirim, MediaStore kaydetme, paylaşım menüsü,
+    FileProvider, sayaç bildirimi, tablet gezinme çubuğu ve sağdan sola
+    yerleşim denemeleri
+
+====================================================================
+ÖNCEKİ SÜRÜM
+====================================================================
+QIBLIO 2.1.0 – TEST SONUÇLARI
+====================================================================
+Ortam: Linux, Python 3, Kotlin 2.0.21 derleyicisi; Android SDK ve internet
+erişimi YOK. Bu nedenle Gradle derlemesi ve cihaz testleri burada
+çalıştırılamadı (bkz. bölüm 5 ve docs/GELISTIRME_RAPORU.md bölüm 9.3).
+
+ÖZET (26 Kasım 2026)
+  Sunucu ve yönetim paneli (pytest) ............ 81 geçti, 0 başarısız
+  Panel sayfa taraması (başlangıç verisiyle) .... 51 sayfa hatasız açıldı
+                                                  (artık kalıcı bir test)
+  Android etki alanı birim testleri ............ 73 geçti, 0 başarısız
+  Çeviri üreteci (12 dil × 814 metin) .......... OK – eksik/fazla anahtar yok
+  Kotlin sözdizimi (128 dosya, gerçek ayrıştırıcı) 0 hata
+  Proje içi import'lar ......................... 893/893 çözüldü
+  Kaynak referansları (R.string vb.) ........... eksik yok
+  Depo gizli bilgi taraması .................... bulgu yok
+
+2.1.0'DA EKLENEN TESTLER
+  Android (saf Kotlin, JVM'de çalıştırıldı)
+    PrayerReferenceTest ..... 54 yayımlanmış Diyanet satırı (324 vakit):
+                              305 birebir; sapmalar 1 dk ve yalnızca güvenli
+                              yönde (imsak/güneş hiç geç, diğerleri hiç erken
+                              değil). Bağımsız NOAA referansı: 84 vakitte en
+                              büyük fark 32 sn. Berlin ve Los Angeles yaz saati.
+    QiblaReferenceTest ...... 12 şehir (bağımsız 3B vektör yöntemi), Kâbe
+                              koordinatı, pusula kararlılığı, manyetik parazit
+    MosqueMergeTest ......... nokta + alan birleştirme, yakın farklı camiler,
+                              tür bazında kimlikler, hariç tutulan yapılar
+    LearningContentTest ..... dil başına 1078 üretilmiş soru (Kur'an 854,
+                              temel bilgiler 224), olgu doğrulaması, paket
+                              soruları ve dersler, 20 soruluk dengeli seçim,
+                              tekrar önleme, seçenek karıştırma, Ramazan dua
+                              döngüsü, 12 dua konusu, özlü söz döngüsü
+    TrackerStatsTest ........ Son 1 Ay istatistikleri gerçek kayıtlardan
+    WidgetScheduleTest ...... yerel saat başı (İstanbul, Kalküta +5:30,
+                              Katmandu +5:45), saat başında tam sınır
+    SecretsExposureTest ..... Katkıda Bulunanlar, 12 dilin metinleri,
+                              uygulama kaynakları ve içerik paketlerinde
+                              gizli bilgi yok; her kaynakta lisans ve atıf var
+  Sunucu
+    test_round2026.py (7) ... Mevlid hak alanları, Premium kapalıyken ücretsiz,
+                              imzalı/kurcalanmış bağlantı, Premium yetkisi,
+                              özlü söz fotoğraf lisansı, yarışma kuralları,
+                              geri bildirim kategorileri, panel ve uygulama
+                              dua kategorilerinin eşitliği
+    test_secret_logging.py (5) ağ hatasında satın alma jetonunun yanıta,
+                              loga ve hata tablosuna geçmemesi; IP özetlerinin
+                              2 günde, işlem görmüş geri bildirimin 30 günde
+                              silinmesi; sağlık denetiminin temizliği tetiklemesi
+    test_admin_pages.py (1) . 51 panel sayfası hatasız açılıyor
+
+Aşağıdaki 1–5. bölümler 2.0.0 sürümündeki dökümdür; o testlerin tamamı
+2.1.0'da da geçmektedir.
+
+--------------------------------------------------------------------
+1. SUNUCU VE YÖNETİM PANELİ — 68/68
+--------------------------------------------------------------------
+Komut: cd server && python -m pytest -q -p no:cacheprovider
+(GitHub Actions'taki "server" işi aynı komutu her gönderimde çalıştırır.)
+
+  test_admin_auth.py (12) giriş yönlendirmesi, ilk kurulum ipucu, güvenli
+      oturum çerezi, hatalı şifre ve kilit, CSRF zorunluluğu (giriş dahil),
+      güvenlik başlıkları, boşta oturum süresi, çıkış, zorunlu şifre
+      değişikliği, 2FA kurulum + giriş, zorunlu 2FA ayarı
+  test_rbac.py (6) editör yetkileri, editörün yayınlayamaması, yöneticinin
+      yönetici yönetememesi, son süper yöneticinin korunması, zorunlu şifre
+      değişimli editör oluşturma, rol değişikliğinde şifre onayı
+  test_content.py (12) başlangıç içeriğinin yayınlanmaması, tam yayın akışı
+      (yayındaki eski sürümün korunması, kaldırma onayı), notlu iade, dini
+      içerikte kaynak zorunluluğu, nüzul kuralları, hadis derecesi kaynağı,
+      dört göz ilkesi, önizlemede XSS kaçışlama, sürüm geri alma, çeviri
+      akışı ve kapsam tablosu, içe aktarmanın yayınlamaması, yayın düğmesinin
+      yalnızca mümkünse görünmesi
+  test_api.py (10) yapılandırma varsayılanları, kayıt/giriş/çıkış, eşitleme
+      sürümleme ve şifreleme, hesap silme, geri bildirim doğrulaması, anonim
+      ve tekilleştirilmiş istatistik, duyuru zaman aralığı, kayıt hız sınırı,
+      kelime anlamı (yapılandırılmamış / önbellekli vekil)
+  test_purchases.py (9) yapılandırma yoksa satın alma kapalı, etkin abonelik
+      + onaylama, canlıda test alımı reddi, iptal edilmiş/süresi dolmuş,
+      bilinmeyen ürün ve jeton yeniden kullanımı, yönetici yetkisinin
+      etiketi, yenilemenin Google Play'den yeniden denetlenmesi, denetim
+      hatasında durumun korunması ve saatlik sınır, etkin aboneliğin günlük
+      denetimi ve iadede premium'un bitmesi
+  test_backup_and_uploads.py (6) yedek alma/indirme/geri yükleme (yanlış onay
+      metni, güvenlik yedeği, oturumların kapanması), yabancı dosya reddi,
+      ezan yükleme doğrulaması (içerik imzası, lisans), Hicri düzeltme
+      doğrulaması, namaz kuralı düzeltmesinde not zorunluluğu, seed'in
+      tekrarlanabilirliği
+  test_security.py (9) şifre özeti ve tuzlama, şifre kuralları, TOTP RFC 6238
+      test vektörleri ve tekrar kullanım koruması, şifreleme, hız sınırı
+      penceresi, parametreli sorguların SQL injection'a direnci, toplam ayet
+      sayısı (6236), başlangıç Hicri düzeltmelerinin makullüğü, şemada düz
+      metin şifre sütunu olmaması
+  test_cli_and_config.py (4) üretimde anahtar zorunluluğu, güvenli üretim
+      varsayılanları, create-admin ve şifre sıfırlama komutları, ayarsız
+      anahtar üretici
+
+Sonuç:  68 passed
+
+Panel sayfa taraması (geçici veri klasörüyle): seed çalıştırıldı (12 dil,
+10 ayar, 8 Hicri düzeltme, 1 namaz kuralı, 1 ezan, 109 içerik incelemede,
+0 hatalı içerik); süper yöneticiyle giriş yapılıp tüm menü sayfaları, her
+içerik türünün listesi/formu/önizlemesi, kullanıcı/yönetici/duyuru/ezan
+formları açıldı → 50 sayfa 200 OK. /api/v1/config, /api/v1/content,
+/api/v1/announcements ve /healthz 200 döndü.
+
+--------------------------------------------------------------------
+2. ANDROID ETKİ ALANI BİRİM TESTLERİ — 45/45
+--------------------------------------------------------------------
+Bu ortamda Android kütüphaneleri olmadığından, Android'e bağımlı olmayan
+kod (domain/, data/catalog/, yedek birleştirme) gerçek test dosyalarıyla
+Kotlin 2.0.21 derleyicisiyle derlenip JUnit uyumlu bir çalıştırıcıyla
+koşturuldu. Gradle'da aynı testler "./gradlew testDebugUnitTest" ile çalışır.
+
+  PrayerTimeCalculatorTest (11) Diyanet İstanbul vakitleriyle karşılaştırma,
+      tüm yöntemlerde vakit sırası, Ümmü'l-Kurâ yatsı kuralı, Hanefi ikindi,
+      yaz saati, düzeltmeler, yüksek enlem, sonraki vakit/geri sayım, ülkeye
+      göre yöntem
+  QiblaAndHijriTest (9) kıble açısı ve mesafe (İstanbul 151,6°), Ümmü'l-Kurâ
+      tarihleri, Hicri düzeltme, 2026 özel günleri, Ramazan uzunluğu
+  ContentCatalogTest (10) 114 sure / 6236 ayet yapısı, Kur'an referanslarının
+      geçerliliği, dua kataloğu, 99 isim, şehir saat dilimleri, kâriler,
+      her dilde meal, günlük seçim, Besmele, arama normalizasyonu
+  StringResourcesTest (2) 12 dilin varlığı; her dilde İngilizceyle aynı
+      anahtarlar ve biçim parametreleri
+  PlatformLogicTest (9) Diyanet 1447 Ramazan başlangıcı, Diyanet 1448 dini
+      günleri, takvim motorunun gün atlamaması, bölge/sunucu düzeltmeleri,
+      namaz kuralları (elle seçimin korunması, şehir düzeltmeleri), zekât,
+      ayet referansları ve iniş sırası, dua kategorileri, yedek birleştirme
+  RamadanAndDaysTest (4) sahur/iftar sayacının tüm evreleri (Ramazan öncesi,
+      ilk sahur gecesi, oruç, iftar sonrası, bitiş), arife akşamı bilinmezken
+      12 saat kuralı, yaz saati geçişinde doğru kalan süre (New York,
+      8 Mart 2026), panel dini gün anahtarlarının tüm günleri kapsaması
+
+Sonuç:  RESULT: 45 passed, 0 failed
+
+Gradle'da ek olarak çalışacak, burada çalıştırılamayan test:
+  PlatformDataTest (2) sessiz saat aralıkları (gece yarısını aşan) ve hatim
+      ilerleme hesabı — Android sınıflarına bağlı olduğu için yalnızca Gradle'da.
+
+--------------------------------------------------------------------
+3. ÇEVİRİLER
+--------------------------------------------------------------------
+Komut: python3 tools/i18n/gen.py
+Sonuç: "OK: all languages complete and consistent: en, tr, ar, de, fr, es,
+ru, ur, id, ms, fa, bn" — her dilde 688 çevrilebilir metin (+ app_name),
+eksik/fazla anahtar, boş metin, uyumsuz %1$s/%1$d parametresi yok.
+
+--------------------------------------------------------------------
+4. STATİK DENETİMLER
+--------------------------------------------------------------------
+  • Değişen tüm Kotlin dosyaları Kotlin derleyicisinden geçirildi: sözdizimi
+    hatası yok (Android kütüphaneleri bulunmadığından "çözümlenemeyen
+    başvuru" uyarıları beklenen sonuçtur ve değerlendirmeye alınmadı).
+  • İçe aktarma (import) denetimi ve @Composable bağlam denetimi: gerçek
+    sorun yok (raporlanan 5 durum incelendi; hepsi yanlış alarm: android
+    Color, ActivityResultLauncher.launch, grid items, TextButton içeriği).
+  • Kılavuzdaki menü/düğme/alan adları şablonlarla karşılaştırıldı.
+
+  • server/kurulum.sh: bash sözdizimi denetimi + Docker yerine sahte bir
+    "docker" komutuyla 4 senaryo: ilk kurulum (alan adı "https://Panel.Ornek.com/admin"
+    girdisinin panel.ornek.com'a dönüştürülmesi, anahtarların üretilip .env'e
+    tek satır olarak yazılması, .env izinlerinin 600 olması), tekrar
+    çalıştırma (.env değişmedi, alan adı tekrar sorulmadı, gece yedeği
+    dosyası doğru yazıldı), eksik veri anahtarı (yalnızca eksik anahtar
+    üretildi, mevcut gizli anahtar korundu) ve geçersiz alan adının
+    reddedilmesi. docker-compose.yml YAML olarak doğrulandı. Gerçek Docker
+    ve Caddy ile çalıştırma bu ortamda yapılamadı.
+
+--------------------------------------------------------------------
+5. ÇALIŞTIRILAMAYAN TESTLER VE CİHAZDA YAPILMASI GEREKENLER
+--------------------------------------------------------------------
+Çalıştırılamadı (ortam kısıtı): Gradle derlemesi (assembleDebug),
+AppLaunchTest (cihaz testi), gerçek cihazda sensör/bildirim/ödeme testleri.
+GitHub Actions akışı birim testlerini ve APK derlemesini her gönderimde
+çalıştırır.
+
+Cihazda elle test listesi (önerilen):
+  [ ] İlk açılış: dil seçimi, konum izni açıklaması, "konumumu kullan" ve
+      şehir araması (izin vermeden)
+  [ ] Ana sayfa: saniyeli geri sayım; vakit değişince otomatik güncelleme
+  [ ] Kıble: pusula Kâbe yönünü gösteriyor; kalibrasyon uyarısı; bilinen
+      bir yerde (cami mihrabı) karşılaştırma
+  [ ] Bildirimler: bir vakti 2 dk sonraya düzeltip bildirim/ezan gelişini
+      deneyin; sessiz saatler; telefon yeniden başlatıldıktan sonra
+  [ ] Ezan: indir, önizle, durdur; ezan çalarken bildirimden durdurma
+  [ ] Cami haritası: konumla ve şehir aramasıyla; liste/harita; yol tarifi
+  [ ] Tesbih: titreşim, ses, hedef, sıfırlama, istatistik ekranı
+  [ ] Kur'an: ayet incelemesi, tefsir seçimi, hatim işaretleme, paylaşım
+  [ ] Hicri takvim: Türkiye konumunda resmî takvim notu; dini gün kartı
+  [ ] Ramazan: sayaç (cihaz tarihini Ramazan içine alarak deneyin)
+  [ ] Arapça/Urduca/Farsça: RTL düzen; Arapça metinlerin bozulmaması
+  [ ] Sunucuyla: eğitim içerikleri, duyuru bildirimi, hesap aç/eşitle/sil,
+      dosya yedeği al/geri yükle, geri bildirim gönder
+  [ ] Premium (test sunucusu + lisans testçisi): satın al, geri yükle,
+      abonelik yönet bağlantısı; canlı sunucuda test alımının reddi
+  [ ] Panelde Ayarlar → Özellikler'den bir özelliği kapatıp uygulamada
+      girişin gizlendiğini, Bakım uyarısının ana sayfada göründüğünü doğrulayın

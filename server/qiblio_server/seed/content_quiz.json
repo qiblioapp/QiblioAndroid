@@ -1,0 +1,577 @@
+[
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "İslam'ın şartları kaç tanedir?",
+  "group": "quiz-001",
+  "data": {
+   "category": "worship",
+   "question": "İslam'ın şartları kaç tanedir?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "7"
+   ],
+   "correct": 2,
+   "explanation": "İslam beş esas üzerine kurulmuştur: şehadet, namaz, zekât, oruç ve hac.",
+   "difficulty": "easy",
+   "source": "Buhârî, Îmân, 1"
+  },
+  "sources": [
+   {
+    "title": "Buhârî, Îmân, 1",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "İmanın esasları kaç tanedir?",
+  "group": "quiz-002",
+  "data": {
+   "category": "worship",
+   "question": "İmanın esasları kaç tanedir?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "correct": 3,
+   "explanation": "Allah'a, meleklere, kitaplara, peygamberlere, ahiret gününe ve kadere iman.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Bakara 2:285"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:285",
+    "url": "https://quran.com/2/285",
+    "note": ""
+   },
+   {
+    "title": "Müslim, Îmân, 1",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Hanefî mezhebine göre abdestin farzı kaç tanedir?",
+  "group": "quiz-003",
+  "data": {
+   "category": "worship",
+   "question": "Hanefî mezhebine göre abdestin farzı kaç tanedir?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "correct": 3,
+   "explanation": "Yüzü yıkamak, kolları dirseklerle yıkamak, başın dörtte birini meshetmek ve ayakları topuklarla yıkamak.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Mâide 5:6"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Mâide 5:6",
+    "url": "https://quran.com/5/6",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Hanefî mezhebine göre guslün farzı kaç tanedir?",
+  "group": "quiz-004",
+  "data": {
+   "category": "worship",
+   "question": "Hanefî mezhebine göre guslün farzı kaç tanedir?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "Ağza su vermek, burna su vermek ve bütün bedeni yıkamak.",
+   "difficulty": "medium",
+   "source": "Kur'ân-ı Kerîm, Mâide 5:6"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Mâide 5:6",
+    "url": "https://quran.com/5/6",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Akşam namazının farzı kaç rekâttır?",
+  "group": "quiz-005",
+  "data": {
+   "category": "worship",
+   "question": "Akşam namazının farzı kaç rekâttır?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "Akşam namazının farzı üç rekâttır.",
+   "difficulty": "easy",
+   "source": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları"
+  },
+  "sources": [
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Zekât oranı ne kadardır?",
+  "group": "quiz-006",
+  "data": {
+   "category": "worship",
+   "question": "Zekât oranı ne kadardır?",
+   "options": [
+    "Yüzde 1",
+    "Yüzde 2,5",
+    "Yüzde 5",
+    "Yüzde 10"
+   ],
+   "correct": 2,
+   "explanation": "Nisap miktarı malın kırkta biri, yani yüzde 2,5'i zekât olarak verilir.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Tevbe 9:60"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Tevbe 9:60",
+    "url": "https://quran.com/9/60",
+    "note": ""
+   },
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Diyanet'e göre altının zekât nisabı kaç gramdır?",
+  "group": "quiz-007",
+  "data": {
+   "category": "worship",
+   "question": "Diyanet'e göre altının zekât nisabı kaç gramdır?",
+   "options": [
+    "50 gram",
+    "80,18 gram",
+    "100 gram",
+    "561 gram"
+   ],
+   "correct": 2,
+   "explanation": "Din İşleri Yüksek Kurulu 20 miskal altını 80,18 gram olarak esas alır.",
+   "difficulty": "medium",
+   "source": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları"
+  },
+  "sources": [
+   {
+    "title": "İlmihal I: İman ve İbadetler, Türkiye Diyanet Vakfı Yayınları",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Zekâtın verileceği yerler hangi sûrede sayılır?",
+  "group": "quiz-008",
+  "data": {
+   "category": "worship",
+   "question": "Zekâtın verileceği yerler hangi sûrede sayılır?",
+   "options": [
+    "Bakara",
+    "Tevbe",
+    "Nisâ",
+    "Mâide"
+   ],
+   "correct": 2,
+   "explanation": "Zekâtın verileceği sekiz sınıf Tevbe sûresinin 60. ayetinde sayılır.",
+   "difficulty": "medium",
+   "source": "Kur'ân-ı Kerîm, Tevbe 9:60"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Tevbe 9:60",
+    "url": "https://quran.com/9/60",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Unutarak yemek orucu bozar mı?",
+  "group": "quiz-009",
+  "data": {
+   "category": "worship",
+   "question": "Unutarak yemek orucu bozar mı?",
+   "options": [
+    "Evet, bozar",
+    "Hayır, bozmaz",
+    "Sadece Ramazan'da bozar",
+    "Sadece öğleden sonra bozar"
+   ],
+   "correct": 2,
+   "explanation": "Unutarak yiyip içen kişi orucunu tamamlar.",
+   "difficulty": "easy",
+   "source": "Buhârî, Savm, 26"
+  },
+  "sources": [
+   {
+    "title": "Buhârî, Savm, 26",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "İlk peygamber kimdir?",
+  "group": "quiz-010",
+  "data": {
+   "category": "prophets",
+   "question": "İlk peygamber kimdir?",
+   "options": [
+    "Hz. Nûh",
+    "Hz. Âdem",
+    "Hz. İbrâhim",
+    "Hz. İdrîs"
+   ],
+   "correct": 2,
+   "explanation": "Hz. Âdem ilk insan ve ilk peygamberdir.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Bakara 2:30"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:30",
+    "url": "https://quran.com/2/30",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Balığın karnında dua eden peygamber kimdir?",
+  "group": "quiz-011",
+  "data": {
+   "category": "prophets",
+   "question": "Balığın karnında dua eden peygamber kimdir?",
+   "options": [
+    "Hz. Yûnus",
+    "Hz. Mûsâ",
+    "Hz. Eyyûb",
+    "Hz. İlyâs"
+   ],
+   "correct": 1,
+   "explanation": "Hz. Yûnus balığın karnında \"Senden başka ilah yoktur\" diyerek dua etti.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Enbiyâ 21:87-88"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Enbiyâ 21:87-88",
+    "url": "https://quran.com/21/87-88",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Hz. Mûsâ'ya hangi kitap verilmiştir?",
+  "group": "quiz-012",
+  "data": {
+   "category": "prophets",
+   "question": "Hz. Mûsâ'ya hangi kitap verilmiştir?",
+   "options": [
+    "Zebur",
+    "İncil",
+    "Tevrat",
+    "Kur'an"
+   ],
+   "correct": 3,
+   "explanation": "Tevrat Hz. Mûsâ'ya verilmiştir.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Mâide 5:44"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Mâide 5:44",
+    "url": "https://quran.com/5/44",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Kâbe'nin temellerini oğluyla birlikte yükselten peygamber kimdir?",
+  "group": "quiz-013",
+  "data": {
+   "category": "prophets",
+   "question": "Kâbe'nin temellerini oğluyla birlikte yükselten peygamber kimdir?",
+   "options": [
+    "Hz. Nûh",
+    "Hz. İbrâhim",
+    "Hz. Dâvûd",
+    "Hz. Süleymân"
+   ],
+   "correct": 2,
+   "explanation": "Hz. İbrâhim, oğlu Hz. İsmâil ile Kâbe'nin temellerini yükseltti.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Bakara 2:127"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:127",
+    "url": "https://quran.com/2/127",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Kıssası \"kıssaların en güzeli\" olarak anlatılan peygamber kimdir?",
+  "group": "quiz-014",
+  "data": {
+   "category": "prophets",
+   "question": "Kıssası \"kıssaların en güzeli\" olarak anlatılan peygamber kimdir?",
+   "options": [
+    "Hz. Yûsuf",
+    "Hz. Yâkub",
+    "Hz. Îsâ",
+    "Hz. Hûd"
+   ],
+   "correct": 1,
+   "explanation": "Yûsuf sûresi kıssayı \"kıssaların en güzeli\" olarak tanıtır.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Yûsuf 12:3"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Yûsuf 12:3",
+    "url": "https://quran.com/12/3",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Hz. Peygamber'e ilk vahiy nerede geldi?",
+  "group": "quiz-015",
+  "data": {
+   "category": "siyer",
+   "question": "Hz. Peygamber'e ilk vahiy nerede geldi?",
+   "options": [
+    "Sevr mağarası",
+    "Hira mağarası",
+    "Kuba",
+    "Arafat"
+   ],
+   "correct": 2,
+   "explanation": "İlk vahiy 610 yılında Hira mağarasında geldi.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Alak 96:1-5"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Alak 96:1-5",
+    "url": "https://quran.com/96/1-5",
+    "note": ""
+   },
+   {
+    "title": "Buhârî, Bed'ü'l-vahy, 3",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "İlk inen ayetler hangi sûrededir?",
+  "group": "quiz-016",
+  "data": {
+   "category": "siyer",
+   "question": "İlk inen ayetler hangi sûrededir?",
+   "options": [
+    "Fâtiha",
+    "Alak",
+    "Müddessir",
+    "İhlâs"
+   ],
+   "correct": 2,
+   "explanation": "İlk inen ayetler Alak sûresinin ilk beş ayetidir.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Alak 96:1-5"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Alak 96:1-5",
+    "url": "https://quran.com/96/1-5",
+    "note": ""
+   },
+   {
+    "title": "Buhârî, Bed'ü'l-vahy, 3",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Medine'ye hicret hangi yılda gerçekleşti?",
+  "group": "quiz-017",
+  "data": {
+   "category": "siyer",
+   "question": "Medine'ye hicret hangi yılda gerçekleşti?",
+   "options": [
+    "610",
+    "615",
+    "622",
+    "630"
+   ],
+   "correct": 3,
+   "explanation": "Hicret 622 yılında gerçekleşti ve Hicri takvimin başlangıcı oldu.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Tevbe 9:40"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Tevbe 9:40",
+    "url": "https://quran.com/9/40",
+    "note": ""
+   },
+   {
+    "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Hz. Peygamber'in hicrette yol arkadaşı kimdi?",
+  "group": "quiz-018",
+  "data": {
+   "category": "siyer",
+   "question": "Hz. Peygamber'in hicrette yol arkadaşı kimdi?",
+   "options": [
+    "Hz. Ömer",
+    "Hz. Ali",
+    "Hz. Ebû Bekir",
+    "Hz. Osman"
+   ],
+   "correct": 3,
+   "explanation": "Hz. Ebû Bekir hicret yolculuğunda Hz. Peygamber'in yanındaydı.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Tevbe 9:40"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Tevbe 9:40",
+    "url": "https://quran.com/9/40",
+    "note": ""
+   },
+   {
+    "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "Mekke'nin fethi hangi yılda oldu?",
+  "group": "quiz-019",
+  "data": {
+   "category": "siyer",
+   "question": "Mekke'nin fethi hangi yılda oldu?",
+   "options": [
+    "624",
+    "628",
+    "630",
+    "632"
+   ],
+   "correct": 3,
+   "explanation": "Mekke 630 yılında (Hicri 8) fethedildi.",
+   "difficulty": "medium",
+   "source": "İbn Hişâm, es-Sîretü'n-nebeviyye"
+  },
+  "sources": [
+   {
+    "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "quiz",
+  "lang": "tr",
+  "title": "İbadeti yalnızca Allah rızası için yapmaya ne denir?",
+  "group": "quiz-020",
+  "data": {
+   "category": "basics",
+   "question": "İbadeti yalnızca Allah rızası için yapmaya ne denir?",
+   "options": [
+    "Tevekkül",
+    "İhlas",
+    "Takva",
+    "Sabır"
+   ],
+   "correct": 2,
+   "explanation": "İhlas, ibadeti gösterişten uzak, yalnızca Allah rızası için yapmaktır.",
+   "difficulty": "easy",
+   "source": "Kur'ân-ı Kerîm, Beyyine 98:5"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Beyyine 98:5",
+    "url": "https://quran.com/98/5",
+    "note": ""
+   }
+  ]
+ }
+]

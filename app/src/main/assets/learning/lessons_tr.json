@@ -1,0 +1,3340 @@
+{
+ "version": 2,
+ "lang": "tr",
+ "lessons": [
+  {
+   "id": "hal_00_giris",
+   "category": "caliphs",
+   "order": 0,
+   "title": "Dört Halife Dönemi: Genel Bakış",
+   "summary": "Hulefâ-yi Râşidîn ve dönemlerinin öne çıkan olayları.",
+   "body": "Hz. Peygamber'in vefatından sonraki ilk dört halifenin dönemine Hulefâ-yi Râşidîn dönemi denir.\n\n## Hz. Ebû Bekir (632-634)\nHalifeliğe Benî Sâide Sakîfesi'nde seçildi. Ridde olaylarıyla mücadele etti; Kur'an onun döneminde Zeyd b. Sâbit başkanlığında tek bir mushafta toplandı.\n\n## Hz. Ömer (634-644)\nİslam toprakları Suriye, Irak, Mısır ve İran'a doğru genişledi; Kudüs barışla teslim alındı. Divan teşkilatı kuruldu ve hicrî takvim kullanılmaya başlandı.\n\n## Hz. Osman (644-656)\nKur'an nüshaları çoğaltılarak İslam beldelerine gönderildi.\n\n## Hz. Ali (656-661)\nHilafeti iç çatışmalarla geçti; Kûfe merkez oldu.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, no. 4986 ve 4987",
+     "note": "Kur'an'ın toplanması ve çoğaltılması"
+    },
+    {
+     "title": "Diyanet İslâm Ansiklopedisi, \"Hulefâ-yi Râşidîn\" maddesi",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "hal_ebubekir",
+   "category": "caliphs",
+   "order": 1,
+   "title": "Hz. Ebûbekir (632–634)",
+   "summary": "İlk halife; ridde olaylarını bastırdı ve Kur'an'ı tek mushafta topladı.",
+   "body": "## Hayatı ve doğumu\nKureyş'in Teymoğulları kolundandır; adı Abdullah b. Osman (Ebû Kuhâfe)'dir. Hz. Peygamber'den yaklaşık iki yaş küçüktür (yaygın kabule göre 573).\n\n## İslam öncesi hayatı\nDürüstlüğüyle tanınan bir tüccardı; Arap soy bilgisinde uzmandı.\n\n## Müslüman oluşu\nHür erkeklerden ilk iman edendir; davetiyle Osman, Zübeyr, Abdurrahman b. Avf, Sa'd b. Ebû Vakkās ve Talha Müslüman oldu.\n\n## Hz. Muhammed ile ilişkisi\nHicrette yol arkadaşıydı; Kur'an'da \"mağaradaki iki kişiden biri\" olarak anılır (Tevbe 9:40). Kızı Hz. Âişe, Hz. Peygamber'in eşidir. Hz. Peygamber son hastalığında namazları onun kıldırmasını istedi.\n\n## Halife seçilme süreci\nHz. Peygamber'in vefatının ardından Benî Sâide sakîfesinde Ensar ve muhacirlerin ileri gelenleri arasındaki görüşmede Hz. Ömer'in ona biat etmesiyle seçildi; ertesi gün mescitte genel biat alındı.\n\n## Siyasi gelişmeler\nBazı kabilelerin zekât vermeyi reddetmesi ve sahte peygamberlerin ortaya çıkmasıyla başlayan ridde (dinden dönme ve isyan) olaylarını bastırdı; Arap Yarımadası'nın birliği korundu.\n\n## Askerî gelişmeler ve fetihler\nHz. Peygamber'in hazırladığı Üsâme ordusunu gönderdi. Hâlid b. Velîd komutasında Irak'a, ardından Suriye'ye seferler başladı; Ecnâdeyn zaferi (634) onun döneminin sonlarına rastlar.\n\n## İslam'a katkıları\nYemâme savaşında çok sayıda hâfızın şehit olması üzerine Hz. Ömer'in önerisiyle Zeyd b. Sâbit'e Kur'an'ı tek bir mushafta topluca yazdırdı (Buhârî, Fezâilü'l-Kur'ân).\n\n## Vefatı\n634 yılında (13 H. Cemâziyelâhir) Medine'de vefat etti; Hz. Peygamber'in yanına defnedildi. Vefatından önce ileri gelenlere danışarak Hz. Ömer'i halef gösterdi.\n\n## Tarihsel mirası\nKısa halifeliğinde devletin birliğini korudu ve Kur'an'ın cem'ini gerçekleştirdi; \"Sıddîk\" lakabıyla anılır.",
+   "madhhab": "Doğum yılı ve bazı olayların ayrıntıları kaynaklarda farklıdır.",
+   "sources": [
+    {
+     "title": "Taberî, Târîhu'r-rusül ve'l-mülûk",
+     "note": "rivayetler tenkitle okunmalıdır"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "EBÛBEKİR maddesi"
+    }
+   ],
+   "quran_refs": [
+    "9:40"
+   ]
+  },
+  {
+   "id": "hal_omer",
+   "category": "caliphs",
+   "order": 2,
+   "title": "Hz. Ömer (634–644)",
+   "summary": "Fetihlerle devletin sınırlarını genişletti ve divan teşkilatı başta olmak üzere kalıcı kurumlar oluşturdu.",
+   "body": "## Hayatı ve doğumu\nKureyş'in Adîoğulları kolundandır; adı Ömer b. Hattâb'dır. Fil Yılı'ndan yaklaşık on üç yıl sonra doğduğu nakledilir.\n\n## İslam öncesi hayatı\nOkuma yazma bilen az sayıdaki Kureyşliden biriydi; Kureyş'in elçilik görevini yürütürdü.\n\n## Müslüman oluşu\nBaşlangıçta Müslümanlara sert davranan biriyken peygamberliğin altıncı yılı civarında Müslüman oldu; bu, Müslümanların ibadetlerini daha açık yapabilmesini sağladı.\n\n## Hz. Muhammed ile ilişkisi\nBütün savaşlara katıldı; kızı Hafsa Hz. Peygamber'in eşidir. Hz. Peygamber onu \"Fârûk\" (hak ile batılı ayıran) lakabıyla anmıştır (yaygın rivayet).\n\n## Halife seçilme süreci\nHz. Ebûbekir'in, ileri gelen sahâbîlere danıştıktan sonra yazılı olarak halef göstermesi ve ardından alınan biatle halife oldu.\n\n## Askerî gelişmeler ve fetihler\nYermük (636) ve Kādisiye (636/637) zaferleri, Kudüs'ün teslim alınması (637/638), Mısır'ın fethi (640–642) ve Nihâvend zaferi (642) onun döneminde gerçekleşti.\n\n## İdari düzenlemeler\nMaaş ve asker kayıtları için divan teşkilatını kurdu, eyaletlere valiler ve kadılar atadı; Kûfe ve Basra gibi ordugâh şehirleri kuruldu. Hicretin, Hicri takvimin başlangıcı olarak kabul edilmesi onun döneminde kararlaştırıldı.\n\n## Ekonomik gelişmeler\nFethedilen arazilerin askerlere dağıtılmayıp vergi (harâc) karşılığında halkta bırakılması uygulaması başladı; beytülmâl düzenlendi.\n\n## Vefatı\n644 yılında (23 H. Zilhicce) sabah namazında Ebû Lü'lüe adlı bir köle tarafından yaralandı ve şehit oldu. Vefatından önce halifeyi seçmek üzere altı kişilik bir şûrâ belirledi.\n\n## Tarihsel mirası\nAdaleti ve devlet teşkilatına getirdiği kalıcı düzenlemelerle tanınır.",
+   "madhhab": "Müslüman oluş yılı ve bazı fetihlerin tarihleri kaynaklarda farklı verilir.",
+   "sources": [
+    {
+     "title": "Taberî, Târîhu'r-rusül ve'l-mülûk",
+     "note": "rivayetler tenkitle okunmalıdır"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "ÖMER maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "hal_osman",
+   "category": "caliphs",
+   "order": 3,
+   "title": "Hz. Osman (644–656)",
+   "summary": "Kur'an'ın çoğaltılarak merkezlere gönderilmesini sağladı; döneminin sonunda çıkan karışıklıklarda şehit edildi.",
+   "body": "## Hayatı ve doğumu\nKureyş'in Ümeyyeoğulları kolundandır; adı Osman b. Affân'dır. Fil Yılı'ndan altı yıl kadar sonra doğduğu nakledilir.\n\n## İslam öncesi hayatı\nVarlıklı ve cömert bir tüccardı.\n\n## Müslüman oluşu\nHz. Ebûbekir'in davetiyle ilk Müslümanlardan oldu; eşi Rukıyye ile Habeşistan'a hicret etti.\n\n## Hz. Muhammed ile ilişkisi\nHz. Peygamber'in kızları Rukıyye ile, onun vefatından sonra Ümmü Külsûm ile evlendiği için \"Zinnûreyn\" (iki nur sahibi) diye anılır. Tebük seferinin hazırlığında büyük mali destek verdi.\n\n## Halife seçilme süreci\nHz. Ömer'in belirlediği altı kişilik şûrânın çalışması sonunda, Abdurrahman b. Avf'ın yürüttüğü istişarelerle halife seçildi.\n\n## Askerî gelişmeler ve fetihler\nKuzey Afrika'da, Kafkasya'da ve İran'da fetihler sürdü; Kıbrıs seferiyle ilk Müslüman donanması deniz seferlerine başladı.\n\n## İslam'a katkıları\nKıraat farklılıklarının yol açtığı tartışmalar üzerine, Hz. Ebûbekir döneminde toplanan mushafı esas alarak çoğaltılmış nüshaları büyük merkezlere gönderdi (Buhârî, Fezâilü'l-Kur'ân).\n\n## Karşılaşılan sorunlar\nHalifeliğinin ikinci yarısında bazı vali atamaları ve yönetim uygulamaları eleştirildi; eyaletlerden gelen muhalif gruplar Medine'ye yürüdü.\n\n## Vefatı\n656 yılında (35 H. Zilhicce) evi kuşatılarak şehit edildi.\n\n## Tarihsel mirası\nMushafların çoğaltılması, Kur'an metninin bütün İslam dünyasında tek bir yazım esasına dayanmasını sağladı.",
+   "madhhab": "Halifeliğin son yıllarındaki karışıklıkların nedenleri tarihçiler arasında farklı değerlendirilir; olaylar siyasi ve mezhepsel bakış açılarına göre farklı anlatılmıştır.",
+   "sources": [
+    {
+     "title": "Taberî, Târîhu'r-rusül ve'l-mülûk",
+     "note": "rivayetler tenkitle okunmalıdır"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "OSMAN maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "hal_ali",
+   "category": "caliphs",
+   "order": 4,
+   "title": "Hz. Ali (656–661)",
+   "summary": "Hz. Peygamber'in amcasının oğlu ve damadı; halifeliği iç savaşlarla geçti.",
+   "body": "## Hayatı ve doğumu\nKureyş'in Hâşimoğulları kolundandır; Ebû Tâlib'in oğludur. Peygamberlikten yaklaşık on yıl önce Mekke'de doğdu.\n\n## Ailesi ve soyu\nHz. Peygamber'in kızı Hz. Fâtıma ile evlendi; Hz. Hasan ve Hz. Hüseyin onların oğullarıdır.\n\n## Müslüman oluşu\nÇocuklardan ilk iman edendir; Hz. Peygamber'in evinde büyüdü.\n\n## Hz. Muhammed ile ilişkisi\nHicret gecesi Hz. Peygamber'in yatağında yattı; Tebük dışındaki bütün savaşlara katıldı. Hayber'de sancağı Hz. Peygamber ona verdi (Buhârî, Megâzî).\n\n## Halife seçilme süreci\nHz. Osman'ın şehit edilmesinden sonra Medine'de biat edilerek halife oldu.\n\n## Siyasi gelişmeler\nHz. Osman'ın katillerinin cezalandırılması meselesi ve farklı siyasi görüşler, Cemel (656) ve Sıffîn (657) savaşlarına yol açtı. Sıffîn'den sonra kabul edilen hakem olayına karşı çıkan Hâricîler ayrıldı; Nehrevan'da (658) onlarla savaşıldı. Halifeliğin merkezi Kûfe'ye taşındı.\n\n## Dönemin önemli şahsiyetleri\nHz. Âişe, Talha, Zübeyr, Muâviye b. Ebû Süfyân, Ammâr b. Yâsir, Hz. Hasan.\n\n## Vefatı\n661 yılında (40 H. Ramazan) Kûfe'de, sabah namazına giderken Hâricî İbn Mülcem tarafından yaralanarak şehit oldu.\n\n## Tarihsel mirası\nİlmi, cesareti ve takvasıyla anılır; Ehl-i sünnet onu dört halifenin dördüncüsü olarak kabul eder.",
+   "madhhab": "Cemel ve Sıffîn başta olmak üzere bu dönemin olayları tarih kaynaklarında farklı ve zaman zaman taraflı anlatılmıştır; burada yalnızca genel kabul gören olaylar özetlenmiştir.",
+   "sources": [
+    {
+     "title": "Taberî, Târîhu'r-rusül ve'l-mülûk",
+     "note": "rivayetler tenkitle okunmalıdır"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "ALİ maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_common_iman",
+   "category": "ilmihal_common",
+   "order": 1,
+   "title": "İmanın Altı Esası",
+   "summary": "İmanın altı esası ve dayandığı ayet ile hadisler.",
+   "body": "İman, Hz. Muhammed'in Allah'tan getirdiği kesin olarak bilinen esasları kalp ile tasdik etmektir. Cibrîl hadisinde Hz. Peygamber imanı altı esasla açıklamıştır.\n\n## Altı esas\n- Allah'a iman\n- Meleklere iman\n- Kitaplara iman\n- Peygamberlere iman\n- Ahiret gününe iman\n- Kadere, hayır ve şerrin Allah'ın takdiriyle olduğuna iman\n\nKur'an bu esasların büyük kısmını birlikte sayar ve müminlerin \"O'nun peygamberlerinden hiçbiri arasında ayırım yapmayız\" dediğini bildirir (Bakara 2:285). Nisâ suresi 136. ayet de Allah'a, peygamberine, kitaplara, meleklere ve ahiret gününe imanı emreder.\n\n## Hatırlatma\nBu esaslar birbirinden ayrılmaz; birini inkâr eden imanın bütününü inkâr etmiş olur.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Müslim, Îmân 1 (Cibrîl hadisi)",
+     "note": ""
+    },
+    {
+     "title": "Kur'an-ı Kerim, Bakara 2:285; Nisâ 4:136",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": "İman esasları bölümü"
+    }
+   ],
+   "quran_refs": [
+    "2:285",
+    "4:136"
+   ]
+  },
+  {
+   "id": "ilm_common_islam",
+   "category": "ilmihal_common",
+   "order": 2,
+   "title": "İslam'ın Beş Şartı",
+   "summary": "Şehâdet, namaz, oruç, zekât ve hac.",
+   "body": "Hz. Peygamber, İslam'ın beş esas üzerine kurulduğunu bildirmiştir:\n\n- Allah'tan başka ilah olmadığına ve Muhammed'in O'nun elçisi olduğuna şahitlik etmek (kelime-i şehâdet)\n- Namazı dosdoğru kılmak\n- Zekâtı vermek\n- Haccetmek (gücü yetene)\n- Ramazan orucunu tutmak\n\n## Kısa açıklama\nŞehâdet imanın dil ile ikrarıdır. Namaz günde beş vakit farzdır. Zekât, nisap miktarı malı olanın yılda bir kez verdiği mali ibadettir. Oruç Ramazan ayında tutulur. Hac, yol ve sağlık imkânı bulan Müslümana ömründe bir kez farzdır (Âl-i İmrân 3:97).",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, no. 8",
+     "note": "\"İslam beş temel üzerine kurulmuştur\""
+    },
+    {
+     "title": "Kur'an-ı Kerim, Âl-i İmrân 3:97",
+     "note": "hac"
+    }
+   ],
+   "quran_refs": [
+    "3:97"
+   ]
+  },
+  {
+   "id": "ilm_common_hukum",
+   "category": "ilmihal_common",
+   "order": 3,
+   "title": "Dinî Hükümler: Farzdan Harama",
+   "summary": "Farz, vacip, sünnet, müstehap, mubah, mekruh ve haram kavramları.",
+   "body": "Fıkıhta yükümlü kişilerin fiilleri dinî açıdan farklı derecelerle değerlendirilir:\n\n- Farz: Yapılması kesin delille emredilen fiil (ör. beş vakit namaz). Farz-ı ayn herkese, farz-ı kifâye bir kısım Müslümana yükümlülüktür (ör. cenaze namazı).\n- Vacip: Hanefîlerde yapılması farz kadar kesin olmayan bir delille istenen fiil (ör. vitir namazı).\n- Sünnet: Hz. Peygamber'in yaptığı ve yapılmasını tavsiye ettiği fiil.\n- Müstehap (mendup): Yapılması sevap olan, terki günah olmayan fiil.\n- Mubah: Yapılıp yapılmaması serbest olan fiil.\n- Mekruh: Dinin yapılmamasını istediği, ancak kesin olarak yasaklamadığı fiil.\n- Haram: Yapılması kesin delille yasaklanan fiil.",
+   "madhhab": "Vacip kategorisi Hanefî mezhebine özgüdür; diğer mezhepler farz ile vacibi aynı anlamda kullanır.",
+   "sources": [
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Dinî hükümler"
+    },
+    {
+     "title": "Diyanet İslâm Ansiklopedisi, \"Hüküm\" maddesi",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_common_kuran",
+   "category": "ilmihal_common",
+   "order": 4,
+   "title": "Kur'an-ı Kerim'in Yapısı",
+   "summary": "Sure, ayet ve cüz sayıları; Mekkî ve Medenî sureler; Kur'an'ın toplanması.",
+   "body": "## Sayılar\n- 114 sure\n- 30 cüz\n- 6236 ayet (Kûfe sayımına göre; diğer sayım geleneklerinde ayet sayısı biraz farklıdır, metin aynıdır)\n\n## Mekkî ve Medenî\nHicretten önce inen surelere Mekkî, sonra inenlere Medenî denir. Mekkî sureler daha çok tevhid, ahiret ve peygamber kıssalarını; Medenî sureler ibadet, hukuk ve toplum hayatına dair hükümleri de işler.\n\n## Nüzul ve toplama\nKur'an yaklaşık 23 yılda parça parça indirildi. Hz. Ebû Bekir döneminde tek bir mushafta toplandı, Hz. Osman döneminde çoğaltılıp İslam beldelerine gönderildi.\n\n## Bu uygulamadaki metin\nArapça metin, doğrulanmış Tanzil metninden alınır; mealler çevirmenlerin adıyla gösterilir. Meal Kur'an'ın kendisi değil, bir anlama çabasıdır.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Tanzil Projesi (tanzil.net)",
+     "note": "Kur'an metni ve metadata"
+    },
+    {
+     "title": "Buhârî, no. 4986 ve 4987",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İslâm Ansiklopedisi, \"Kur'an\" maddesi",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_common_hicri",
+   "category": "ilmihal_common",
+   "order": 5,
+   "title": "Hicri Takvim ve Mübarek Gün ve Geceler",
+   "summary": "Hicri aylar, haram aylar ve Türkiye'de kutlanan mübarek geceler.",
+   "body": "Hicri takvim ayın hareketlerine dayanır; bir yıl yaklaşık 354 gündür. Bu nedenle dinî günler güneş takviminde her yıl yaklaşık 11 gün öne gelir.\n\n## Aylar\nMuharrem, Safer, Rebîülevvel, Rebîülâhir, Cemâziyelevvel, Cemâziyelâhir, Recep, Şâban, Ramazan, Şevval, Zilkade, Zilhicce.\n\n## Haram aylar\nMuharrem, Recep, Zilkade ve Zilhicce haram aylardır (Tevbe 9:36).\n\n## Mübarek geceler (Türkiye'deki uygulama)\n- Regâib Gecesi: Recep ayının ilk cuma gecesi\n- Mi'rac Gecesi: Recep ayının 27. gecesi\n- Berat Gecesi: Şâban ayının 15. gecesi\n- Kadir Gecesi: Ramazan'ın 27. gecesi olarak kutlanır; hadislere göre Ramazan'ın son on gününün tek gecelerinde aranmalıdır\n- Mevlid Gecesi: Rebîülevvel ayının 12. gecesi\n\nKadir Gecesi dışındaki gecelerin tarihleri ve özel ibadetleri hakkında âlimler arasında farklı görüşler vardır; uygulama bu günleri yerel takvime göre gösterir.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, Tevbe 9:36; Kadr 97:1-5",
+     "note": ""
+    },
+    {
+     "title": "Buhârî, no. 2017",
+     "note": "Kadir Gecesi'nin son on günün tek gecelerinde aranması"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Dinî Günler Takvimi",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "9:36",
+    "97:1"
+   ]
+  },
+  {
+   "id": "ilm_common_ahlak",
+   "category": "ilmihal_common",
+   "order": 6,
+   "title": "Kur'an'da Güzel Ahlak",
+   "summary": "Kur'an'ın öğüt verdiği başlıca ahlaki tutumlar ve ilgili ayetler.",
+   "body": "Kur'an, iman ile güzel ahlakı birlikte anar. Aşağıdaki ayet grupları ahlaki öğütleri toplu olarak verir; okumak için ayete dokunabilirsiniz.\n\n## Öne çıkan öğütler\n- Anne babaya iyilik, israftan kaçınma, yetimin hakkını gözetme, ölçü ve tartıda adalet, bilmediği şeyin ardına düşmeme: İsrâ 17:23-37\n- Alay etmeme, kötü lakap takmama, kötü zan, tecessüs ve gıybetten sakınma; üstünlüğün takvada olduğu: Hucurât 49:11-13\n- Lokmân'ın oğluna öğütleri: şirkten sakınma, namaz, iyiliği emretme, sabır, tevazu: Lokmân 31:13-19\n- Rahmân'ın kullarının nitelikleri: tevazu, israf ve cimrilik arasında orta yol, yalan şahitlikten uzak durma: Furkân 25:63-74\n- Kötülüğü en güzel şekilde savmak: Fussilet 41:34",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, İsrâ 17:23-37; Hucurât 49:11-13; Lokmân 31:13-19; Furkân 25:63-74; Fussilet 41:34",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "17:23",
+    "49:11",
+    "31:13",
+    "25:63",
+    "41:34"
+   ]
+  },
+  {
+   "id": "cmp_abdest_farz",
+   "category": "ilmihal_compare",
+   "order": 4,
+   "title": "Abdestin Farzları: Karşılaştırma",
+   "summary": "Dört mezhepte abdestin farzlarının karşılaştırması.",
+   "body": "## Karşılaştırma\n| Konu | Hanefî | Şâfiî | Mâlikî | Hanbelî |\n| Niyet | Sünnet | Farz | Farz | Şart |\n| Başın meshi | Dörtte biri | Bir kısmı | Tamamı | Tamamı (kulaklar dâhil) |\n| Tertip (sıra) | Sünnet | Farz | Sünnet | Farz |\n| Muvâlât (ara vermemek) | Sünnet | Sünnet | Farz | Farz |\n| Delk (ovmak) | Sünnet | Sünnet | Farz | Sünnet |\n| Ağız ve burna su | Sünnet | Sünnet | Sünnet | Farz (yüze dâhil) |",
+   "madhhab": "Tablo yalnızca mezheplerin meşhur görüşlerini özetler; her mezhebin ayrıntısı kendi sekmesindedir.",
+   "sources": [
+    {
+     "title": "Abdurrahman el-Cezîrî, el-Fıkh ale'l-mezâhibi'l-erbaa",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "Vehbe ez-Zuhaylî, el-Fıkhu'l-İslâmî ve edilletüh",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "İbn Rüşd, Bidâyetü'l-müctehid",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "cmp_abdest_bozan",
+   "category": "ilmihal_compare",
+   "order": 5,
+   "title": "Abdesti Bozanlar: Karşılaştırma",
+   "summary": "Tartışmalı durumların dört mezhepteki hükmü.",
+   "body": "## Karşılaştırma\n| Konu | Hanefî | Şâfiî | Mâlikî | Hanbelî |\n| Kan ve irin akması | Bozar | Bozmaz | Bozmaz | Çoksa bozar |\n| Ağız dolusu kusmak | Bozar | Bozmaz | Bozmaz | Çoksa bozar |\n| Karşı cinse dokunmak | Bozmaz | Bozar (perdesiz) | Lezzetle bozar | Şehvetle bozar |\n| Avret yerine dokunmak | Bozmaz | Avuç içiyle bozar | Bozar (kendi uzvuna) | Bozar |\n| Namazda kahkaha | Bozar | Bozmaz | Bozmaz | Bozmaz |\n| Deve eti yemek | Bozmaz | Bozmaz | Bozmaz | Bozar |",
+   "madhhab": "Bütün mezheplerde iki yoldan çıkan idrar, dışkı ve yel ile aklın gitmesi abdesti bozar.",
+   "sources": [
+    {
+     "title": "Abdurrahman el-Cezîrî, el-Fıkh ale'l-mezâhibi'l-erbaa",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "Vehbe ez-Zuhaylî, el-Fıkhu'l-İslâmî ve edilletüh",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "İbn Rüşd, Bidâyetü'l-müctehid",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "cmp_gusul_farz",
+   "category": "ilmihal_compare",
+   "order": 7,
+   "title": "Guslün Farzları: Karşılaştırma",
+   "summary": "Dört mezhepte guslün farzlarının karşılaştırması.",
+   "body": "## Karşılaştırma\n| Konu | Hanefî | Şâfiî | Mâlikî | Hanbelî |\n| Niyet | Sünnet | Farz | Farz | Şart |\n| Ağız ve burna su | Farz | Sünnet | Sünnet | Farz |\n| Bütün bedeni yıkamak | Farz | Farz | Farz | Farz |\n| Delk ve muvâlât | Sünnet | Sünnet | Farz | Sünnet |",
+   "madhhab": "Bütün bedenin kuru yer kalmadan yıkanması dört mezhepte de farzdır.",
+   "sources": [
+    {
+     "title": "Abdurrahman el-Cezîrî, el-Fıkh ale'l-mezâhibi'l-erbaa",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "Vehbe ez-Zuhaylî, el-Fıkhu'l-İslâmî ve edilletüh",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "İbn Rüşd, Bidâyetü'l-müctehid",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "cmp_rekat",
+   "category": "ilmihal_compare",
+   "order": 10,
+   "title": "Vitir ve Sünnetler: Karşılaştırma",
+   "summary": "Vitir namazı ve râtibe sünnetler konusunda mezheplerin görüşleri.",
+   "body": "## Karşılaştırma\n| Konu | Hanefî | Şâfiî | Mâlikî | Hanbelî |\n| Vitrin hükmü | Vacip | Sünnet-i müekkede | Sünnet-i müekkede | Sünnet-i müekkede |\n| Vitrin rekâtı | Üç (tek selam) | 1–11 (en azı 1) | 1 (öncesinde 2 şef') | 1–11 (en azı 1) |\n| Öğlenin ilk sünneti | 4 rekât (müekked) | 2 müekked + 2 | Belirli sayı yok (mendup) | 2 rekât |\n| İkindinin sünneti | 4 (gayr-i müekked) | 2 veya 4 (gayr-i müekked) | Mendup | Râtibe değil |",
+   "madhhab": "Farz rekât sayıları dört mezhepte aynıdır.",
+   "sources": [
+    {
+     "title": "Abdurrahman el-Cezîrî, el-Fıkh ale'l-mezâhibi'l-erbaa",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "Vehbe ez-Zuhaylî, el-Fıkhu'l-İslâmî ve edilletüh",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "İbn Rüşd, Bidâyetü'l-müctehid",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "cmp_namaz_farz",
+   "category": "ilmihal_compare",
+   "order": 11,
+   "title": "Namazın Farzları: Karşılaştırma",
+   "summary": "Namazın bazı unsurlarının mezheplere göre hükmü.",
+   "body": "## Karşılaştırma\n| Konu | Hanefî | Şâfiî | Mâlikî | Hanbelî |\n| İftitah tekbiri | Şart | Rükün | Farz | Rükün |\n| Fâtiha | Vacip (zamm-ı sûre de vacip) | Her rekâtta rükün | Her rekâtta farz | Her rekâtta rükün |\n| İmamın arkasında Fâtiha | Okunmaz | Okunur (farz) | Sesli namazda okunmaz | Gerekmez (müstehap) |\n| Tuma'nîne (ta'dîl-i erkân) | Vacip | Rükün | Farz | Rükün |\n| Salavat (son oturuş) | Sünnet | Rükün | Sünnet | Rükün |\n| Selam | Vacip | İlk selam rükün | Farz | Rükün |",
+   "madhhab": "Ayrıntılar ve istisnalar her mezhebin kendi sekmesinde anlatılır.",
+   "sources": [
+    {
+     "title": "Abdurrahman el-Cezîrî, el-Fıkh ale'l-mezâhibi'l-erbaa",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "Vehbe ez-Zuhaylî, el-Fıkhu'l-İslâmî ve edilletüh",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "İbn Rüşd, Bidâyetü'l-müctehid",
+     "note": "karşılaştırmalı"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanafi_abdest",
+   "category": "ilmihal_hanafi",
+   "order": 3,
+   "title": "Abdest (Hanefî)",
+   "summary": "Abdestin tanımı, dayanağı ve hangi ibadetler için gerektiği.",
+   "body": "Abdest, namaz ve Kâbe'yi tavaf gibi ibadetler için gereken temizliktir. Farzları Mâide suresinin 6. ayetinde bildirilmiştir.\n\n## Hangi ibadetler için gerekir?\n- Namaz kılmak (farz, vacip, sünnet, nafile; cenaze namazı dâhil) için abdest farzdır.\n- Kâbe'yi tavaf etmek için abdestli olmak Hanefîlere göre vaciptir.\n- Mushaf'a dokunmak için abdest gerekir; Kur'an'ı ezberden okumak için gerekmez.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "5:6"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_abdest_farz",
+   "category": "ilmihal_hanafi",
+   "order": 4,
+   "title": "Abdestin Farzları ve Sünnetleri (Hanefî)",
+   "summary": "Hanefî mezhebine göre abdestin dört farzı ve başlıca sünnetleri.",
+   "body": "## Farzları (Hanefî mezhebine göre dört)\n- Yüzü bir kere yıkamak\n- Kolları dirseklerle birlikte bir kere yıkamak\n- Başın dörtte birini meshetmek\n- Ayakları topuklarla birlikte bir kere yıkamak\n\n## Başlıca sünnetleri\n- Niyet etmek ve besmele ile başlamak\n- Önce elleri bileklere kadar yıkamak\n- Ağza ve burna su vermek, misvak kullanmak\n- Uzuvları üçer kez yıkamak, sıraya ve ara vermemeye dikkat etmek\n- Kulakları ve boynu meshetmek",
+   "madhhab": "Hanefîlerde niyet, sıraya uymak (tertip) ve ara vermeden yıkamak (muvâlât) farz değil sünnettir.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "5:6"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_abdest_bozan",
+   "category": "ilmihal_hanafi",
+   "order": 5,
+   "title": "Abdesti Bozan Durumlar (Hanefî)",
+   "summary": "Hanefî mezhebine göre abdesti bozan başlıca durumlar.",
+   "body": "## Abdesti bozan başlıca durumlar (Hanefî)\n- Önden veya arkadan herhangi bir şeyin çıkması\n- Vücuttan kan, irin gibi bir akıntının çıkıp akması\n- Ağız dolusu kusmak\n- Bayılmak, sarhoş olmak, uyumak (yaslanarak veya uzanarak)\n- Rükû ve secdeli bir namazda sesli gülmek\n\n## Bozmayan bazı durumlar\n- Karşı cinse dokunmak (Hanefîlere göre abdesti bozmaz).\n- Avret yerine dokunmak.\n- Az miktarda kusmak; kanın çıkıp yerinden akmaması.",
+   "madhhab": "Kan akması ve ağız dolusu kusmak Hanefîlere göre abdesti bozar; Şâfiî ve Mâlikîlere göre bozmaz.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanafi_gusul",
+   "category": "ilmihal_hanafi",
+   "order": 6,
+   "title": "Gusül (Hanefî)",
+   "summary": "Guslün tanımı ve gusül gerektiren hâller.",
+   "body": "Gusül, bütün bedeni yıkayarak yapılan temizliktir. Cünüplük hâlinde ve kadınlarda hayız ile nifasın sona ermesinde gusül farzdır.\n\n## Gusül gerektiren hâller\n- Cünüplük (cinsel ilişki veya şehvetle meninin gelmesi)\n- Kadınlarda hayız (adet) ve nifasın (lohusalık) sona ermesi",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "5:6",
+    "4:43"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_gusul_farz",
+   "category": "ilmihal_hanafi",
+   "order": 7,
+   "title": "Guslün Farzları ve Sünnetleri (Hanefî)",
+   "summary": "Hanefî mezhebine göre guslün üç farzı ve sünnete uygun gusül.",
+   "body": "## Farzları (Hanefî mezhebine göre üç)\n- Ağza su vermek (mazmaza)\n- Burna su vermek (istinşak)\n- Bütün bedeni kuru yer kalmayacak şekilde yıkamak\n\n## Sünnete uygun gusül\nNiyet edilir, eller ve varsa bedendeki kir yıkanır, namaz abdesti gibi abdest alınır, sonra baştan ve sağ omuzdan başlanarak bütün beden üç kez yıkanır.",
+   "madhhab": "Şâfiî mezhebinde ağza ve burna su vermek sünnettir; farzlar niyet ve bütün bedeni yıkamaktır.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanafi_teyemmum",
+   "category": "ilmihal_hanafi",
+   "order": 8,
+   "title": "Teyemmüm (Hanefî)",
+   "summary": "Suyun bulunmadığı veya kullanılamadığı durumda temizlik.",
+   "body": "Su bulunmadığında veya hastalık gibi bir sebeple kullanılamadığında, abdest ya da gusül yerine temiz toprakla teyemmüm yapılır (Nisâ 4:43; Mâide 5:6).\n\n## Nasıl yapılır? (Hanefî)\n- Teyemmüme niyet edilir.\n- Eller temiz toprağa veya toprak cinsinden bir şeye vurulup silkelenir ve yüz meshedilir.\n- Eller tekrar vurulup kollar dirseklerle birlikte meshedilir.\n\n## Bilinmesi gerekenler\nAbdesti bozan şeyler teyemmümü de bozar. Suyu kullanma imkânı doğunca teyemmüm sona erer.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "4:43",
+    "5:6"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_namaz",
+   "category": "ilmihal_hanafi",
+   "order": 9,
+   "title": "Beş Vakit Namaz (Hanefî)",
+   "summary": "Beş vakit namazın vakitleri ve kılınışına bir örnek (sabah namazının farzı).",
+   "body": "Namaz, belirli vakitlerde kılınması farz kılınmış bir ibadettir (Nisâ 4:103).\n\n## Vakitler\nVakitler güneşin konumuna göre belirlenir: imsak (fecr-i sâdık), güneşin doğuşu, öğle, ikindi, akşam (güneşin batışı) ve yatsı. Uygulamadaki vakitler astronomik hesapla bulunur; resmî takvim için yerel din kurumunun vakitleri esas alınmalıdır.\n\nAşağıda iki rekatlı sabah namazının farzının tek başına kılınışı özetlenmiştir. Okunacak duaların metni için uygulamadaki Dualar bölümüne ve ilmihal kitaplarına bakınız.\n\n## Kılınışı: birinci rekât\n- Kıbleye dönülür, kılınacak namaza niyet edilir.\n- \"Allâhü ekber\" diyerek iftitah tekbiri alınır, eller bağlanır.\n- Sübhâneke okunur, ardından eûzü-besmele çekilir, Fâtiha ve bir miktar Kur'an (zamm-ı sûre) okunur.\n- Rükûa gidilir, üç kez \"Sübhâne rabbiye'l-azîm\" denir.\n- \"Semiallâhu limen hamideh\" diyerek doğrulur, \"Rabbenâ leke'l-hamd\" denir.\n- Secdeye gidilir, üç kez \"Sübhâne rabbiye'l-a'lâ\" denir; kısa bir oturuştan sonra ikinci secde yapılır.\n\n## Kılınışı: ikinci rekât\n- Ayağa kalkılır, besmele, Fâtiha ve zamm-ı sûre okunur; rükû ve secdeler birinci rekattaki gibi yapılır.\n- Son oturuşta Tahiyyât, Salli-Bârik ve Rabbenâ duaları okunur.\n- Önce sağa, sonra sola \"Esselâmü aleyküm ve rahmetullah\" diyerek selam verilir.",
+   "madhhab": "Ellerin bağlanacağı yer, Fâtiha'dan önce besmelenin sesli okunması gibi ayrıntılarda mezhepler farklıdır; burada Hanefî uygulaması anlatılmıştır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Ezân",
+     "note": "namazı rükünlerine uyarak kılma hadisi"
+    },
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "4:103"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_rekat",
+   "category": "ilmihal_hanafi",
+   "order": 10,
+   "title": "Namazların Rekât Sayıları (Hanefî)",
+   "summary": "Hanefî mezhebine göre beş vakit namazın sünnet, farz ve vitir rekâtları.",
+   "body": "## Rekât sayıları\n- Sabah: 2 rekat sünnet, 2 rekat farz\n- Öğle: 4 rekat ilk sünnet, 4 rekat farz, 2 rekat son sünnet\n- İkindi: 4 rekat sünnet (gayr-i müekked), 4 rekat farz\n- Akşam: 3 rekat farz, 2 rekat sünnet\n- Yatsı: 4 rekat ilk sünnet (gayr-i müekked), 4 rekat farz, 2 rekat son sünnet, 3 rekat vitir (vacip)\n\nCuma günü öğle namazının yerine cuma namazı kılınır; farzı iki rekattır.\n\nCuma günü öğle namazının yerine cuma namazı kılınır; farzı iki rekâttır.",
+   "madhhab": "Vitir namazı Hanefîlere göre vaciptir; diğer üç mezhepte sünnettir ve bir rekat olarak da kılınabilir.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "4:103"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_namaz_farz",
+   "category": "ilmihal_hanafi",
+   "order": 11,
+   "title": "Namazın Farzları (Hanefî)",
+   "summary": "Hanefî mezhebine göre namazın altı şartı ve altı rüknü.",
+   "body": "Namazın on iki farzı vardır. Bunların altısı namazdan önce yerine getirilir (şartlar), altısı namazın içindedir (rükünler).\n\n## Namazın şartları\n- Hadesten tahâret: abdestli olmak, gerekiyorsa gusletmek\n- Necâsetten tahâret: beden, elbise ve namaz yerinin temiz olması\n- Setr-i avret: örtülmesi gereken yerleri örtmek\n- İstikbâl-i kıble: kıbleye yönelmek\n- Vakit: namazı vaktinde kılmak\n- Niyet: hangi namazın kılındığını kalben belirlemek\n\n## Namazın rükünleri\n- İftitah tekbiri\n- Kıyam: ayakta durmak\n- Kıraat: Kur'an'dan bir miktar okumak\n- Rükû\n- Secde\n- Ka'de-i ahîre: son oturuş",
+   "madhhab": "Hanefî mezhebinde iftitah tekbiri namazın şartı sayılır; yaygın Türkçe ilmihallerde sayımı kolaylaştırmak için rükünler arasında verilir.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanafi_namaz_vacip",
+   "category": "ilmihal_hanafi",
+   "order": 12,
+   "title": "Namazın Vacipleri ve Sünnetleri (Hanefî)",
+   "summary": "Hanefî mezhebine özgü vacip kategorisi ve namazın başlıca sünnetleri.",
+   "body": "Hanefî mezhebinde vacip, farz kadar kesin olmayan bir delille sabit olan ve terki namazı bozmayan, ancak yanılarak terk edildiğinde sehiv secdesi gerektiren fiildir.\n\n## Namazın başlıca vacipleri\n- Farzların ilk iki rekâtında; vitir, sünnet ve nafilelerin her rekâtında Fâtiha'yı okumak\n- Fâtiha'dan sonra bir sure veya en az üç kısa ayet okumak (zamm-ı sûre)\n- Fâtiha'yı zamm-ı sûreden önce okumak\n- Rükû, secde ve aralarındaki doğrulmalarda bir süre durmak (ta'dîl-i erkân)\n- Üç ve dört rekâtlı namazlarda ikinci rekâttan sonra oturmak (ilk oturuş) ve oturuşlarda Tahiyyât'ı okumak\n- Namazı \"es-Selâmü aleyküm ve rahmetullah\" diyerek bitirmek\n- Vitirde kunut tekbiri alıp kunut duasını okumak; bayram namazlarında zevâid tekbirlerini getirmek\n- İmamın sesli okunacak namazlarda sesli, gizli okunacaklarda gizli okuması\n- Secde ayetini okuyan veya işitenin tilâvet secdesi yapması\n\n## Başlıca sünnetleri\n- İftitah tekbirinde elleri kaldırmak; Sübhâneke okumak; eûzü-besmele çekmek\n- Rükû ve secdelerde tesbihleri üçer kez söylemek\n- Son oturuşta Salli-Bârik ve Rabbenâ dualarını okumak\n\n## Unutulan vacip\nBir vacip yanılarak terk edilirse namazın sonunda sehiv secdesi yapılır; bilerek terk edilirse namazın iadesi gerekir.",
+   "madhhab": "Ta'dîl-i erkân Ebû Hanîfe ve İmam Muhammed'e göre vacip, Ebû Yûsuf'a göre farzdır. Diğer üç mezhepte vacip ayrı bir kategori değildir; bu fiillerin bir kısmı farz (rükün), bir kısmı sünnettir.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanafi_namaz_bozan",
+   "category": "ilmihal_hanafi",
+   "order": 13,
+   "title": "Namazı Bozan Durumlar (Hanefî)",
+   "summary": "Hanefî mezhebine göre namazı bozan başlıca durumlar.",
+   "body": "## Namazı bozan başlıca durumlar\n- Az veya çok, bilerek veya yanılarak konuşmak\n- Yemek ve içmek\n- Dışarıdan bakan kişiye namaz kılmıyormuş izlenimi veren çok hareket (amel-i kesîr)\n- Göğsü kıbleden çevirmek\n- Abdestin bozulması\n- Örtülmesi gereken yerin bir rüknü eda edecek kadar açık kalması\n- Sesli gülmek (kahkaha namazla birlikte abdesti de bozar)\n- Kur'an'ı anlamı bozacak şekilde yanlış okumak\n- Dünyevi bir acı veya musibet sebebiyle sesli ağlamak, inlemek\n\n## Bozmayan bazı durumlar\n- Allah korkusuyla ağlamak\n- Az hareket (ör. elbiseyi düzeltmek)",
+   "madhhab": "Yanılarak konuşmanın namazı bozması Hanefîlere özgü bir görüştür; Şâfiîlere göre unutarak söylenen az söz namazı bozmaz.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanafi_cemaat",
+   "category": "ilmihal_hanafi",
+   "order": 14,
+   "title": "Cemaatle Namaz (Hanefî)",
+   "summary": "Cemaatle namazın hükmü, imam ve cemaatle ilgili temel kurallar.",
+   "body": "Hanefîlere göre beş vakit farz namazı cemaatle kılmak, erkekler için vacibe yakın kuvvetli bir sünnettir (sünnet-i müekkede). Hz. Peygamber cemaatle kılınan namazın tek başına kılınandan yirmi yedi derece daha faziletli olduğunu bildirmiştir (Buhârî, Ezân; Müslim, Mesâcid).\n\n## İmamın şartları\n- Müslüman, akıllı ve ergen olmak; erkeklere imamlık için erkek olmak\n- Namazın sıhhatine yetecek kadar Kur'an bilmek; özürsüz olmak (özürlü kişi özürsüzlere imam olamaz)\n\n## Cemaatle ilgili kurallar\n- Cemaat imama uymaya niyet eder; imamdan önce hareket etmez.\n- İmamın arkasında Fâtiha ve zamm-ı sûre okunmaz; cemaat Sübhâneke ve tesbihleri okur.\n- Saflar düz ve sık tutulur; ilk saflar önce doldurulur.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Ezân",
+     "note": "cemaatin fazileti"
+    },
+    {
+     "title": "Müslim, Sahîh, Mesâcid",
+     "note": ""
+    },
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanafi_cuma",
+   "category": "ilmihal_hanafi",
+   "order": 15,
+   "title": "Cuma Namazı (Hanefî)",
+   "summary": "Cuma namazının hükmü, şartları ve kılınışı.",
+   "body": "Cuma namazı, cuma günü öğle namazının yerine kılınan iki rekâtlık farz bir namazdır (Cuma 62:9).\n\n## Kimlere farzdır? (vücûb şartları)\nHür, mukim (yolcu olmayan), sağlıklı, akıllı ve ergen erkeklere farzdır. Kadınlara, yolculara ve hastalara farz değildir; kılarlarsa öğle namazının yerine geçer.\n\n## Sahih olmasının şartları\n- Şehir veya şehir hükmünde bir yerleşim yerinde kılınması\n- Devlet başkanının veya yetkilendirdiği kurumun izni\n- Öğle vaktinde kılınması\n- Namazdan önce hutbe okunması\n- İmamdan başka en az üç erkekten oluşan cemaat\n- Herkese açık olması (izn-i âm)\n\n## Kılınışı\nDört rekât ilk sünnet, hutbe, iki rekât farz ve dört rekât son sünnet kılınır.",
+   "madhhab": "Bazı Hanefî âlimlerinin ihtiyat için tavsiye ettiği \"son öğle\" (zuhr-i âhir) namazı tartışmalıdır; bu konuda yetkili din kurumunun görüşüne başvurulmalıdır. Cemaat sayısı için İmam Ebû Yûsuf'a göre imamla birlikte üç kişi yeterlidir.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "62:9"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_bayram",
+   "category": "ilmihal_hanafi",
+   "order": 16,
+   "title": "Bayram Namazları (Hanefî)",
+   "summary": "Ramazan ve Kurban bayramı namazlarının hükmü ve kılınışı.",
+   "body": "Hanefîlere göre bayram namazları, cuma namazı kılmakla yükümlü olanlara vaciptir. İki rekâttır; ezan ve kamet yoktur; hutbe namazdan sonra okunur.\n\n## Vakti\nGüneş doğup kerahat vakti çıktıktan sonra başlar, öğle vaktine (zevale) kadar devam eder.\n\n## Kılınışı\n- Niyet edilip iftitah tekbiri alınır ve Sübhâneke okunur.\n- Birinci rekâtta Sübhâneke'den sonra eller kaldırılarak üç kez (zevâid) tekbir alınır; sonra Fâtiha ve zamm-ı sûre okunur.\n- İkinci rekâtta Fâtiha ve zamm-ı sûreden sonra üç zevâid tekbiri alınır; dördüncü tekbirle rükûa gidilir.\n\n## Teşrik tekbirleri\nKurban Bayramı'nın arefe günü sabah namazından bayramın dördüncü günü ikindi namazına kadar, farz namazlardan sonra teşrik tekbiri getirmek vaciptir.",
+   "madhhab": "Bayram namazı Şâfiî ve Mâlikîlerde sünnet-i müekkede, Hanbelîlerde farz-ı kifâyedir; zevâid tekbirlerinin sayısı ve yeri de mezheplere göre farklıdır.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanafi_oruc",
+   "category": "ilmihal_hanafi",
+   "order": 17,
+   "title": "Ramazan Orucu (Hanefî)",
+   "summary": "Ramazan orucunun hükmü, kimlere farz olduğu ve ruhsatlar.",
+   "body": "Ramazan orucu, ergenlik çağına girmiş, akıllı ve sağlıklı her Müslümana farzdır (Bakara 2:183-185). Oruç; imsak vaktinden güneş batıncaya kadar yemekten, içmekten ve cinsel ilişkiden, niyet ederek uzak durmaktır (Bakara 2:187).\n\n## Tutmayabilecekler\n- Hasta ve yolcu olanlar, tutamadıkları günleri daha sonra kaza ederler (Bakara 2:184-185).\n- Oruç tutmaya gücü yetmeyen yaşlılar ve iyileşme ümidi olmayan hastalar fidye verirler (Bakara 2:184).\n\n## Bilinmesi gerekenler\n- Unutarak yiyip içmek orucu bozmaz; kişi orucunu tamamlar.\n- Bilerek yemek ve içmek orucu bozar; kaza gerekir. Hangi durumlarda kefaret gerektiği konusunda ilmihal kitaplarına başvurulmalıdır.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "2:183",
+    "2:187"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_oruc_bozan",
+   "category": "ilmihal_hanafi",
+   "order": 18,
+   "title": "Orucu Bozan ve Bozmayan Durumlar (Hanefî)",
+   "summary": "Hanefî mezhebine göre orucu bozan ve bozmayan durumlar.",
+   "body": "## Kaza ve kefaret gerektirenler\nRamazan orucunu, özürsüz ve bilerek; yiyerek, içerek veya cinsel ilişkiyle bozmak hem kaza hem kefaret gerektirir. Kefaret, peş peşe altmış gün oruç tutmaktır; buna gücü yetmeyen altmış fakiri doyurur.\n\n## Yalnız kaza gerektirenler\n- Hata ile (ör. ağzı çalkalarken boğaza su kaçması) veya zorlama ile yemek, içmek\n- Normalde yenmeyen bir şeyi yutmak\n- Ağız dolusu kasten kusmak\n- İmsak vakti geçtiği hâlde geçmedi sanarak yemek; güneş batmadığı hâlde battı sanarak orucu açmak\n\n## Orucu bozmayanlar\n- Unutarak yemek, içmek veya cinsel ilişki\n- Elde olmadan kusmak; ihtilam olmak\n- Misvak kullanmak, yıkanmak, göze damla damlatmak\n- Kan vermek veya aldırmak",
+   "madhhab": "Enjeksiyon, sprey, damla gibi günümüz tıbbi uygulamalarıyla ilgili hükümler için yetkili din kurumunun güncel fetvalarına başvurulmalıdır. Hacamat Hanbelîlere göre orucu bozar.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "2:187"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_zekat",
+   "category": "ilmihal_hanafi",
+   "order": 19,
+   "title": "Zekât (Hanefî)",
+   "summary": "Zekâtın tanımı, kimlere farz olduğu ve verileceği yerler.",
+   "body": "Zekât; Müslüman, akıllı, ergen ve hür olup temel ihtiyaçlarından ve borcundan fazla nisap miktarı mala sahip olan kişiye, bu mal üzerinden bir yıl geçince farz olan mali ibadettir.\n\n## Verileceği yerler\nTevbe suresinin 60. ayeti sekiz sınıf sayar: fakirler, düşkünler, zekât toplama görevlileri, kalpleri İslam'a ısındırılacak olanlar, kölelikten kurtulmak isteyenler, borçlular, Allah yolundakiler ve yolda kalmışlar.\n\nUygulamadaki zekât hesaplayıcı yalnızca yaklaşık bir hesap sunar.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "9:60"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_zekat_hesap",
+   "category": "ilmihal_hanafi",
+   "order": 20,
+   "title": "Zekâtın Şartları ve Hesaplanması (Hanefî)",
+   "summary": "Zekâtın oranı, nisap ve hesaplama.",
+   "body": "## Oran\nPara, altın, gümüş ve ticaret mallarında zekât kırkta birdir (%2,5).\n\n## Nisap\nDiyanet İşleri Başkanlığı altın nisabını 80,18 gram olarak esas alır. Güncel tutarı kendi ülkenizin yetkili din kurumundan öğrenin.\n\n## Hesaplama örneği\nNisap miktarını aşan ve üzerinden bir kamerî yıl geçen 40.000 birimlik birikimin zekâtı 40.000 ÷ 40 = 1.000 birimdir.\n\nUygulamadaki zekât hesaplayıcı yalnızca yaklaşık bir hesap sunar.",
+   "madhhab": "Nisap miktarının gram karşılığı ve bazı mallarda zekât gerekip gerekmediği konusunda mezhepler ve fetva kurumları arasında farklı görüşler vardır.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanafi_hac",
+   "category": "ilmihal_hanafi",
+   "order": 21,
+   "title": "Hac (Hanefî)",
+   "summary": "Haccın hükmü ve Hanefî mezhebine göre farzları.",
+   "body": "Hac, gücü yeten Müslümana ömründe bir kez farzdır (Âl-i İmrân 3:97). Belirli günlerde (Zilhicce ayında) Arafat'ta vakfe yapmak ve Kâbe'yi tavaf etmektir.\n\n## Haccın farzları (Hanefî)\n- İhram\n- Arafat'ta vakfe (9 Zilhicce, arefe günü)\n- Ziyaret tavafı",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "3:97"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_umre",
+   "category": "ilmihal_hanafi",
+   "order": 22,
+   "title": "Umre (Hanefî)",
+   "summary": "Umrenin hükmü ve yapılışı.",
+   "body": "Umre yılın her zamanında yapılabilir. İhrama girmek, Kâbe'yi tavaf etmek, Safâ ile Merve arasında sa'y yapmak ve tıraş olarak ihramdan çıkmak umrenin temel unsurlarıdır.\n\n## Hükmü\nHanefîlere göre ömürde bir kez umre yapmak sünnet-i müekkededir.",
+   "madhhab": "Umre Şâfiî ve Hanbelîlere göre ömürde bir kez farz, Hanefî ve Mâlikîlere göre sünnet-i müekkededir.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "2:196"
+   ]
+  },
+  {
+   "id": "ilm_hanafi_kurban",
+   "category": "ilmihal_hanafi",
+   "order": 23,
+   "title": "Kurban İbadeti ve Şartları (Hanefî)",
+   "summary": "Kurbanın hükmü, zamanı ve kurbanlık hayvanların şartları.",
+   "body": "Kurban, Kurban Bayramı günlerinde Allah'a yaklaşmak niyetiyle belirli şartlara sahip bir hayvanı kesmektir (Kevser 108:2; Hac 22:36-37).\n\n## Hükmü\nHanefî mezhebine göre, dinen zengin sayılan ve yolcu olmayan Müslümana kurban kesmek vaciptir.\n\n## Zamanı\nBayramın ilk günü bayram namazından sonra başlar, üçüncü günün akşamına kadar devam eder.\n\n## Hayvanlar\n- Koyun ve keçi: bir yaşını doldurmuş olmalı (koyunda irice ise altı aylık da yeterlidir); bir kişi adına kesilir.\n- Sığır ve manda: iki yaşını doldurmuş olmalı; yedi kişiye kadar ortak kesilebilir.\n- Deve: beş yaşını doldurmuş olmalı; yedi kişiye kadar ortak kesilebilir.",
+   "madhhab": "Şâfiî, Mâlikî ve Hanbelî mezheplerinde kurban müekked sünnettir; kesim süresi Şâfiîlerde dört gündür.",
+   "sources": [
+    {
+     "title": "Merğînânî, el-Hidâye",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Mevsılî, el-İhtiyâr li-ta'lîli'l-Muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "İbn Âbidîn, Reddü'l-muhtâr",
+     "note": "Hanefî"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I: İman ve İbadetler",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "108:2",
+    "22:36"
+   ]
+  },
+  {
+   "id": "ilm_hanbali_abdest_farz",
+   "category": "ilmihal_hanbali",
+   "order": 4,
+   "title": "Abdestin Farzları ve Sünnetleri (Hanbelî)",
+   "summary": "Hanbelî mezhebine göre abdestin farzları ve başlıca sünnetleri.",
+   "body": "## Farzları (Hanbelî mezhebine göre altı)\n- Ağza ve burna su vermek dâhil yüzü yıkamak\n- Kolları dirseklerle birlikte yıkamak\n- Kulaklar dâhil başın tamamını meshetmek\n- Ayakları topuklarla birlikte yıkamak\n- Tertip\n- Ara vermeden yıkamak (muvâlât)\n\n## Şartı ve vacibi\nNiyet abdestin şartıdır. Hatırlayan için besmele ile başlamak vaciptir; unutulursa abdest geçerlidir.\n\n## Başlıca sünnetleri\n- Misvak kullanmak, önce elleri yıkamak (gece uykusundan kalkınca üç kez yıkamak vaciptir)\n- Sağdan başlamak, uzuvları üçer kez yıkamak, sakalı ve parmak aralarını hilâllemek",
+   "madhhab": "Ağız ve burna su vermek Hanbelîlerde yüzün yıkanmasına dâhil olarak farzdır. Besmele, mezhebin meşhur görüşüne göre hatırlayana vaciptir.",
+   "sources": [
+    {
+     "title": "İbn Kudâme, el-Muğnî ve Umdetü'l-fıkh",
+     "note": "Hanbelî"
+    },
+    {
+     "title": "Buhûtî, er-Ravzu'l-murbi'",
+     "note": "Hanbelî"
+    },
+    {
+     "title": "Hacâvî, Zâdü'l-müstakni'",
+     "note": "Hanbelî"
+    }
+   ],
+   "quran_refs": [
+    "5:6"
+   ]
+  },
+  {
+   "id": "ilm_hanbali_abdest_bozan",
+   "category": "ilmihal_hanbali",
+   "order": 5,
+   "title": "Abdesti Bozan Durumlar (Hanbelî)",
+   "summary": "Hanbelî mezhebine göre abdesti bozan durumlar.",
+   "body": "## Abdesti bozan durumlar\n- İki yoldan herhangi bir şeyin çıkması\n- Vücudun başka bir yerinden çok miktarda kan, irin veya kusmuk çıkması\n- Aklın gitmesi (hafif uyuklama hariç)\n- Şehvetle karşı cinse dokunmak\n- Avret mahalline elle perdesiz dokunmak\n- Deve eti yemek\n- Ölü yıkamak\n- İslam'dan çıkmak (irtidat)\n\n## Bozmayan bazı durumlar\n- Az miktarda kan veya kusmuk\n- Şehvetsiz dokunmak",
+   "madhhab": "Deve eti yemenin abdesti bozması Hanbelîlere özgüdür ve Müslim'deki bir hadise dayanır; diğer üç mezhebe göre bozmaz. Ölü yıkamanın abdesti bozması mezhebin meşhur görüşüdür.",
+   "sources": [
+    {
+     "title": "Müslim, Sahîh, Hayız",
+     "note": "deve eti yedikten sonra abdest hadisi"
+    },
+    {
+     "title": "İbn Kudâme, el-Muğnî ve Umdetü'l-fıkh",
+     "note": "Hanbelî"
+    },
+    {
+     "title": "Buhûtî, er-Ravzu'l-murbi'",
+     "note": "Hanbelî"
+    },
+    {
+     "title": "Hacâvî, Zâdü'l-müstakni'",
+     "note": "Hanbelî"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanbali_gusul_farz",
+   "category": "ilmihal_hanbali",
+   "order": 7,
+   "title": "Guslün Farzları ve Sünnetleri (Hanbelî)",
+   "summary": "Hanbelî mezhebine göre guslün farzları ve sünnetleri.",
+   "body": "## Farzı\nAğza ve burna su vermek dâhil bütün bedeni yıkamak. Niyet guslün şartıdır; hatırlayan için besmele vaciptir.\n\n## Başlıca sünnetleri\n- Önce elleri yıkamak ve bedendeki necaseti gidermek\n- Gusülden önce abdest almak\n- Başa üç kez su dökmek, sağdan başlamak, bedeni ovmak",
+   "madhhab": "Ağız ve burna su vermek Hanbelî ve Hanefîlerde guslün farzındandır; Şâfiî ve Mâlikîlerde sünnettir.",
+   "sources": [
+    {
+     "title": "İbn Kudâme, el-Muğnî ve Umdetü'l-fıkh",
+     "note": "Hanbelî"
+    },
+    {
+     "title": "Buhûtî, er-Ravzu'l-murbi'",
+     "note": "Hanbelî"
+    },
+    {
+     "title": "Hacâvî, Zâdü'l-müstakni'",
+     "note": "Hanbelî"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_hanbali_rekat",
+   "category": "ilmihal_hanbali",
+   "order": 10,
+   "title": "Namazların Rekât Sayıları (Hanbelî)",
+   "summary": "Hanbelî mezhebine göre farz, râtibe sünnet ve vitir rekâtları.",
+   "body": "## Farz namazlar\nSabah 2, öğle 4, ikindi 4, akşam 3, yatsı 4 rekâttır; cuma 2 rekâttır.\n\n## Râtibe sünnetler (on rekât)\nSabahtan önce 2; öğleden önce 2 ve sonra 2; akşamdan sonra 2; yatsıdan sonra 2 rekât. Bunların en kuvvetlisi sabah namazının sünnetidir.\n\n## Vitir\nSünnet-i müekkededir. En azı bir rekât, en çoğu on bir rekâttır; kemalin en azı üç rekâttır.",
+   "madhhab": "Hanbelîlerin on rekât râtibe görüşü İbn Ömer'in rivayetine dayanır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Teheccüd",
+     "note": "İbn Ömer'in on rekât rivayeti"
+    },
+    {
+     "title": "İbn Kudâme, el-Muğnî ve Umdetü'l-fıkh",
+     "note": "Hanbelî"
+    },
+    {
+     "title": "Buhûtî, er-Ravzu'l-murbi'",
+     "note": "Hanbelî"
+    },
+    {
+     "title": "Hacâvî, Zâdü'l-müstakni'",
+     "note": "Hanbelî"
+    }
+   ],
+   "quran_refs": [
+    "4:103"
+   ]
+  },
+  {
+   "id": "ilm_hanbali_namaz_farz",
+   "category": "ilmihal_hanbali",
+   "order": 11,
+   "title": "Namazın Farzları (Hanbelî)",
+   "summary": "Hanbelî mezhebine göre namazın şartları ve rükünleri.",
+   "body": "## Namazın şartları\nMüslüman, akıllı ve temyiz çağında olmak; vakit; hadesten ve necasetten temizlik; avret yerlerini örtmek; kıbleye yönelmek ve niyet.\n\n## Namazın rükünleri\n- Farz namazda gücü yetenin ayakta durması (kıyam) ve iftitah tekbiri\n- Fâtiha'yı okumak\n- Rükû, rükûdan doğrulmak ve doğrulunca durmak (i'tidâl)\n- Yedi uzuv üzerine secde, secdeden doğrulmak ve iki secde arasında oturmak\n- Bu hareketlerde tuma'nîne\n- Son teşehhüd (Hz. Peygamber'e salavat dâhil) ve onun için oturmak\n- Selam ve rükünler arasındaki sıra (tertip)",
+   "madhhab": "Hanbelîlerde imam okuduğunda arkasındaki kişiye Fâtiha'yı okumak gerekmez; sessiz namazlarda okuması müstehaptır. Rükünlerin sayımı kaynaklarda farklıdır (mezhepte 14 rükün yaygın sayımdır).",
+   "sources": [
+    {
+     "title": "İbn Kudâme, el-Muğnî ve Umdetü'l-fıkh",
+     "note": "Hanbelî"
+    },
+    {
+     "title": "Buhûtî, er-Ravzu'l-murbi'",
+     "note": "Hanbelî"
+    },
+    {
+     "title": "Hacâvî, Zâdü'l-müstakni'",
+     "note": "Hanbelî"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_maliki_abdest_farz",
+   "category": "ilmihal_maliki",
+   "order": 4,
+   "title": "Abdestin Farzları ve Sünnetleri (Mâlikî)",
+   "summary": "Mâlikî mezhebine göre abdestin yedi farzı ve başlıca sünnetleri.",
+   "body": "## Farzları (Mâlikî mezhebine göre yedi)\n- Niyet\n- Yüzü yıkamak\n- Kolları dirseklerle birlikte yıkamak\n- Başın tamamını meshetmek\n- Ayakları topuklarla birlikte yıkamak\n- Uzuvları elle ovmak (delk)\n- Ara vermeden yıkamak (muvâlât / fevr)\n\n## Başlıca sünnetleri\n- Elleri bileklere kadar yıkamak; ağza ve burna su vermek, burnu sümkürmek\n- Başın meshinde elleri geri getirmek; kulakları meshetmek\n- Uzuvları sırasıyla (tertip) yıkamak",
+   "madhhab": "Delk ve muvâlât Mâlikîlerde farzdır. Tertip Mâlikîlerde sünnet, Şâfiî ve Hanbelîlerde farzdır. Muvâlât unutularak terk edilirse abdest geçerli kabul edilir.",
+   "sources": [
+    {
+     "title": "Halîl b. İshâk, el-Muhtasar",
+     "note": "Mâlikî"
+    },
+    {
+     "title": "Dirdîr, eş-Şerhu's-sağîr",
+     "note": "Mâlikî"
+    },
+    {
+     "title": "İbn Âşir, el-Mürşidü'l-muîn",
+     "note": "Mâlikî"
+    }
+   ],
+   "quran_refs": [
+    "5:6"
+   ]
+  },
+  {
+   "id": "ilm_maliki_abdest_bozan",
+   "category": "ilmihal_maliki",
+   "order": 5,
+   "title": "Abdesti Bozan Durumlar (Mâlikî)",
+   "summary": "Mâlikî mezhebine göre abdesti bozan durumlar.",
+   "body": "## Abdesti bozan durumlar\n- İki yoldan alışılmış şekilde çıkan şeyler (idrar, dışkı, yel, mezi, vedi)\n- Aklın gitmesi: derin uyku, bayılma, sarhoşluk\n- Lezzet kastıyla veya lezzet duyarak karşı cinse dokunmak\n- Erkeğin kendi tenasül uzvuna avuç içi veya parmaklarla doğrudan dokunması\n- Abdestli olup olmadığından şüphe etmek (namaz dışında)\n\n## Bozmayan bazı durumlar\n- Kan akması ve kusmak\n- Lezzet kastı ve duyma olmaksızın karşı cinse dokunmak",
+   "madhhab": "Abdestten şüphe edildiğinde yeniden abdest almak Mâlikîlerin meşhur görüşüdür; diğer mezheplerde kesin olan abdest şüpheyle bozulmaz.",
+   "sources": [
+    {
+     "title": "Halîl b. İshâk, el-Muhtasar",
+     "note": "Mâlikî"
+    },
+    {
+     "title": "Dirdîr, eş-Şerhu's-sağîr",
+     "note": "Mâlikî"
+    },
+    {
+     "title": "İbn Âşir, el-Mürşidü'l-muîn",
+     "note": "Mâlikî"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_maliki_gusul_farz",
+   "category": "ilmihal_maliki",
+   "order": 7,
+   "title": "Guslün Farzları ve Sünnetleri (Mâlikî)",
+   "summary": "Mâlikî mezhebine göre guslün farzları ve sünnetleri.",
+   "body": "## Farzları\n- Niyet\n- Bütün bedeni yıkamak\n- Bedeni elle ovmak (delk)\n- Ara vermeden yıkamak (muvâlât)\n- Saç ve sakalın arasına suyu ulaştırmak\n\n## Başlıca sünnetleri\n- Önce elleri yıkamak; ağza ve burna su vermek; kulak deliklerini meshetmek",
+   "madhhab": "Delk ve muvâlât gusülde de Mâlikîlerde farzdır; ağza ve burna su vermek sünnettir.",
+   "sources": [
+    {
+     "title": "Halîl b. İshâk, el-Muhtasar",
+     "note": "Mâlikî"
+    },
+    {
+     "title": "Dirdîr, eş-Şerhu's-sağîr",
+     "note": "Mâlikî"
+    },
+    {
+     "title": "İbn Âşir, el-Mürşidü'l-muîn",
+     "note": "Mâlikî"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_maliki_rekat",
+   "category": "ilmihal_maliki",
+   "order": 10,
+   "title": "Namazların Rekât Sayıları (Mâlikî)",
+   "summary": "Mâlikî mezhebine göre farz rekâtlar, fecir namazı, şef' ve vitir.",
+   "body": "## Farz namazlar\nSabah 2, öğle 4, ikindi 4, akşam 3, yatsı 4 rekâttır; cuma 2 rekâttır.\n\n## Sünnet ve nafileler\n- Sabah namazından önceki iki rekât (fecir namazı / rağîbe) kuvvetle tavsiye edilir.\n- Öğleden önce ve sonra, ikindiden önce, akşamdan sonra nafile kılmak menduptur; belirli bir sayı şart değildir.\n\n## Vitir\nSünnet-i müekkededir ve bir rekâttır; ondan önce iki rekât \"şef'\" kılınır.",
+   "madhhab": "Mâlikîlerde Hanefî ve Şâfiîlerdeki gibi sayısı belirlenmiş kuvvetli râtibe sünnetler bulunmaz; fecir namazı ve vitir öne çıkar.",
+   "sources": [
+    {
+     "title": "Halîl b. İshâk, el-Muhtasar",
+     "note": "Mâlikî"
+    },
+    {
+     "title": "Dirdîr, eş-Şerhu's-sağîr",
+     "note": "Mâlikî"
+    },
+    {
+     "title": "İbn Âşir, el-Mürşidü'l-muîn",
+     "note": "Mâlikî"
+    }
+   ],
+   "quran_refs": [
+    "4:103"
+   ]
+  },
+  {
+   "id": "ilm_maliki_namaz_farz",
+   "category": "ilmihal_maliki",
+   "order": 11,
+   "title": "Namazın Farzları (Mâlikî)",
+   "summary": "Mâlikî mezhebine göre namazın farzları.",
+   "body": "## Namazın şartları\nHadesten ve necasetten temizlik, avret yerlerini örtmek, kıbleye yönelmek ve vakit.\n\n## Namazın farzları\n- Niyet ve \"Allâhu ekber\" lafzıyla iftitah tekbiri\n- Farz namazlarda tekbir ve Fâtiha için ayakta durmak\n- İmam ve tek başına kılan için her rekâtta Fâtiha'yı okumak\n- Rükû ve rükûdan doğrulmak\n- Secde ve secdeden doğrulup iki secde arasında oturmak\n- Selam verecek kadar son oturuş ve \"es-Selâmü aleyküm\" lafzıyla selam\n- Tuma'nîne, i'tidâl ve tertip",
+   "madhhab": "Mâlikîlerde imamın arkasındaki kişi sesli okunan namazlarda Fâtiha'yı okumaz, sessiz okunanlarda okuması menduptur. Farzların sayımı kaynaklarda farklıdır.",
+   "sources": [
+    {
+     "title": "Halîl b. İshâk, el-Muhtasar",
+     "note": "Mâlikî"
+    },
+    {
+     "title": "Dirdîr, eş-Şerhu's-sağîr",
+     "note": "Mâlikî"
+    },
+    {
+     "title": "İbn Âşir, el-Mürşidü'l-muîn",
+     "note": "Mâlikî"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_shafii_abdest_farz",
+   "category": "ilmihal_shafii",
+   "order": 4,
+   "title": "Abdestin Farzları ve Sünnetleri (Şâfiî)",
+   "summary": "Şâfiî mezhebine göre abdestin altı farzı ve başlıca sünnetleri.",
+   "body": "## Farzları (Şâfiî mezhebine göre altı)\n- Niyet (yüzü yıkamaya başlarken)\n- Yüzü yıkamak\n- Kolları dirseklerle birlikte yıkamak\n- Başın bir kısmını, az da olsa, meshetmek\n- Ayakları topuklarla birlikte yıkamak\n- Bu sırayı gözetmek (tertip)\n\n## Başlıca sünnetleri\n- Besmele ile başlamak, misvak kullanmak, önce elleri yıkamak\n- Ağza ve burna su vermek\n- Başın tamamını ve kulakları meshetmek\n- Uzuvları üçer kez yıkamak, sağdan başlamak, el ve ayak parmaklarının arasını hilâllemek\n- Ara vermeden (muvâlât) yıkamak",
+   "madhhab": "Şâfiîlerde niyet ve tertip farzdır; Hanefîlerde ikisi de sünnettir. Başın meshi için az bir kısım yeterlidir; Mâlikî ve Hanbelîlerde başın tamamının meshi farzdır.",
+   "sources": [
+    {
+     "title": "Nevevî, Minhâcü't-tâlibîn",
+     "note": "Şâfiî"
+    },
+    {
+     "title": "Hatîb eş-Şirbînî, Muğni'l-muhtâc",
+     "note": "Şâfiî"
+    },
+    {
+     "title": "Ebû Şücâ', el-Gāye ve't-takrîb",
+     "note": "Şâfiî"
+    }
+   ],
+   "quran_refs": [
+    "5:6"
+   ]
+  },
+  {
+   "id": "ilm_shafii_abdest_bozan",
+   "category": "ilmihal_shafii",
+   "order": 5,
+   "title": "Abdesti Bozan Durumlar (Şâfiî)",
+   "summary": "Şâfiî mezhebine göre abdesti bozan durumlar.",
+   "body": "## Abdesti bozan durumlar\n- Önden veya arkadan herhangi bir şeyin çıkması (meni hariç; meni gusül gerektirir)\n- Aklın gitmesi: bayılma, sarhoşluk, delilik ve oturağı yere yerleşmeden uyumak\n- Mahrem olmayan karşı cinsten birinin tenine perdesiz dokunmak\n- Avuç içiyle insanın ön veya arka avret mahalline perdesiz dokunmak\n\n## Bozmayan bazı durumlar\n- Vücuttan kan, irin çıkması ve kusmak\n- Namazda gülmek (namazı bozar, abdesti bozmaz)\n- Oturağı yere iyice yerleşmiş olarak oturarak uyumak",
+   "madhhab": "Kan akması ve kusmak Hanefîlere göre abdesti bozar, Şâfiîlere göre bozmaz. Karşı cinse dokunmak Şâfiîlere göre şehvet şartı aranmadan abdesti bozar.",
+   "sources": [
+    {
+     "title": "Nevevî, Minhâcü't-tâlibîn",
+     "note": "Şâfiî"
+    },
+    {
+     "title": "Hatîb eş-Şirbînî, Muğni'l-muhtâc",
+     "note": "Şâfiî"
+    },
+    {
+     "title": "Ebû Şücâ', el-Gāye ve't-takrîb",
+     "note": "Şâfiî"
+    }
+   ],
+   "quran_refs": [
+    "4:43"
+   ]
+  },
+  {
+   "id": "ilm_shafii_gusul_farz",
+   "category": "ilmihal_shafii",
+   "order": 7,
+   "title": "Guslün Farzları ve Sünnetleri (Şâfiî)",
+   "summary": "Şâfiî mezhebine göre guslün farzları ve sünnetleri.",
+   "body": "## Farzları\n- Niyet\n- Bütün bedeni, deri ve kılların diplerine kadar yıkamak\n\n## Başlıca sünnetleri\n- Besmele, önce elleri yıkamak ve bedendeki necaseti gidermek\n- Gusülden önce abdest almak\n- Ağza ve burna su vermek\n- Bütün bedeni üçer kez yıkamak ve ovmak, sağdan başlamak",
+   "madhhab": "Ağza ve burna su vermek Şâfiîlerde sünnet, Hanefîlerde farzdır.",
+   "sources": [
+    {
+     "title": "Nevevî, Minhâcü't-tâlibîn",
+     "note": "Şâfiî"
+    },
+    {
+     "title": "Hatîb eş-Şirbînî, Muğni'l-muhtâc",
+     "note": "Şâfiî"
+    },
+    {
+     "title": "Ebû Şücâ', el-Gāye ve't-takrîb",
+     "note": "Şâfiî"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "ilm_shafii_rekat",
+   "category": "ilmihal_shafii",
+   "order": 10,
+   "title": "Namazların Rekât Sayıları (Şâfiî)",
+   "summary": "Şâfiî mezhebine göre farz, râtibe sünnet ve vitir rekâtları.",
+   "body": "## Farz namazlar\nSabah 2, öğle 4, ikindi 4, akşam 3, yatsı 4 rekâttır; cuma 2 rekâttır. Farz rekât sayıları dört mezhepte aynıdır.\n\n## Râtibe (farzlara bağlı) sünnetler\n- Kuvvetli (müekked) râtibeler: sabahtan önce 2; öğleden önce 2 ve sonra 2; akşamdan sonra 2; yatsıdan sonra 2 rekât.\n- Daha az kuvvetli olanlar: öğleden önce ve sonra ikişer rekât daha; ikindiden önce 2 veya 4; akşamdan önce 2; yatsıdan önce 2 rekât.\n\n## Vitir\nSünnet-i müekkededir. En azı bir rekât, en çoğu on bir rekâttır; kemalin en azı üç rekâttır.",
+   "madhhab": "Vitir Hanefîlere göre vacip ve üç rekâttır; Şâfiî ve Hanbelîlere göre sünnettir ve bir rekât olarak da kılınabilir.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Teheccüd",
+     "note": "İbn Ömer'in on rekât râtibe rivayeti"
+    },
+    {
+     "title": "Nevevî, Minhâcü't-tâlibîn",
+     "note": "Şâfiî"
+    },
+    {
+     "title": "Hatîb eş-Şirbînî, Muğni'l-muhtâc",
+     "note": "Şâfiî"
+    },
+    {
+     "title": "Ebû Şücâ', el-Gāye ve't-takrîb",
+     "note": "Şâfiî"
+    }
+   ],
+   "quran_refs": [
+    "4:103"
+   ]
+  },
+  {
+   "id": "ilm_shafii_namaz_farz",
+   "category": "ilmihal_shafii",
+   "order": 11,
+   "title": "Namazın Farzları (Şâfiî)",
+   "summary": "Şâfiî mezhebine göre namazın şartları ve rükünleri.",
+   "body": "## Namazın şartları\nHadesten ve necasetten temizlik, avret yerlerini örtmek, kıbleye yönelmek ve vaktin girdiğini bilmek.\n\n## Namazın rükünleri\n- Niyet ve iftitah tekbiri\n- Gücü yetenin farz namazda ayakta durması (kıyam)\n- Her rekâtta Fâtiha'yı okumak (imamın arkasında da)\n- Rükû ve rükûdan doğrulup durmak (i'tidâl)\n- İki secde ve aralarında oturmak\n- Bu hareketlerde bir süre hareketsiz kalmak (tuma'nîne)\n- Son oturuş, son teşehhüd ve teşehhüdden sonra Hz. Peygamber'e salavat\n- İlk selam ve rükünler arasındaki sıra (tertip)",
+   "madhhab": "Rükünlerin sayısı Şâfiî kaynaklarında 13 ile 18 arasında farklı sayılır; fark, tuma'nînenin ayrı sayılıp sayılmamasından gelir. Fâtiha'nın imamın arkasında da okunması Şâfiîlere özgüdür; Hanefîlere göre imamın arkasında okunmaz.",
+   "sources": [
+    {
+     "title": "Nevevî, Minhâcü't-tâlibîn",
+     "note": "Şâfiî"
+    },
+    {
+     "title": "Hatîb eş-Şirbînî, Muğni'l-muhtâc",
+     "note": "Şâfiî"
+    },
+    {
+     "title": "Ebû Şücâ', el-Gāye ve't-takrîb",
+     "note": "Şâfiî"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "pro_00_giris",
+   "category": "prophets",
+   "order": 0,
+   "title": "Kur'an'da Adı Geçen Peygamberler",
+   "summary": "Kur'an-ı Kerim'de ismen anılan yirmi beş peygamber.",
+   "body": "Kur'an, her ümmete bir peygamber gönderildiğini ve bazı peygamberlerin kıssalarının anlatılmadığını bildirir (Nahl 16:36; Mü'min 40:78). İsmi geçen peygamberler yaygın kabule göre şunlardır:\n\n- Âdem, İdrîs, Nûh, Hûd, Sâlih\n- İbrâhim, Lût, İsmâil, İshak, Yâkub\n- Yûsuf, Eyyûb, Şuayb, Mûsâ, Hârûn\n- Zülkifl, Dâvûd, Süleyman, İlyâs, Elyesa'\n- Yûnus, Zekeriyyâ, Yahyâ, Îsâ, Muhammed\n\n## Ülü'l-azm peygamberler\nYaygın görüşe göre Nûh, İbrâhim, Mûsâ, Îsâ ve Muhammed \"azim sahibi\" peygamberler olarak anılır (Ahzâb 33:7; Şûrâ 42:13; Ahkâf 46:35).\n\nÜzeyr, Lokmân ve Zülkarneyn'in peygamber olup olmadığı âlimler arasında tartışmalıdır.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim, En'âm 6:83-86; Nisâ 4:163-164",
+     "note": "peygamberlerin isimleri"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, İlmihal I",
+     "note": "Peygamberlere iman"
+    }
+   ],
+   "quran_refs": [
+    "6:83",
+    "4:163",
+    "33:7"
+   ]
+  },
+  {
+   "id": "pro_01_adem",
+   "category": "prophets",
+   "order": 1,
+   "title": "Hz. Âdem",
+   "summary": "İlk insan ve ilk peygamber; tövbenin ve insanın yeryüzündeki sorumluluğunun örneği.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Âdem (آدم) adıyla geçer. İslam kaynaklarında insanlığın atası anlamında \"Ebü'l-beşer\" ve \"Safiyyullah\" (Allah'ın seçtiği) diye anılır.\n\n## Yaşadığı dönem\nİlk insan olarak kabul edilir. Yaşadığı zaman ve yeryüzüne indirildiği yer hakkında Kur'an'da ve sahih hadislerde kesin bir bilgi yoktur.\n\n## Tebliğ ettiği mesajlar\nKur'an, Allah'ın yeryüzünde bir halife yaratacağını bildirdiğini, Âdem'e isimlerin hepsini öğrettiğini ve meleklerin ona secde etmesini emrettiğini anlatır (Bakara 2:30–34). Yasak ağaçtan yedikten sonra Âdem ile eşi tövbe etmiş, Allah tövbelerini kabul etmiştir (Bakara 2:37; A'râf 7:23).\n\n## Kur'an'da geçtiği ayetler\n- Bakara 2:30–39\n- Âl-i İmrân 3:33, 3:59\n- A'râf 7:11–25\n- Tâhâ 20:115–123\n- Sâd 38:71–85\n\n## Hayatından çıkarılacak dersler\n- Hata eden insanın yolu, ısrar değil tövbedir.\n- Kibir (İblis'in secdeden kaçınması) insanı haktan uzaklaştırır.\n- İlim, insanı meleklere karşı üstün kılan bir lütuf olarak anlatılır.\n\n## Öğrenme notları\n- Kur'an'da eşinin adı geçmez; \"Havva\" adı hadis ve tarih kaynaklarından gelir.\n- Cennetten çıkış kıssası Kur'an'da birkaç surede farklı yönleriyle anlatılır.",
+   "madhhab": "Âdem'in yaşadığı dönem, ömrü ve yeryüzündeki ilk yeri hakkında anlatılan ayrıntılar Kur'an'a değil, sıhhat derecesi farklı rivayetlere dayanır; kesin bilgi gibi sunulmamalıdır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "ÂDEM maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "2:30",
+    "7:11",
+    "20:115",
+    "38:71"
+   ]
+  },
+  {
+   "id": "pro_02_idris",
+   "category": "prophets",
+   "order": 2,
+   "title": "Hz. İdrîs",
+   "summary": "Kur'an'da sıddîk bir peygamber ve sabredenlerden biri olarak övülen peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da İdrîs (إدريس) adıyla iki yerde geçer. Bazı müfessirler onu Tevrat'taki Ahnûh (Enoh) ile aynı kişi saymıştır; bu bir yorumdur ve kesin değildir.\n\n## Yaşadığı dönem\nKur'an'da yaşadığı dönem bildirilmez. Kaynakların çoğu onu Âdem ile Nûh arasında yaşamış kabul eder; bu bilgi rivayete dayanır.\n\n## Tebliğ ettiği mesajlar\nKur'an onu \"çok doğru sözlü bir peygamber\" (sıddîk nebî) olarak tanıtır ve \"yüce bir mekâna\" yükseltildiğini bildirir (Meryem 19:56–57). Enbiyâ suresinde sabredenler ve salihler arasında sayılır (21:85–86).\n\n## Kur'an'da geçtiği ayetler\n- Meryem 19:56–57\n- Enbiyâ 21:85–86\n\n## Hayatından çıkarılacak dersler\n- Doğru sözlülük (sıdk) peygamberlerin temel vasfıdır.\n- Sabır, Kur'an'ın peygamberleri överken en çok vurguladığı erdemlerdendir.\n\n## Öğrenme notları\n- Yazıyı ve dikişi ilk kullanan kişi olduğuna dair bilgiler zayıf rivayetlere dayanır.\n- \"Yüce mekâna yükseltilme\" ifadesi müfessirlerce manevî derece veya göğe yükseltilme şeklinde farklı yorumlanmıştır.",
+   "madhhab": "Hz. İdrîs hakkında Kur'an'daki bilgi çok kısadır; yaşadığı yer, dönem ve hayatına dair ayrıntılar rivayetlere dayanır ve tartışmalıdır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "İDRÎS maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "19:56",
+    "21:85"
+   ]
+  },
+  {
+   "id": "pro_03_nuh",
+   "category": "prophets",
+   "order": 3,
+   "title": "Hz. Nûh",
+   "summary": "Kavmini uzun yıllar sabırla tevhide çağıran ve tufandan sonra insanlığın yeniden çoğaldığı kabul edilen peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Nûh (نوح) adıyla geçer; adını taşıyan bir sure (Nûh suresi, 71) vardır. Kaynaklarda \"Neciyyullah\" (Allah'ın kurtardığı) diye de anılır. Ülü'l-azm (azim sahibi) peygamberlerden sayılır (Ahkâf 46:35; Ahzâb 33:7).\n\n## Yaşadığı dönem\nYaşadığı dönem kesin olarak bilinmez. Kur'an kavmi arasında \"bin yıldan elli yıl eksik\" kaldığını bildirir (Ankebût 29:14).\n\n## Tebliğ ettiği mesajlar\nKavmini yalnız Allah'a kulluğa, puta tapmayı bırakmaya ve bağışlanma dilemeye çağırdı (Nûh 71:1–10). Kavminin ileri gelenleri onu yalanladı; davetini gece gündüz, gizli ve açık sürdürdüğünü anlattığı dua Nûh suresindedir (71:5–9).\n\n## Önemli hayat olayları\nAllah'ın emriyle gemiyi yaptı; tufanda iman edenlerle birlikte kurtuldu, iman etmeyen oğlu boğulanlar arasında kaldı (Hûd 11:36–48). Gemi Cûdî üzerine oturdu (Hûd 11:44).\n\n## Kur'an'da geçtiği ayetler\n- A'râf 7:59–64\n- Yûnus 10:71–73\n- Hûd 11:25–49\n- Mü'minûn 23:23–30\n- Şuarâ 26:105–122\n- Ankebût 29:14–15\n- Kamer 54:9–16\n- Nûh 71:1–28\n\n## Hayatından çıkarılacak dersler\n- Davette sabır ve süreklilik: sonuç Allah'a aittir.\n- Kurtuluş soy bağına değil imana bağlıdır (Hûd 11:45–46).\n\n## Öğrenme notları\n- Cûdî'nin yeri konusunda farklı görüşler vardır.\n- Tufanın bütün yeryüzünü mü yoksa Nûh kavminin bölgesini mi kapsadığı tartışmalıdır.",
+   "madhhab": "Tufanın tarihi, kapsamı ve geminin oturduğu yerle ilgili ayrıntılar kesin değildir; farklı görüşler bulunmaktadır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "NÛH maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "7:59",
+    "11:25",
+    "23:23",
+    "26:105",
+    "29:14",
+    "71:1"
+   ]
+  },
+  {
+   "id": "pro_04_hud",
+   "category": "prophets",
+   "order": 4,
+   "title": "Hz. Hûd",
+   "summary": "Güçleriyle büyüklenen Âd kavmine gönderilen peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Hûd (هود) adıyla geçer; 11. sure onun adını taşır. Âd kavminin \"kardeşi\" olarak anılır (A'râf 7:65).\n\n## Yaşadığı dönem\nNûh'tan sonra yaşadığı anlaşılmaktadır (A'râf 7:69); kesin tarih bilinmez. Âd kavmi Kur'an'da Ahkâf'ta yaşamış bir kavim olarak geçer (Ahkâf 46:21); bu bölge genellikle Güney Arabistan'da gösterilir.\n\n## Tebliğ ettiği mesajlar\nKavmini yalnız Allah'a kulluğa, bağışlanma dilemeye ve tövbeye çağırdı (Hûd 11:50–52). Kavmi \"Bizden daha güçlü kim var?\" diyerek büyüklendi (Fussilet 41:15).\n\n## Kur'an'da geçtiği ayetler\n- A'râf 7:65–72\n- Hûd 11:50–60\n- Şuarâ 26:123–140\n- Fussilet 41:15–16\n- Ahkâf 46:21–26\n\n## Hayatından çıkarılacak dersler\n- Güç ve servet, insanı Allah'a karşı müstağni kılmamalıdır.\n- Peygamberler kavimlerinden ücret istemez (Şuarâ 26:127).\n\n## Öğrenme notları\n- Âd kavminin şiddetli bir rüzgârla helak edildiği bildirilir (Hâkka 69:6–7).\n- Fecr suresinde geçen \"İrem\" adının Âd ile ilişkisi müfessirlerce farklı yorumlanmıştır.",
+   "madhhab": "Âd kavminin yaşadığı yer ve dönem kesin değildir; arkeolojik tespitler tartışmalıdır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "HÛD maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "7:65",
+    "11:50",
+    "26:123",
+    "46:21"
+   ]
+  },
+  {
+   "id": "pro_05_salih",
+   "category": "prophets",
+   "order": 5,
+   "title": "Hz. Sâlih",
+   "summary": "Semûd kavmine gönderilen ve mucizesi dişi deve olan peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Sâlih (صالح) adıyla geçer; Semûd kavminin \"kardeşi\" olarak anılır (A'râf 7:73).\n\n## Yaşadığı dönem\nÂd kavminden sonra yaşadığı bildirilir (A'râf 7:74). Semûd kavminin yurdu Kur'an'da Hicr olarak geçer (Hicr 15:80); bu bölge Kuzeybatı Arabistan'da, bugünkü el-Ulâ yakınlarında gösterilir.\n\n## Tebliğ ettiği mesajlar\nKavmini tevhide çağırdı ve onlara Allah'ın devesini (nâkatullah) bir mucize olarak gösterdi; deveye kötülük etmemelerini istedi (A'râf 7:73; Hûd 11:64). Kavmi deveyi kesince helak edildi (Şems 91:11–15).\n\n## Mucizeleri\nKur'an'da \"Allah'ın devesi\" olarak anılan dişi deve onun mucizesidir (A'râf 7:73; Hûd 11:64; Şuarâ 26:155).\n\n## Kur'an'da geçtiği ayetler\n- A'râf 7:73–79\n- Hûd 11:61–68\n- Hicr 15:80–84\n- Şuarâ 26:141–159\n- Neml 27:45–53\n- Şems 91:11–15\n\n## Hayatından çıkarılacak dersler\n- Açık delile rağmen inkârda ısrar, helake götürür.\n- Toplumun azgın bir azınlığının suçuna sessiz kalmak da sorumluluk doğurur (Şems 91:12–14).\n\n## Öğrenme notları\n- Hz. Peygamber'in Tebük yolunda Hicr bölgesinden geçerken ashabını uyardığı sahih kaynaklarda nakledilir (Buhârî, Enbiyâ).",
+   "madhhab": "Semûd kavminin yaşadığı dönem kesin değildir; bölgenin el-Ulâ/Medâin-i Sâlih ile özdeşleştirilmesi yaygın bir kabuldür.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "SÂLİH maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "7:73",
+    "11:61",
+    "15:80",
+    "26:141",
+    "27:45",
+    "91:11"
+   ]
+  },
+  {
+   "id": "pro_06_ibrahim",
+   "category": "prophets",
+   "order": 6,
+   "title": "Hz. İbrâhîm",
+   "summary": "Tevhidin büyük önderi, Halîlullah; Kâbe'yi oğlu İsmâil ile birlikte inşa eden peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da İbrâhîm (إبراهيم) adıyla geçer; 14. sure onun adını taşır. \"Allah İbrâhîm'i dost edindi\" (Nisâ 4:125) ayetinden dolayı \"Halîlullah\" diye anılır. Ülü'l-azm peygamberlerdendir.\n\n## Yaşadığı dönem\nKesin tarih bilinmemekle birlikte genellikle MÖ 2. binyılın başlarında yaşadığı kabul edilir. Doğum yeri olarak Mezopotamya'daki Ur şehri ve Urfa gibi farklı yerler gösterilir.\n\n## Tebliğ ettiği mesajlar\nBabası ve kavmini putları bırakmaya çağırdı (En'âm 6:74; Enbiyâ 21:52–57), putları kırdı ve ateşe atıldı; Allah ateşi onun için serin ve esenlik kıldı (Enbiyâ 21:68–69). Oğlu İsmâil ile Kâbe'nin temellerini yükseltti (Bakara 2:127). Kur'an onun dinini \"hanif\" olarak tanımlar (Âl-i İmrân 3:67).\n\n## Mucizeleri\nAteşin onu yakmaması Kur'an'da bildirilir (Enbiyâ 21:69).\n\n## Kur'an'da geçtiği ayetler\n- Bakara 2:124–131, 2:258, 2:260\n- Âl-i İmrân 3:65–68\n- En'âm 6:74–83\n- Hûd 11:69–76\n- İbrâhîm 14:35–41\n- Meryem 19:41–50\n- Enbiyâ 21:51–73\n- Sâffât 37:83–113\n\n## Hayatından çıkarılacak dersler\n- Akıl ve gözlemle tevhide ulaşma (En'âm 6:75–79).\n- Allah'a tam teslimiyet ve tevekkül (Sâffât 37:102–107).\n- Ailesi ve soyu için dua (İbrâhîm 14:35–41).\n\n## Öğrenme notları\n- Hac ibadetinin birçok uygulaması Hz. İbrâhîm ve ailesinin hatırasıyla ilişkilidir.\n- Namazlarda okunan salavatta (Salli-Bârik) adı geçer.",
+   "madhhab": "Hz. İbrâhîm'in yaşadığı tarih ve doğum yeri kesin değildir; kaynaklarda farklı görüşler vardır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "İBRÂHİM maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "2:124",
+    "6:74",
+    "14:35",
+    "19:41",
+    "21:51",
+    "37:83"
+   ]
+  },
+  {
+   "id": "pro_07_lut",
+   "category": "prophets",
+   "order": 7,
+   "title": "Hz. Lût",
+   "summary": "Hz. İbrâhîm'e iman eden ve ahlaki çöküntü içindeki kavmini uyaran peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Lût (لوط) adıyla geçer. Hz. İbrâhîm'e iman ettiği bildirilir (Ankebût 29:26); kaynaklarda onun yeğeni olduğu nakledilir.\n\n## Yaşadığı dönem\nHz. İbrâhîm'in çağdaşıdır. Kavminin yaşadığı şehirler (Sedûm/Sodom ve çevresi) genellikle Lut Gölü (Ölü Deniz) çevresinde gösterilir.\n\n## Tebliğ ettiği mesajlar\nKavmini, daha önce hiç kimsenin yapmadığı hayâsızlıktan ve yol kesme gibi kötülüklerden vazgeçmeye çağırdı (A'râf 7:80–81; Ankebût 29:28–29). Kavmi uyarıyı reddetti ve helak edildi; eşi de geride kalanlar arasındaydı (A'râf 7:83).\n\n## Kur'an'da geçtiği ayetler\n- A'râf 7:80–84\n- Hûd 11:77–83\n- Hicr 15:57–77\n- Şuarâ 26:160–175\n- Neml 27:54–58\n- Ankebût 29:26–35\n\n## Hayatından çıkarılacak dersler\n- Toplumsal ahlaki bozulmaya karşı sabırla uyarmak peygamber vazifesidir.\n- Yakınlık değil iman ve amel kurtarır (Lût'un eşi örneği).\n\n## Öğrenme notları\n- Helak edilen şehirlerin kalıntılarının konumu tartışmalıdır.",
+   "madhhab": "Kavminin şehirlerinin tam yeri ve dönemi kesin değildir.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "LÛT maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "7:80",
+    "11:77",
+    "15:57",
+    "26:160",
+    "29:26"
+   ]
+  },
+  {
+   "id": "pro_08_ismail",
+   "category": "prophets",
+   "order": 8,
+   "title": "Hz. İsmâil",
+   "summary": "Hz. İbrâhîm'in oğlu; Kâbe'nin inşasında babasına yardım eden, sözüne sadık peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da İsmâil (إسماعيل) adıyla geçer. \"Sözüne sadık\" (sâdıku'l-va'd) olarak övülür (Meryem 19:54). Arapların bir kısmının onun soyundan geldiği kabul edilir.\n\n## Yaşadığı dönem\nHz. İbrâhîm'in büyük oğludur; annesi Hâcer'dir. Mekke vadisine annesiyle birlikte yerleştirildiği nakledilir (İbrâhîm 14:37 ile ilişkilendirilir).\n\n## Tebliğ ettiği mesajlar\nAilesine namazı ve zekâtı emrederdi ve Rabbinin rızasını kazanmıştı (Meryem 19:55). Babasıyla birlikte Kâbe'nin temellerini yükseltti ve dua etti (Bakara 2:127–129).\n\n## Kur'an'da geçtiği ayetler\n- Bakara 2:125–129, 2:133, 2:136\n- İbrâhîm 14:37–39\n- Meryem 19:54–55\n- Enbiyâ 21:85\n- Sâffât 37:101–107\n\n## Hayatından çıkarılacak dersler\n- Söz verdiğinde sadakat.\n- Allah'ın emrine teslimiyet ve sabır (Sâffât 37:102).\n\n## Öğrenme notları\n- Sâffât 37:101–107'de kurban edilmek istenen oğlun adı geçmez. İslam âlimlerinin çoğunluğuna göre bu oğul İsmâil'dir; İshâk olduğunu söyleyenler de vardır.",
+   "madhhab": "Kurban kıssasındaki oğlun kimliği Kur'an'da açıkça belirtilmez; çoğunluk görüşü İsmâil'dir.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "İSMÂİL maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "2:127",
+    "14:37",
+    "19:54",
+    "37:101"
+   ]
+  },
+  {
+   "id": "pro_09_ishak",
+   "category": "prophets",
+   "order": 9,
+   "title": "Hz. İshâk",
+   "summary": "Hz. İbrâhîm'e müjdelenen oğul; İsrâiloğulları peygamberlerinin atası.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da İshâk (إسحاق) adıyla geçer.\n\n## Yaşadığı dönem\nHz. İbrâhîm ile Sâre'nin oğludur; doğumu, ileri yaşlarındaki ebeveynine meleklerce müjdelenmiştir (Hûd 11:71–72; Zâriyât 51:28–30).\n\n## Tebliğ ettiği mesajlar\nSalihlerden bir peygamber olarak müjdelendiği (Sâffât 37:112) ve Allah'ın emriyle doğru yolu gösteren önderlerden kılındığı bildirilir (Enbiyâ 21:72–73).\n\n## Kur'an'da geçtiği ayetler\n- Hûd 11:71–72\n- Meryem 19:49\n- Enbiyâ 21:72–73\n- Sâffât 37:112–113\n- Zâriyât 51:28–30\n\n## Hayatından çıkarılacak dersler\n- Allah'ın müjdesi insanın beklentilerinin ötesindedir; ümit kesilmemelidir.\n- Salih bir neslin yetişmesi bir nimettir.\n\n## Öğrenme notları\n- Oğlu Ya'kûb'dur; İsrâiloğulları peygamberleri bu soydan gelir.",
+   "madhhab": "Hz. İshâk'ın hayatına dair Kur'an'daki bilgi sınırlıdır; ayrıntılar rivayet ve tarih kaynaklarına dayanır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "İSHAK maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "11:71",
+    "19:49",
+    "21:72",
+    "37:112"
+   ]
+  },
+  {
+   "id": "pro_10_yakub",
+   "category": "prophets",
+   "order": 10,
+   "title": "Hz. Ya'kûb",
+   "summary": "Hz. İshâk'ın oğlu; İsrâil diye de anılan, oğlu Yûsuf'un ayrılığına sabreden peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Ya'kûb (يعقوب) adıyla geçer. Müfessirlerin çoğuna göre Âl-i İmrân 3:93'te geçen \"İsrâil\" Hz. Ya'kûb'dur; İsrâiloğulları onun soyudur.\n\n## Yaşadığı dönem\nHz. İbrâhîm'in torunu, Hz. İshâk'ın oğludur. Ömrünün son döneminde ailesiyle birlikte Mısır'a, oğlu Yûsuf'un yanına gittiği anlatılır (Yûsuf 12:99–100).\n\n## Tebliğ ettiği mesajlar\nÖlüm döşeğinde oğullarına yalnızca Allah'a kulluk etmeyi vasiyet etti (Bakara 2:132–133). Yûsuf'u kaybettiğinde \"güzel bir sabır\" (sabrun cemîl) gösterdi (Yûsuf 12:18, 12:83).\n\n## Kur'an'da geçtiği ayetler\n- Bakara 2:132–133, 2:136\n- Âl-i İmrân 3:93\n- Yûsuf 12:4–18, 12:83–100\n- Meryem 19:49\n- Enbiyâ 21:72\n\n## Hayatından çıkarılacak dersler\n- Musibet anında şikâyeti yalnız Allah'a arz etmek (Yûsuf 12:86).\n- Allah'ın rahmetinden ümit kesilmez (Yûsuf 12:87).\n\n## Öğrenme notları\n- On iki oğlu İsrâiloğullarının on iki kabilesinin (esbât) atası kabul edilir.",
+   "madhhab": "Ya'kûb'un hayatına dair ayrıntıların bir kısmı Kitâb-ı Mukaddes kaynaklıdır; Kur'an'da geçmeyen bilgiler dikkatle okunmalıdır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "YA'KÛB maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "2:132",
+    "12:4",
+    "12:83",
+    "21:72"
+   ]
+  },
+  {
+   "id": "pro_11_yusuf",
+   "category": "prophets",
+   "order": 11,
+   "title": "Hz. Yûsuf",
+   "summary": "Kıssası Kur'an'da \"en güzel kıssa\" olarak anılan; iffeti, sabrı ve affediciliğiyle örnek peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Yûsuf (يوسف) adıyla geçer; 12. sure onun adını taşır ve kıssası \"ahsenü'l-kasas\" (en güzel kıssa) diye tanıtılır (Yûsuf 12:3).\n\n## Yaşadığı dönem\nHz. Ya'kûb'un oğludur. Hayatının önemli bölümü Mısır'da geçmiştir; hangi hanedan döneminde yaşadığı kesin değildir.\n\n## Önemli hayat olayları\nKardeşlerinin kıskançlığıyla kuyuya atıldı, köle olarak Mısır'a satıldı (Yûsuf 12:8–21). Azîz'in karısının iftirasıyla zindana girdi (12:23–35). Kralın rüyasını yorumlayarak hazinelerin başına getirildi (12:43–56) ve sonunda ailesine kavuştu (12:99–100).\n\n## Tebliğ ettiği mesajlar\nZindan arkadaşlarını tek olan Allah'a kulluğa çağırdı (Yûsuf 12:37–40).\n\n## Kur'an'da geçtiği ayetler\n- Yûsuf 12:1–111\n- En'âm 6:84\n- Ğâfir (Mü'min) 40:34\n\n## Hayatından çıkarılacak dersler\n- İffet ve ahlak, bedeli ağır olsa da korunur (Yûsuf 12:33).\n- Güç kazanınca affetmek: \"Bugün size kınama yok\" (12:92).\n- Sabır ve takvanın sonu güzeldir (12:90).\n\n## Öğrenme notları\n- Rüya ve rüya yorumu kıssanın ana temalarındandır.\n- Azîz'in karısının adı Kur'an'da geçmez.",
+   "madhhab": "Hz. Yûsuf'un Mısır'daki dönemiyle ilgili tarihlendirmeler kesin değildir.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "YÛSUF maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "12:3",
+    "12:23",
+    "12:92",
+    "40:34"
+   ]
+  },
+  {
+   "id": "pro_12_eyyub",
+   "category": "prophets",
+   "order": 12,
+   "title": "Hz. Eyyûb",
+   "summary": "Ağır sınavlar karşısında gösterdiği sabırla örnek gösterilen peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Eyyûb (أيوب) adıyla geçer. \"Biz onu sabırlı bulduk; ne güzel kuldu!\" (Sâd 38:44) ayetiyle övülür.\n\n## Yaşadığı dönem\nYaşadığı dönem ve yer Kur'an'da bildirilmez; kaynaklarda farklı görüşler vardır.\n\n## Önemli hayat olayları\nHastalık ve sıkıntıya uğradığında Rabbine yalnızca \"Bana bu dert dokundu, sen merhametlilerin en merhametlisisin\" diye dua etti (Enbiyâ 21:83). Allah duasını kabul etti, sıkıntısını giderdi ve ailesini ona geri verdi (Enbiyâ 21:84; Sâd 38:41–43).\n\n## Kur'an'da geçtiği ayetler\n- Nisâ 4:163\n- En'âm 6:84\n- Enbiyâ 21:83–84\n- Sâd 38:41–44\n\n## Hayatından çıkarılacak dersler\n- Sabır, Allah'a şikâyetle çelişmez; dertleri O'na arz etmek ibadettir.\n- Sıkıntı, imanın sınandığı bir imtihandır.\n\n## Öğrenme notları\n- Hastalığının türü ve süresine dair yaygın anlatımların çoğu zayıf rivayetlere dayanır; Kur'an ayrıntı vermez.",
+   "madhhab": "Hastalığının ayrıntıları ve süresi hakkındaki anlatımlar kesin değildir; Kur'an'da yer almaz.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "EYYÛB maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "21:83",
+    "38:41"
+   ]
+  },
+  {
+   "id": "pro_13_suayb",
+   "category": "prophets",
+   "order": 13,
+   "title": "Hz. Şuayb",
+   "summary": "Medyen halkını ölçü ve tartıda adalete çağıran peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Şuayb (شعيب) adıyla geçer; Medyen halkının \"kardeşi\" olarak anılır (A'râf 7:85). Şuarâ suresinde Eyke halkına da gönderildiği anlatılır (26:176–177).\n\n## Yaşadığı dönem\nMedyen bölgesi genellikle Akabe Körfezi'nin doğusunda, Kuzeybatı Arabistan'da gösterilir. Dönemi kesin değildir.\n\n## Tebliğ ettiği mesajlar\nTevhide, ölçü ve tartıyı tam yapmaya, insanların mallarını eksiltmemeye ve yeryüzünde bozgunculuk yapmamaya çağırdı (A'râf 7:85; Hûd 11:84–85).\n\n## Kur'an'da geçtiği ayetler\n- A'râf 7:85–93\n- Hûd 11:84–95\n- Şuarâ 26:176–191\n- Ankebût 29:36–37\n\n## Hayatından çıkarılacak dersler\n- Ekonomik dürüstlük dinin bir parçasıdır.\n- \"Gücüm yettiğince ıslahtan başka bir şey istemiyorum\" (Hûd 11:88).\n\n## Öğrenme notları\n- Hz. Mûsâ'nın Medyen'de yanına sığındığı ve kızıyla evlendiği ihtiyarın (Kasas 28:22–28) Şuayb olup olmadığı tartışmalıdır; Kur'an bu kişinin adını vermez.",
+   "madhhab": "Mûsâ'nın kayınpederinin Şuayb olduğu görüşü yaygın olmakla birlikte kesin değildir.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "ŞUAYB maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "7:85",
+    "11:84",
+    "26:176",
+    "29:36"
+   ]
+  },
+  {
+   "id": "pro_14_musa",
+   "category": "prophets",
+   "order": 14,
+   "title": "Hz. Mûsâ",
+   "summary": "Firavun'a karşı İsrâiloğullarını kurtaran, Allah'ın kendisiyle konuştuğu ve Tevrat verilen peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Mûsâ (موسى) adıyla geçer ve adı Kur'an'da en çok geçen peygamberdir. \"Allah Mûsâ ile gerçekten konuştu\" (Nisâ 4:164) ayeti nedeniyle \"Kelîmullah\" diye anılır. Ülü'l-azm peygamberlerdendir; kendisine Tevrat verilmiştir.\n\n## Yaşadığı dönem\nMısır'da doğdu; hangi Firavun döneminde yaşadığı kesin değildir (genellikle MÖ 13. yüzyıl civarı gösterilir).\n\n## Önemli hayat olayları\nBebekken annesi tarafından nehre bırakıldı ve Firavun'un sarayında büyüdü (Kasas 28:7–13). Medyen'e gitti, Tûr'da vahiy aldı (Tâhâ 20:9–36), Firavun'u tevhide çağırdı; İsrâiloğulları ile denizin yarılmasıyla kurtuldu (Şuarâ 26:52–66). Tûr'da Tevrat levhaları verildi (A'râf 7:142–145).\n\n## Mucizeleri\nAsâsının yılana dönüşmesi ve elinin bembeyaz parlaması (Tâhâ 20:17–22), denizin yarılması (Şuarâ 26:63) ve dokuz açık mucize (İsrâ 17:101) Kur'an'da bildirilir.\n\n## Kur'an'da geçtiği ayetler\n- Bakara 2:49–74\n- A'râf 7:103–162\n- Yûnus 10:75–92\n- Tâhâ 20:9–98\n- Şuarâ 26:10–68\n- Kasas 28:3–46\n- Kehf 18:60–82\n\n## Hayatından çıkarılacak dersler\n- Zalime karşı hakkı \"yumuşak sözle\" söylemek (Tâhâ 20:44).\n- İlim yolculuğunda tevazu (Hızır kıssası, Kehf 18:60–82).\n- Görevi için yardımcı istemek ve dua etmek (Tâhâ 20:25–32).\n\n## Öğrenme notları\n- Kehf suresindeki \"salih kul\" Kur'an'da adlandırılmaz; hadislerde Hızır olarak geçer (Buhârî, İlim).",
+   "madhhab": "Hz. Mûsâ'nın yaşadığı dönem ve Firavun'un kimliği kesin olarak bilinmemektedir.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MÛSÂ maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "2:49",
+    "7:103",
+    "20:9",
+    "26:10",
+    "28:3",
+    "18:60"
+   ]
+  },
+  {
+   "id": "pro_15_harun",
+   "category": "prophets",
+   "order": 15,
+   "title": "Hz. Hârûn",
+   "summary": "Hz. Mûsâ'nın kardeşi ve yardımcısı olarak peygamberlik verilen peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Hârûn (هارون) adıyla geçer. Hz. Mûsâ'nın kardeşidir ve onun duası üzerine yardımcısı (vezir) kılınmıştır (Tâhâ 20:29–36).\n\n## Yaşadığı dönem\nHz. Mûsâ ile aynı dönemde Mısır'da ve sonrasında İsrâiloğulları arasında yaşadı.\n\n## Tebliğ ettiği mesajlar\nMûsâ ile birlikte Firavun'a gönderildi (Tâhâ 20:42–48). Mûsâ Tûr'a gittiğinde kavmin başında kaldı; buzağıya tapanları uyardı (Tâhâ 20:90).\n\n## Kur'an'da geçtiği ayetler\n- A'râf 7:142, 7:150–151\n- Tâhâ 20:29–36, 20:90–94\n- Meryem 19:53\n- Kasas 28:34–35\n\n## Hayatından çıkarılacak dersler\n- Hakkı anlatmada birlik ve dayanışma.\n- Toplumun bölünmesinden sakınmak (Tâhâ 20:94).\n\n## Öğrenme notları\n- Hz. Mûsâ, Hârûn'un kendisinden daha fasih konuştuğunu söyler (Kasas 28:34).",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "HÂRÛN maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "20:29",
+    "20:90",
+    "19:53",
+    "28:34"
+   ]
+  },
+  {
+   "id": "pro_16_zulkifl",
+   "category": "prophets",
+   "order": 16,
+   "title": "Hz. Zülkifl",
+   "summary": "Kur'an'da sabredenler ve hayırlılar arasında anılan peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Zülkifl (ذو الكفل) adıyla iki yerde geçer.\n\n## Yaşadığı dönem\nYaşadığı dönem, yer ve kimliği Kur'an'da bildirilmez. Bazı âlimler onu Kitâb-ı Mukaddes'teki Hezekiel ile özdeşleştirmiş, bazıları ise peygamber değil salih bir kul olduğunu söylemiştir; çoğunluk onu peygamber kabul eder.\n\n## Tebliğ ettiği mesajlar\nKur'an onu İsmâil ve İdrîs ile birlikte sabredenler arasında sayar ve rahmete dahil edildiğini bildirir (Enbiyâ 21:85–86); \"hayırlılardan\" olduğunu söyler (Sâd 38:48).\n\n## Kur'an'da geçtiği ayetler\n- Enbiyâ 21:85–86\n- Sâd 38:48\n\n## Hayatından çıkarılacak dersler\n- Kur'an'ın övgüsü, kişinin hayat ayrıntılarından çok sabır ve salih ameline yöneliktir.\n\n## Öğrenme notları\n- Hz. Zülkifl hakkında ayrıntılı anlatımların neredeyse tamamı tartışmalı rivayetlere dayanır.",
+   "madhhab": "Zülkifl'in kimliği ve peygamberliği konusunda âlimler arasında farklı görüşler vardır; çoğunluk peygamber kabul eder.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "ZÜLKİFL maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "21:85",
+    "38:48"
+   ]
+  },
+  {
+   "id": "pro_17_davud",
+   "category": "prophets",
+   "order": 17,
+   "title": "Hz. Dâvûd",
+   "summary": "Kendisine Zebur verilen, hem peygamber hem hükümdar olan peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Dâvûd (داود) adıyla geçer; kendisine Zebur verilmiştir (Nisâ 4:163; İsrâ 17:55). Yeryüzünde \"halife\" kılındığı bildirilir (Sâd 38:26).\n\n## Yaşadığı dönem\nİsrâiloğulları arasında, genellikle MÖ 10. yüzyıl civarında yaşadığı kabul edilir.\n\n## Önemli hayat olayları\nTâlût'un ordusunda Câlût'u öldürdü; Allah ona hükümdarlık ve hikmet verdi (Bakara 2:251). Dağlar ve kuşlar onunla birlikte tesbih ederdi (Sâd 38:18–19).\n\n## Mucizeleri\nDemirin onun için yumuşatılması ve zırh yapımının öğretilmesi Kur'an'da bildirilir (Sebe' 34:10–11; Enbiyâ 21:80).\n\n## Kur'an'da geçtiği ayetler\n- Bakara 2:251\n- Nisâ 4:163\n- İsrâ 17:55\n- Enbiyâ 21:78–80\n- Sebe' 34:10–11\n- Sâd 38:17–26\n\n## Hayatından çıkarılacak dersler\n- Güç ve hükümranlık adaletle yönetmek için bir emanettir (Sâd 38:26).\n- Hatayı fark edince hemen tövbe etmek (Sâd 38:24).\n\n## Öğrenme notları\n- Hz. Peygamber Dâvûd'un elinin emeğiyle geçindiğini bildirmiştir (Buhârî, Büyû').",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "DÂVÛD maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "2:251",
+    "21:78",
+    "34:10",
+    "38:17"
+   ]
+  },
+  {
+   "id": "pro_18_suleyman",
+   "category": "prophets",
+   "order": 18,
+   "title": "Hz. Süleymân",
+   "summary": "Hz. Dâvûd'un oğlu; kendisine büyük bir hükümranlık ve ilim verilen peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Süleymân (سليمان) adıyla geçer; Dâvûd'a varis olmuştur (Neml 27:16).\n\n## Yaşadığı dönem\nBabası Hz. Dâvûd'dan sonra İsrâiloğullarının hükümdarı oldu; genellikle MÖ 10. yüzyılda yaşadığı kabul edilir.\n\n## Önemli hayat olayları\nKuş dilinin öğretildiği (Neml 27:16), karıncanın sözünü işitip tebessüm ettiği (27:18–19), hüdhüd kuşunun haberiyle Sebe' melikesini tevhide davet ettiği (27:20–44) anlatılır. Vefatı, asasını değnek kurdunun yemesiyle fark edilmiştir (Sebe' 34:14).\n\n## Mucizeleri\nRüzgârın emrine verilmesi (Sebe' 34:12; Enbiyâ 21:81), cinlerin onun emrinde çalışması (Sebe' 34:12–13) ve kuş dilinin öğretilmesi Kur'an'da bildirilir.\n\n## Kur'an'da geçtiği ayetler\n- Bakara 2:102\n- Enbiyâ 21:78–82\n- Neml 27:15–44\n- Sebe' 34:12–14\n- Sâd 38:30–40\n\n## Hayatından çıkarılacak dersler\n- Nimet arttıkça şükür artmalıdır (Neml 27:19, 27:40).\n- Güçlü olan bile en küçük canlının hakkını gözetir (karınca kıssası).\n\n## Öğrenme notları\n- Kur'an, Süleymân'ın sihirle uğraştığı iddiasını reddeder (Bakara 2:102).",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "SÜLEYMÂN maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "2:102",
+    "21:78",
+    "27:15",
+    "34:12",
+    "38:30"
+   ]
+  },
+  {
+   "id": "pro_19_ilyas",
+   "category": "prophets",
+   "order": 19,
+   "title": "Hz. İlyâs",
+   "summary": "Ba'l putuna tapan kavmini tevhide çağıran peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da İlyâs (إلياس) adıyla geçer; Sâffât 37:130'daki \"İl Yâsîn\" ifadesi de çoğunlukla onunla ilişkilendirilir.\n\n## Yaşadığı dönem\nİsrâiloğulları peygamberlerindendir; kaynaklarda MÖ 9. yüzyılda yaşadığı söylenir; kesin değildir.\n\n## Tebliğ ettiği mesajlar\nKavmini Ba'l putuna tapmayı bırakıp yaratıcıların en güzeli olan Allah'a kulluğa çağırdı (Sâffât 37:123–126).\n\n## Kur'an'da geçtiği ayetler\n- En'âm 6:85\n- Sâffât 37:123–132\n\n## Hayatından çıkarılacak dersler\n- Toplumun yaygın inancına karşı da hakkı söylemek peygamberlerin yoludur.\n\n## Öğrenme notları\n- Hızır ile İlyâs'ın her yıl buluştuğuna dair Hıdrellez anlatısı halk kültürüne aittir; sahih bir kaynağa dayanmaz.",
+   "madhhab": "İlyâs'ın yaşadığı dönem ve yer hakkındaki bilgiler kesin değildir.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "İLYÂS maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "6:85",
+    "37:123"
+   ]
+  },
+  {
+   "id": "pro_20_elyesa",
+   "category": "prophets",
+   "order": 20,
+   "title": "Hz. Elyesa'",
+   "summary": "Kur'an'da hayırlılar arasında anılan İsrâiloğulları peygamberi.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Elyesa' (اليسع) adıyla iki yerde geçer. Müfessirler onu Kitâb-ı Mukaddes'teki Elişa ile özdeşleştirir ve Hz. İlyâs'ın halefi olduğunu nakleder.\n\n## Yaşadığı dönem\nKur'an'da bildirilmez; kaynaklarda Hz. İlyâs'tan sonra yaşadığı kaydedilir.\n\n## Tebliğ ettiği mesajlar\nKur'an onu âlemlere üstün kılınan peygamberler arasında (En'âm 6:86) ve hayırlılardan biri olarak (Sâd 38:48) zikreder.\n\n## Kur'an'da geçtiği ayetler\n- En'âm 6:86\n- Sâd 38:48\n\n## Hayatından çıkarılacak dersler\n- Peygamberlerin her biri, hakkında az bilgi olsa da, Kur'an'da hayır ve seçkinlikle anılır.\n\n## Öğrenme notları\n- Hayatına dair bilgiler büyük ölçüde Kitâb-ı Mukaddes kaynaklıdır ve İslam kaynaklarında ihtiyatla aktarılır.",
+   "madhhab": "Elyesa' hakkında Kur'an'da yalnızca adı ve övgüsü geçer; diğer bilgiler kesin değildir.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "ELYESA' maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "6:86",
+    "38:48"
+   ]
+  },
+  {
+   "id": "pro_21_yunus",
+   "category": "prophets",
+   "order": 21,
+   "title": "Hz. Yûnus",
+   "summary": "Balığın karnında Rabbine yönelen ve kavmi toptan iman eden peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Yûnus (يونس) adıyla geçer; 10. sure onun adını taşır. \"Zünnûn\" (balık sahibi, Enbiyâ 21:87) ve \"Sâhibü'l-hût\" (Kalem 68:48) diye de anılır.\n\n## Yaşadığı dönem\nKaynaklarda Ninova halkına gönderildiği nakledilir; Kur'an şehrin adını vermez. Dönemi kesin değildir.\n\n## Önemli hayat olayları\nKavmine kızıp ayrıldı, bindiği gemiden atılınca bir balık onu yuttu; balığın karnında \"Senden başka ilah yoktur, seni tenzih ederim; ben zalimlerden oldum\" diye dua etti ve kurtarıldı (Enbiyâ 21:87–88; Sâffât 37:139–146). Kavmi iman edince azap kaldırıldı (Yûnus 10:98).\n\n## Kur'an'da geçtiği ayetler\n- Nisâ 4:163\n- En'âm 6:86\n- Yûnus 10:98\n- Enbiyâ 21:87–88\n- Sâffât 37:139–148\n- Kalem 68:48–50\n\n## Hayatından çıkarılacak dersler\n- Sabırsızlıktan sakınmak (Kalem 68:48).\n- En karanlık anda bile tövbe ve dua kapısı açıktır.\n\n## Öğrenme notları\n- Enbiyâ 21:87'deki dua \"Yûnus duası\" olarak bilinir.",
+   "madhhab": "Hz. Yûnus'un gönderildiği şehrin Ninova olduğu bilgisi Kur'an'da değil rivayet ve tarih kaynaklarında geçer.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "YÛNUS maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "10:98",
+    "21:87",
+    "37:139",
+    "68:48"
+   ]
+  },
+  {
+   "id": "pro_22_zekeriyya",
+   "category": "prophets",
+   "order": 22,
+   "title": "Hz. Zekeriyyâ",
+   "summary": "Hz. Meryem'in kefili; ileri yaşında Yahyâ ile müjdelenen peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Zekeriyyâ (زكريا) adıyla geçer.\n\n## Yaşadığı dönem\nHz. Îsâ'dan kısa süre önce Kudüs'te yaşadı; Hz. Meryem'in bakımını üstlendi (Âl-i İmrân 3:37).\n\n## Önemli hayat olayları\nMabedde Meryem'in yanında rızık bulmasına şahit oldu ve Rabbine salih bir evlat için gizlice dua etti (Âl-i İmrân 3:37–38; Meryem 19:2–6). Yahyâ ile müjdelendi; bunun alameti olarak üç gün boyunca insanlarla işaret dışında konuşamadı (Âl-i İmrân 3:41; Meryem 19:10 \"üç gece\" der).\n\n## Kur'an'da geçtiği ayetler\n- Âl-i İmrân 3:37–41\n- En'âm 6:85\n- Meryem 19:2–11\n- Enbiyâ 21:89–90\n\n## Hayatından çıkarılacak dersler\n- Dua, ümitsiz görünen durumlarda bile Allah'a yönelmektir.\n- Hayırlarda yarışmak ve korku-ümit arasında dua etmek (Enbiyâ 21:90).\n\n## Öğrenme notları\n- Meryem suresi Hz. Zekeriyyâ'nın duasıyla başlar.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "ZEKERİYYÂ maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "3:37",
+    "19:2",
+    "21:89"
+   ]
+  },
+  {
+   "id": "pro_23_yahya",
+   "category": "prophets",
+   "order": 23,
+   "title": "Hz. Yahyâ",
+   "summary": "Hz. Zekeriyyâ'nın oğlu; çocukken hikmet verilen ve Hz. Îsâ'yı tasdik eden peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Yahyâ (يحيى) adıyla geçer; bu adın daha önce kimseye verilmediği bildirilir (Meryem 19:7). Hristiyan kaynaklarında Vaftizci Yahya olarak bilinir.\n\n## Yaşadığı dönem\nHz. Îsâ ile aynı dönemde yaşadı; Allah'tan gelen bir kelimeyi (Hz. Îsâ'yı) tasdik edici olarak müjdelendi (Âl-i İmrân 3:39).\n\n## Tebliğ ettiği mesajlar\nKitab'a sıkıca sarılması emredildi; çocukken hikmet verildi; anne babasına iyilik eden, takva sahibi biri olarak övüldü (Meryem 19:12–15).\n\n## Kur'an'da geçtiği ayetler\n- Âl-i İmrân 3:39\n- En'âm 6:85\n- Meryem 19:7, 19:12–15\n- Enbiyâ 21:90\n\n## Hayatından çıkarılacak dersler\n- Genç yaşta ilim ve takva.\n- Anne babaya iyilik, zorbalık ve isyandan uzak durmak (Meryem 19:14).\n\n## Öğrenme notları\n- Şehit edildiğine dair bilgiler tarih kaynaklarına dayanır; Kur'an'da ayrıntı yoktur.",
+   "madhhab": "Hz. Yahyâ'nın vefatına dair anlatımlar Kur'an'da yer almaz; tarih kaynaklarında farklılıklar vardır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "YAHYÂ maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "3:39",
+    "19:12",
+    "21:90"
+   ]
+  },
+  {
+   "id": "pro_24_isa",
+   "category": "prophets",
+   "order": 24,
+   "title": "Hz. Îsâ",
+   "summary": "Babasız doğan, İncil verilen ve Hz. Muhammed'i müjdeleyen peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Îsâ (عيسى) adıyla, ayrıca \"Mesîh\", \"Meryem oğlu\", Allah'ın \"kelimesi\" ve \"O'ndan bir ruh\" olarak anılır (Âl-i İmrân 3:45; Nisâ 4:171). Ülü'l-azm peygamberlerdendir; kendisine İncil verilmiştir (Mâide 5:46).\n\n## Yaşadığı dönem\nMÖ 1. yüzyılın sonu ile MS 1. yüzyılın başında Filistin bölgesinde yaşadı.\n\n## Tebliğ ettiği mesajlar\nİsrâiloğullarını yalnız Allah'a kulluğa çağırdı (Mâide 5:72, 5:117), Tevrat'ı tasdik etti ve kendisinden sonra \"Ahmed\" adında bir peygamber geleceğini müjdeledi (Saff 61:6).\n\n## Mucizeleri\nBeşikte konuşması (Meryem 19:29–33), Allah'ın izniyle hastaları iyileştirmesi ve ölüleri diriltmesi (Âl-i İmrân 3:49; Mâide 5:110) Kur'an'da bildirilir.\n\n## Kur'an'da geçtiği ayetler\n- Âl-i İmrân 3:45–59\n- Nisâ 4:157–159, 4:171\n- Mâide 5:46, 5:72–75, 5:110–118\n- Meryem 19:16–36\n- Zuhruf 43:57–65\n- Saff 61:6, 61:14\n\n## Hayatından çıkarılacak dersler\n- Allah'ın kudreti sebeplerle sınırlı değildir (Âl-i İmrân 3:59).\n- Peygamberlere aşırı yüceltme (ulûhiyet isnadı) Kur'an'da reddedilir (Mâide 5:116–117).\n\n## Öğrenme notları\n- Kur'an, Îsâ'nın öldürülmediğini ve çarmıha gerilmediğini bildirir (Nisâ 4:157–158).\n- Ahir zamanda inişine dair hadisler sahih kaynaklarda yer alır; ayrıntıların yorumu konusunda farklı görüşler vardır.",
+   "madhhab": "Hz. Îsâ'nın doğum yılı kesin değildir; nüzûlüne dair ayrıntılarda âlimlerin yorumları farklıdır.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "ÎSÂ maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "3:45",
+    "4:157",
+    "5:110",
+    "19:16",
+    "61:6"
+   ]
+  },
+  {
+   "id": "pro_25_muhammed",
+   "category": "prophets",
+   "order": 25,
+   "title": "Hz. Muhammed",
+   "summary": "Son peygamber (Hâtemü'n-nebiyyîn); Kur'an'ın kendisine indirildiği, âlemlere rahmet olarak gönderilen peygamber.",
+   "body": "## Adı ve bilinen diğer isimleri\nKur'an'da Muhammed (محمد) adıyla dört yerde (Âl-i İmrân 3:144; Ahzâb 33:40; Muhammed 47:2; Fetih 48:29), Ahmed adıyla bir yerde (Saff 61:6) geçer. Resûlullah, Hâtemü'n-nebiyyîn (Ahzâb 33:40) ve gençliğinde verilen \"el-Emîn\" lakabıyla anılır.\n\n## Yaşadığı dönem\nMekke'de doğdu (yaygın kabule göre 571), 610'da peygamberlik geldi, 622'de Medine'ye hicret etti ve 632'de Medine'de vefat etti. Doğum yılı için 570 ve 571 gibi farklı hesaplamalar vardır.\n\n## Tebliğ ettiği mesajlar\nAllah'ın birliğini, ahiret inancını ve güzel ahlakı tebliğ etti; Kur'an onu \"yüce bir ahlak üzere\" (Kalem 68:4) ve \"âlemlere rahmet\" (Enbiyâ 21:107) olarak tanıtır.\n\n## Mucizeleri\nEn büyük mucizesi Kur'an-ı Kerim'dir (İsrâ 17:88). İsrâ yolculuğu Kur'an'da bildirilir (İsrâ 17:1).\n\n## Kur'an'da geçtiği ayetler\n- Âl-i İmrân 3:144\n- Ahzâb 33:21, 33:40\n- Muhammed 47:2\n- Fetih 48:29\n- Saff 61:6\n- Kalem 68:4\n- Enbiyâ 21:107\n\n## Hayatından çıkarılacak dersler\n- Müminler için \"güzel örnek\"tir (Ahzâb 33:21).\n- Merhamet, adalet ve emanet ehliyeti onun hayatının temel çizgileridir.\n\n## Öğrenme notları\n- Hayatı ayrıntılı olarak Eğitim Merkezi'ndeki Siyer bölümünde (Mekke ve Medine dönemleri) anlatılır.",
+   "madhhab": "Doğum tarihi için kaynaklarda farklı hesaplamalar bulunur; yaygın kabul 571'dir.",
+   "sources": [
+    {
+     "title": "Kur'an-ı Kerim",
+     "note": "metinde verilen sure ve ayetler"
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    },
+    {
+     "title": "Diyanet İşleri Başkanlığı, Kur'an Yolu Türkçe Meal ve Tefsir",
+     "note": "ilgili ayetlerin tefsiri"
+    }
+   ],
+   "quran_refs": [
+    "3:144",
+    "33:40",
+    "47:2",
+    "48:29",
+    "61:6",
+    "68:4"
+   ]
+  },
+  {
+   "id": "siy_medine_00",
+   "category": "siyer_medine",
+   "order": 0,
+   "title": "Medine Dönemi: Genel Bakış",
+   "summary": "Hicretten vefata kadar geçen on yılın ana olayları.",
+   "body": "## Medine'de yeni toplum\nHicretten sonra Mescid-i Nebevî inşa edildi; Mekkeli muhacirler ile Medineli ensar arasında kardeşlik (muâhât) kuruldu.\n\n## Önemli olaylar (hicrî yıl)\n- 2: Bedir Savaşı\n- 3: Uhud Savaşı\n- 5: Hendek Savaşı\n- 6: Hudeybiye Antlaşması\n- 8: Mekke'nin fethi\n- 10: Veda haccı\n\n## Vefatı\nHz. Peygamber hicretin 11. yılında (632) Medine'de vefat etti. Kabri Mescid-i Nebevî'nin içindedir.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Diyanet İslâm Ansiklopedisi, \"Muhammed\", \"Bedir Gazvesi\", \"Hudeybiye Antlaşması\" maddeleri",
+     "note": ""
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_medine_varis",
+   "category": "siyer_medine",
+   "order": 1,
+   "title": "Medine'ye Varış",
+   "summary": "Kubâ'da kaldıktan sonra Medine'ye girdi; Ebû Eyyûb el-Ensârî'nin evinde misafir oldu (622).",
+   "body": "## Olayın gelişimi\nKubâ'da birkaç gün kalarak Kubâ Mescidi'nin temelini attı. Ardından Medine'ye geçti; şehir halkı onu sevinçle karşıladı. Devesinin çöktüğü yerin yakınındaki Ebû Eyyûb el-Ensârî'nin evinde, mescit ve odaları tamamlanana kadar kaldı.\n\n## Sonuçları\nŞehrin adı Yesrib'den zamanla \"Medînetü'n-Nebî\" (Peygamber'in şehri) olarak anılmaya başlandı.\n\n## İlgili ayetler\n- Tevbe 9:108 (ayetteki \"takva üzerine kurulan mescit\" için Kubâ Mescidi ve Mescid-i Nebevî olmak üzere farklı rivayetler vardır)",
+   "madhhab": "Kubâ'da kalış süresi için farklı rivayetler vardır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Menâkıbü'l-ensâr",
+     "note": "hicret ve Kubâ"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "9:108"
+   ]
+  },
+  {
+   "id": "siy_medine_mescid",
+   "category": "siyer_medine",
+   "order": 2,
+   "title": "Mescid-i Nebevî'nin İnşası",
+   "summary": "Hicretin ilk yılında, satın alınan arsada kerpiç ve hurma kütükleriyle inşa edildi.",
+   "body": "## Olayın gelişimi\nArsa Neccâroğullarına ait iki yetimden bedeli ödenerek alındı (Buhârî, Salât). Hz. Peygamber inşaatta bizzat çalıştı. Mescidin bir köşesindeki gölgelik (Suffa), barınacak yeri olmayan ve ilimle meşgul olan sahâbîlere ayrıldı.\n\n## Sonuçları\nMescit; ibadet, eğitim, istişare ve yönetimin merkezi oldu. Ezan bu dönemde meşru kılındı. Hicretin ikinci yılında kıble Kudüs'ten Kâbe'ye çevrildi (Bakara 2:144).\n\n## İlgili ayetler\n- Bakara 2:142–144",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Salât",
+     "note": "Mescid-i Nebevî'nin arsası"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "2:144"
+   ]
+  },
+  {
+   "id": "siy_medine_kardeslik",
+   "category": "siyer_medine",
+   "order": 3,
+   "title": "Muhacir ve Ensar Kardeşliği",
+   "summary": "Mekkeli muhacirler ile Medineli Ensar arasında kardeşlik (muâhât) kuruldu.",
+   "body": "## Olayın gelişimi\nHz. Peygamber muhacirlerle Ensar'ı ikişer ikişer kardeş ilan etti. Sa'd b. Rebî'in malını paylaşma teklifine Abdurrahman b. Avf'ın \"Bana çarşının yolunu göster\" diye karşılık vermesi bu dönemin bilinen örneklerindendir (Buhârî, Menâkıbü'l-ensâr).\n\n## Sonuçları\nGöçün yarattığı sosyal ve ekonomik sorunlar dayanışmayla aşıldı. Kur'an, Ensar'ın kendileri muhtaç olsalar bile kardeşlerini tercih etmesini övdü (Haşr 59:9).\n\n## İlgili ayetler\n- Haşr 59:8–9\n- Enfâl 8:72–75",
+   "madhhab": "Kardeşlerin birbirine mirasçı olması uygulaması daha sonra Enfâl 8:75 ile akrabalık esasına bağlandı; kardeş ilan edilenlerin sayısı rivayetlerde farklıdır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Menâkıbü'l-ensâr",
+     "note": "Abdurrahman b. Avf ile Sa'd b. Rebî'"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "59:9",
+    "8:75"
+   ]
+  },
+  {
+   "id": "siy_medine_sozlesme",
+   "category": "siyer_medine",
+   "order": 4,
+   "title": "Medine Sözleşmesi",
+   "summary": "Medine'deki Müslümanlar, Yahudi kabileleri ve diğer gruplar arasında hak ve görevleri belirleyen yazılı belge.",
+   "body": "## Olayın gelişimi\nSahîfe olarak bilinen belge; şehrin savunmasında dayanışmayı, kan bedeli ve fidye gibi konuları ve anlaşmazlıklarda Hz. Peygamber'in hakemliğini düzenledi. Yahudi kabilelerinin kendi dinlerinde serbest olduğu belirtildi.\n\n## Sonuçları\nMedine'de farklı inanç gruplarını bir arada tutan bir siyasi yapı oluştu ve Hz. Peygamber şehrin lideri konumuna geldi.",
+   "madhhab": "Belgenin metni İbn İshâk ve Ebû Ubeyd gibi kaynaklarda gelir; tek bir belge mi yoksa farklı zamanlarda yazılmış metinlerin birleşimi mi olduğu ve tarihi tartışmalıdır.",
+   "sources": [
+    {
+     "title": "Ebû Ubeyd, Kitâbü'l-Emvâl",
+     "note": "sözleşme metni"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_medine_toplum",
+   "category": "siyer_medine",
+   "order": 5,
+   "title": "Medine Toplumunun Oluşumu",
+   "summary": "Ensar, muhacirler, Yahudi kabileleri ve münafıklardan oluşan bir toplumda yeni bir düzen kuruldu.",
+   "body": "## Tarihsel bağlam\nMedine'de Evs ve Hazrec kabileleri ile Kaynukā, Nadîr ve Kurayza adlı Yahudi kabileleri yaşıyordu. Abdullah b. Übey'in etrafında toplanan münafıklar ise dışarıdan Müslüman görünüp İslam'a karşı çalıştılar.\n\n## Olayın gelişimi\nMüslümanlara ait bir çarşı kuruldu. Hicretin ikinci yılında Ramazan orucu (Bakara 2:183–185) ve zekât farz kılındı.\n\n## İlgili ayetler\n- Bakara 2:183–185\n- Münâfikūn 63:1–8",
+   "madhhab": "Zekâtın farz kılınış tarihi için farklı görüşler vardır; mal türlerine göre nisapların Medine döneminde belirlendiği kabul edilir.",
+   "sources": [
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "2:183",
+    "63:1"
+   ]
+  },
+  {
+   "id": "siy_medine_bedir",
+   "category": "siyer_medine",
+   "order": 6,
+   "title": "Bedir Savaşı",
+   "summary": "17 Ramazan 2 / Mart 624: Müslümanların Kureyş'e karşı kazandığı ilk büyük zafer.",
+   "body": "## Olayın nedenleri\nMüslümanlar, Ebû Süfyân'ın idaresindeki Kureyş kervanını takip etmek üzere çıktı; kervan sahil yolundan kurtuldu, ancak Kureyş büyük bir orduyla Bedir'e geldi.\n\n## Olayın gelişimi\nSayıca az olan Müslümanlar (yaygın rivayete göre 313 kişi) yaklaşık bin kişilik orduyu yendi. Kur'an, meleklerle yardım edildiğini bildirir (Enfâl 8:9; Âl-i İmrân 3:123–125). Ebû Cehil savaşta öldü.\n\n## Sonuçları\nMüslümanların Arap Yarımadası'ndaki itibarı arttı; esirlere iyi davranıldı ve bir kısmı fidye karşılığında, rivayete göre bir kısmı da Medineli çocuklara okuma yazma öğretme karşılığında serbest bırakıldı.\n\n## İlgili ayetler\n- Enfâl 8:5–19, 8:41–48\n- Âl-i İmrân 3:123–127",
+   "madhhab": "Katılımcı ve kayıp sayıları rivayetlerde küçük farklılıklarla aktarılır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Megâzî",
+     "note": "Bedir gazvesi"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "8:9",
+    "8:41",
+    "3:123"
+   ]
+  },
+  {
+   "id": "siy_medine_uhud",
+   "category": "siyer_medine",
+   "order": 7,
+   "title": "Uhud Savaşı",
+   "summary": "Şevval 3 / Mart 625: Okçuların yerini terk etmesiyle zafer kayba dönüştü; Hz. Hamza şehit oldu.",
+   "body": "## Olayın nedenleri\nKureyş, Bedir'in intikamını almak için yaklaşık üç bin kişilik bir orduyla Medine'ye yürüdü.\n\n## Olayın gelişimi\nHz. Peygamber okçuları Ayneyn tepesine yerleştirip ne olursa olsun yerlerinden ayrılmamalarını emretti. Savaşın başında üstünlük sağlandı; ancak okçuların çoğunun ganimet için tepeyi terk etmesiyle Hâlid b. Velîd komutasındaki süvariler arkadan saldırdı (Buhârî, Megâzî; Âl-i İmrân 3:152). Hz. Peygamber yaralandı; Hz. Hamza dahil yaklaşık yetmiş sahâbî şehit oldu.\n\n## Sonuçları\nÂl-i İmrân suresinin ilgili ayetleri; itaatin, sabrın ve dünyalık hırsın sonuçlarını değerlendirir.\n\n## İlgili ayetler\n- Âl-i İmrân 3:121–175",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Megâzî",
+     "note": "Uhud gazvesi, Berâ b. Âzib'in rivayeti"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "3:121",
+    "3:152"
+   ]
+  },
+  {
+   "id": "siy_medine_hendek",
+   "category": "siyer_medine",
+   "order": 8,
+   "title": "Hendek Savaşı",
+   "summary": "5 / 627: Medine'nin çevresine kazılan hendekle müttefik orduların (Ahzâb) kuşatması püskürtüldü.",
+   "body": "## Olayın nedenleri\nKureyş, Gatafân ve diğer kabileler yaklaşık on bin kişilik bir ittifakla Medine'ye yürüdü.\n\n## Olayın gelişimi\nŞehrin açık kuzey tarafına hendek kazıldı; Hz. Peygamber de kazıya katıldı. Uzayan kuşatma sırasında soğuk ve şiddetli rüzgâr müttefik ordusunu dağıttı (Ahzâb 33:9). Kurayza Yahudilerinin antlaşmayı bozması ağır bir tehlike oluşturdu.\n\n## Sonuçları\nKureyş bir daha Medine'ye saldıramadı; savaştan sonra antlaşmayı bozan Kurayza kabilesi kuşatıldı (Ahzâb 33:26–27).\n\n## İlgili ayetler\n- Ahzâb 33:9–27",
+   "madhhab": "Hendek kazma önerisinin Selmân-ı Fârisî'den geldiği yaygın bir rivayettir; kuşatmanın süresi kaynaklarda farklıdır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Megâzî",
+     "note": "Hendek gazvesi"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "33:9",
+    "33:26"
+   ]
+  },
+  {
+   "id": "siy_medine_hudeybiye",
+   "category": "siyer_medine",
+   "order": 9,
+   "title": "Hudeybiye Antlaşması",
+   "summary": "Zilkade 6 / Mart 628: Umre için çıkılan yolculuk, on yıllık bir barış antlaşmasıyla sonuçlandı.",
+   "body": "## Olayın gelişimi\nHz. Peygamber yaklaşık 1400 sahâbî ile umre niyetiyle yola çıktı; Kureyş Mekke'ye girişe izin vermedi. Hz. Osman'ın öldürüldüğü haberi üzerine Rıdvan biatı yapıldı (Fetih 48:18). Ardından antlaşma imzalandı: o yıl umre yapılmadan dönülecek, ertesi yıl umre yapılabilecek, on yıl savaş olmayacaktı (Buhârî, Şurût).\n\n## Sonuçları\nMaddeler bazı sahâbîlere ağır gelse de Kur'an antlaşmayı \"apaçık bir fetih\" olarak niteledi (Fetih 48:1). Barış ortamında İslam hızla yayıldı.\n\n## İlgili ayetler\n- Fetih 48:1–29",
+   "madhhab": "Katılımcı sayısı için 1400 civarı farklı rakamlar nakledilir.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Şurût",
+     "note": "Hudeybiye antlaşması (Misver ve Mervân rivayeti)"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "48:1",
+    "48:18"
+   ]
+  },
+  {
+   "id": "siy_medine_hayber",
+   "category": "siyer_medine",
+   "order": 10,
+   "title": "Hayber'in Fethi",
+   "summary": "7 / 628: Medine'ye karşı ittifakların merkezi olan Hayber kaleleri fethedildi.",
+   "body": "## Olayın gelişimi\nHayber, Medine'nin kuzeyinde Yahudi kabilelerinin güçlü kalelerinin bulunduğu bir vahaydı. Kuşatma sonunda kaleler fethedildi; Hz. Peygamber'in \"Sancağı yarın Allah'ı ve Resûlünü seven birine vereceğim\" buyurarak sancağı Hz. Ali'ye verdiği sahih kaynaklarda geçer (Buhârî, Megâzî).\n\n## Sonuçları\nHayber halkı topraklarında kalarak ürünün yarısını vermek şartıyla anlaşma yaptı (Buhârî, Müzâraa). Medine'ye yönelik tehdit sona erdi.",
+   "madhhab": "Fetih tarihi için Muharrem 7 yaygın kabuldür.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Megâzî",
+     "note": "Hayber gazvesi"
+    },
+    {
+     "title": "Buhârî, Sahîh, Müzâraa",
+     "note": "Hayber arazisi"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_medine_mekke_fethi",
+   "category": "siyer_medine",
+   "order": 11,
+   "title": "Mekke'nin Fethi",
+   "summary": "Ramazan 8 / Ocak 630: Mekke büyük ölçüde savaşsız fethedildi; genel af ilan edildi.",
+   "body": "## Olayın nedenleri\nKureyş'in müttefiki Benî Bekir'in, Müslümanların müttefiki Huzâa'ya saldırması ve Kureyş'in buna destek vermesiyle Hudeybiye Antlaşması bozuldu.\n\n## Olayın gelişimi\nHz. Peygamber yaklaşık on bin kişilik bir orduyla Mekke'ye yürüdü; şehre büyük ölçüde çatışmasız girildi. Kâbe'deki putları \"Hak geldi, batıl yok oldu\" (İsrâ 17:81) ayetini okuyarak kırdı (Buhârî, Megâzî).\n\n## Sonuçları\nYıllarca düşmanlık eden Mekkelilere genel af ilan edildi; Mekke halkının büyük kısmı Müslüman oldu.\n\n## İlgili ayetler\n- İsrâ 17:81\n- Nasr 110:1–3\n- Fetih 48:27",
+   "madhhab": "Fethe katılanların sayısı için on bin yaygın rakamdır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Megâzî",
+     "note": "Mekke'nin fethi"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "17:81",
+    "110:1"
+   ]
+  },
+  {
+   "id": "siy_medine_huneyn",
+   "category": "siyer_medine",
+   "order": 12,
+   "title": "Huneyn Seferi",
+   "summary": "Şevval 8 / 630: Hevâzin ve Sakîf kabilelerine karşı, ilk bozgunun ardından kazanılan zafer.",
+   "body": "## Olayın gelişimi\nSayılarına güvenen Müslümanlar Huneyn vadisinde ani bir pusuyla dağıldı; Hz. Peygamber ve yanındaki küçük bir grubun direnişiyle ordu toparlandı ve zafer kazanıldı (Tevbe 9:25–26). Ardından Taif kuşatıldı.\n\n## Sonuçları\nCi'râne'de ganimetler paylaştırıldı; Ensar'ın kırgınlığı üzerine Hz. Peygamber onlara yaptığı etkili konuşmayla gönüllerini aldı (Buhârî, Megâzî).\n\n## İlgili ayetler\n- Tevbe 9:25–27",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Megâzî",
+     "note": "Huneyn ve Taif gazveleri"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "9:25"
+   ]
+  },
+  {
+   "id": "siy_medine_tebuk",
+   "category": "siyer_medine",
+   "order": 13,
+   "title": "Tebük Seferi",
+   "summary": "Recep 9 / Ekim 630: Bizans tehdidine karşı zor şartlarda yapılan ve savaşsız sonuçlanan sefer.",
+   "body": "## Olayın gelişimi\nSıcak, kıtlık ve uzak mesafe nedeniyle \"zorluk ordusu\" (ceyşü'l-usre) diye anılan ordu Tebük'e kadar gitti; Bizans ordusuyla karşılaşma olmadı. Bölgedeki bazı kabile ve şehirlerle antlaşmalar yapıldı.\n\n## Sonuçları\nTevbe suresinin büyük kısmı bu seferle ilgilidir; mazeretsiz geri kalan üç sahâbînin tövbesi Ka'b b. Mâlik'in uzun rivayetinde anlatılır (Buhârî, Megâzî; Tevbe 9:118).\n\n## İlgili ayetler\n- Tevbe 9:38–59, 9:81–96, 9:117–118",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Megâzî",
+     "note": "Tebük gazvesi ve Ka'b b. Mâlik'in rivayeti"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "9:38",
+    "9:118"
+   ]
+  },
+  {
+   "id": "siy_medine_yayilma",
+   "category": "siyer_medine",
+   "order": 14,
+   "title": "İslam'ın Arap Yarımadası'nda Yayılması",
+   "summary": "Hicretin 9. yılında yarımadanın dört bir yanından heyetler geldi (Senetü'l-vüfûd).",
+   "body": "## Olayın gelişimi\nHudeybiye'den sonra çevre hükümdarlarına davet mektupları gönderilmişti. Mekke'nin fethinden sonra kabileler heyetler hâlinde Medine'ye gelerek Müslüman oldu. 9. yılda Hz. Ebûbekir hac emiri olarak gönderildi ve Berâe (Tevbe) suresinin ilk ayetleri ilan edildi.\n\n## Sonuçları\nArap Yarımadası'nın büyük bölümü İslam'ın hâkimiyetine girdi; insanlar \"bölük bölük\" İslam'a girdi (Nasr 110:2).\n\n## İlgili ayetler\n- Nasr 110:1–3\n- Tevbe 9:1–3",
+   "madhhab": "Gelen heyetlerin sayısı ve tarihleri kaynaklarda farklılık gösterir.",
+   "sources": [
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "110:2",
+    "9:1"
+   ]
+  },
+  {
+   "id": "siy_medine_veda_hacci",
+   "category": "siyer_medine",
+   "order": 15,
+   "title": "Veda Haccı",
+   "summary": "Zilhicce 10 / Mart 632: Hz. Peygamber'in yaptığı tek hac; haccın uygulamalarını bizzat gösterdi.",
+   "body": "## Olayın gelişimi\nOn binlerce Müslümanla Mekke'ye gitti ve haccın bütün menâsikini uygulayarak gösterdi: \"Hac ibadetinizi benden alın\" (Müslim, Hac). Arafat'ta \"Bugün dininizi kemale erdirdim\" ayeti indi (Mâide 5:3; Buhârî, Îmân).\n\n## Sonuçları\nHaccın uygulama esasları netleşti; bu hac, Hz. Peygamber'in ümmetiyle vedalaşması olarak anıldı.\n\n## İlgili ayetler\n- Mâide 5:3\n- Bakara 2:196–203",
+   "madhhab": "Katılanların sayısı için yaklaşık yüz bin gibi farklı tahminler vardır.",
+   "sources": [
+    {
+     "title": "Müslim, Sahîh, Hac",
+     "note": "Câbir b. Abdullah'ın uzun hadisi"
+    },
+    {
+     "title": "Buhârî, Sahîh, Îmân",
+     "note": "Mâide 5:3'ün Arafat'ta inişi"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "5:3",
+    "2:196"
+   ]
+  },
+  {
+   "id": "siy_medine_veda_hutbesi",
+   "category": "siyer_medine",
+   "order": 16,
+   "title": "Veda Hutbesi",
+   "summary": "Arafat ve Mina'da yapılan, insan haklarına dair temel ilkeleri içeren hutbeler.",
+   "body": "## İçeriği\nCan, mal ve namusun dokunulmaz olduğu; cahiliye dönemine ait faizin ve kan davalarının kaldırıldığı; kadınların haklarına riayet edilmesi gerektiği ve Allah'ın Kitabı'na sarılanların sapmayacağı bildirildi (Müslim, Hac). Mina'daki hutbede \"Kanlarınız ve mallarınız birbirinize haramdır\" uyarısı tekrarlandı (Buhârî, Hac).\n\n## Sonuçları\nHutbe, İslam'ın insan onuru, adalet ve kardeşlik ilkelerinin özlü bir beyanı olarak kabul edilir.",
+   "madhhab": "Hutbenin bölümleri farklı rivayetlerde parça parça gelir; tek bir metin hâlinde dolaşan bazı uzun versiyonlarda sıhhati tartışmalı ifadeler bulunur. Müslim'deki rivayette \"Allah'ın Kitabı\", bazı diğer rivayetlerde \"Kitap ve sünnet\" ifadesi geçer.",
+   "sources": [
+    {
+     "title": "Müslim, Sahîh, Hac",
+     "note": "Câbir b. Abdullah'ın hadisi"
+    },
+    {
+     "title": "Buhârî, Sahîh, Hac",
+     "note": "Mina hutbesi"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_medine_vefat",
+   "category": "siyer_medine",
+   "order": 17,
+   "title": "Hz. Muhammed'in Vefatı",
+   "summary": "Rebîülevvel 11 / Haziran 632: Medine'de, Hz. Âişe'nin odasında vefat etti.",
+   "body": "## Olayın gelişimi\nVeda Haccı'ndan döndükten bir süre sonra hastalandı; son günlerinde namazları Hz. Ebûbekir'in kıldırmasını istedi. Pazartesi günü vefat etti.\n\n## Sonuçları\nVefatı haberiyle sarsılan Müslümanlara Hz. Ebûbekir \"Kim Muhammed'e tapıyorsa bilsin ki o ölmüştür; kim Allah'a ibadet ediyorsa bilsin ki Allah diridir\" diyerek Âl-i İmrân 3:144'ü okudu (Buhârî, Megâzî). Mescid-i Nebevî'nin yanındaki odasına defnedildi.\n\n## İlgili ayetler\n- Âl-i İmrân 3:144\n- Zümer 39:30",
+   "madhhab": "Vefat günü için 12 Rebîülevvel yaygın kabuldür; kaynaklarda ayın farklı günleri de nakledilir.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Megâzî",
+     "note": "Hz. Peygamber'in hastalığı ve vefatı"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "3:144",
+    "39:30"
+   ]
+  },
+  {
+   "id": "siy_medine_miras",
+   "category": "siyer_medine",
+   "order": 18,
+   "title": "Bıraktığı Miras",
+   "summary": "Kur'an, sünnet ve onun örnekliğinde şekillenen bir ümmet.",
+   "body": "## Dinî miras\nKur'an-ı Kerim'i ve onu hayata nasıl geçireceğini gösteren sünneti bıraktı. Kendisi mal mülk miras bırakmadığını bildirmiştir (Buhârî, Ferâiz).\n\n## Toplumsal miras\nKabile bağı yerine iman kardeşliğine dayanan bir toplum, mescit merkezli eğitim, adalet ve istişare ilkeleri ile merhamet ve güzel ahlak örnekliği.\n\n## İlgili ayetler\n- Ahzâb 33:21\n- Hucurât 49:10, 49:13",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Ferâiz",
+     "note": "peygamberlerin mal miras bırakmaması"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "33:21",
+    "49:13"
+   ]
+  },
+  {
+   "id": "siy_mekke_00",
+   "category": "siyer_mekke",
+   "order": 0,
+   "title": "Mekke Dönemi: Genel Bakış",
+   "summary": "Doğumundan hicrete kadar geçen dönemin ana olayları.",
+   "body": "## Doğumu ve gençliği\nHz. Muhammed, yaygın kabule göre 571 yılında Mekke'de doğdu. Babası Abdullah o doğmadan, annesi Âmine altı yaşındayken vefat etti. Önce dedesi Abdülmuttalib, sonra amcası Ebû Tâlib onu himaye etti. Dürüstlüğü sebebiyle \"el-Emîn\" (güvenilir) diye anıldı. Yirmi beş yaşında Hz. Hatice ile evlendi.\n\n## Peygamberlik\nKırk yaşında (610) Hira mağarasında ilk vahiy geldi; ilk inen ayetler Alak suresinin başıdır. İlk iman edenler arasında Hz. Hatice, Hz. Ebû Bekir, Hz. Ali ve Zeyd b. Hârise vardır.\n\n## Zorluklar ve hicret\nDavet açıktan yapılmaya başlanınca Müslümanlar baskıya uğradı; bir kısmı Habeşistan'a hicret etti. Medineli Müslümanlarla Akabe'de yapılan biatlardan sonra Hz. Peygamber, Hz. Ebû Bekir ile birlikte 622 yılında Medine'ye hicret etti.",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, no. 3 (ilk vahiy), no. 3905 (hicret)",
+     "note": ""
+    },
+    {
+     "title": "Diyanet İslâm Ansiklopedisi, \"Muhammed\" maddesi",
+     "note": ""
+    },
+    {
+     "title": "Kur'an-ı Kerim, Alak 96:1-5; Tevbe 9:40",
+     "note": ""
+    }
+   ],
+   "quran_refs": [
+    "96:1",
+    "9:40"
+   ]
+  },
+  {
+   "id": "siy_mekke_oncesi",
+   "category": "siyer_mekke",
+   "order": 1,
+   "title": "İslam Öncesi Mekke",
+   "summary": "Kureyş'in yönettiği, Kâbe ve ticaret merkezli bir şehir (6. yüzyıl).",
+   "body": "## Tarihsel bağlam\nMekke, verimsiz bir vadide Kâbe'nin çevresinde kurulmuş bir şehirdi. Kureyş kabilesi, Kâbe'nin hizmetlerini (hacılara su ve yemek verme, anahtarların korunması) üstlenmişti ve bu ona Araplar arasında saygınlık kazandırıyordu.\n\n## Sosyal, siyasi ve dinî yapı\nMerkezî bir devlet yoktu; düzeni kabile bağları ve ileri gelenlerin meclisi (Dârünnedve) sağlıyordu. Kâbe'nin çevresinde putlar bulunuyordu; bununla birlikte Hz. İbrâhîm'in tevhid inancını sürdürmeye çalışan \"hanîf\"ler de vardı. Kureyş'in kış ve yaz ticaret yolculukları Kur'an'da anılır (Kureyş 106:1–4).\n\n## Önemli şahsiyetler\nKureyş'in Hâşimoğulları, Ümeyyeoğulları ve Mahzûmoğulları gibi kolları; Hz. Peygamber'in dedesi Abdülmuttalib.\n\n## İlgili ayetler\n- Kureyş 106:1–4\n- Fîl 105:1–5",
+   "madhhab": "Cahiliye dönemine dair bilgilerin önemli bir kısmı sonraki dönem tarih ve edebiyat kaynaklarına dayanır.",
+   "sources": [
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "106:1",
+    "105:1"
+   ]
+  },
+  {
+   "id": "siy_mekke_dogum",
+   "category": "siyer_mekke",
+   "order": 2,
+   "title": "Hz. Muhammed'in Doğumu",
+   "summary": "Fil Yılı'nda Mekke'de doğdu; yaygın kabule göre 571.",
+   "body": "## Tarihsel bağlam\nDoğumu, Habeş valisi Ebrehe'nin Kâbe'yi yıkmak için Mekke'ye yürüdüğü ve başarısız olduğu Fil Yılı'na denk gelir (Fîl 105). Babası Abdullah, o doğmadan önce vefat etmişti.\n\n## Olayın gelişimi\nAnnesi Âmine bint Vehb'dir; adını dedesi Abdülmuttalib koydu. Hz. Peygamber, pazartesi günü doğduğunu bizzat bildirmiştir (Müslim, Sıyâm).\n\n## Sonuçları\nKureyş'in Hâşimoğulları kolunda, yetim olarak dünyaya geldi; bu durum Kur'an'da da hatırlatılır (Duhâ 93:6).\n\n## İlgili ayetler\n- Fîl 105:1–5\n- Duhâ 93:6",
+   "madhhab": "Doğum yılı için 570 ve 571 gibi farklı hesaplar vardır; 12 Rebîülevvel tarihi yaygın bir kabuldür, ancak kaynaklarda başka günler de nakledilir.",
+   "sources": [
+    {
+     "title": "Müslim, Sahîh, Sıyâm",
+     "note": "pazartesi orucuyla ilgili hadis"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "105:1",
+    "93:6"
+   ]
+  },
+  {
+   "id": "siy_mekke_cocukluk",
+   "category": "siyer_mekke",
+   "order": 3,
+   "title": "Çocukluk ve Gençlik Yılları",
+   "summary": "Süt anne yanında, annesini ve dedesini kaybederek, amcası Ebû Tâlib'in himayesinde büyüdü.",
+   "body": "## Olayın gelişimi\nMekke geleneğine göre süt annesi Halîme'nin yanında Benî Sa'd yurdunda büyüdü. Altı yaşında annesini Ebvâ'da, sekiz yaşında dedesi Abdülmuttalib'i kaybetti; amcası Ebû Tâlib onu himayesine aldı. Gençliğinde çobanlık yaptığını kendisi bildirmiştir (Buhârî, İcâre).\n\n## Önemli şahsiyetler\nHalîme es-Sa'diyye, Ümmü Eymen, Abdülmuttalib, Ebû Tâlib.\n\n## Sonuçları\nDürüstlüğüyle tanındı ve \"el-Emîn\" (güvenilir) diye anıldı. Haksızlığa uğrayanları korumak için kurulan Hılfü'l-fudûl antlaşmasında bulundu.\n\n## İlgili ayetler\n- Duhâ 93:6–8",
+   "madhhab": "Amcasıyla Şam'a yaptığı yolculukta rahip Bahîrâ ile karşılaştığına dair rivayetin sıhhati tartışmalıdır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, İcâre",
+     "note": "peygamberlerin çobanlık yaptığına dair hadis"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "93:6"
+   ]
+  },
+  {
+   "id": "siy_mekke_aile",
+   "category": "siyer_mekke",
+   "order": 4,
+   "title": "Ailesi ve Soyu",
+   "summary": "Kureyş kabilesinin Hâşimoğulları kolundan; soyu Hz. İsmâil'e dayanır.",
+   "body": "## Soyu\nMuhammed b. Abdullah b. Abdülmuttalib b. Hâşim b. Abdümenâf şeklinde Kureyş'e ulaşır. Annesi Âmine, Kureyş'in Zühreoğulları kolundandır.\n\n## Ailesi\nHz. Hatice'den Kāsım, Zeyneb, Rukıyye, Ümmü Külsûm, Fâtıma ve Abdullah; Mâriye'den İbrâhîm adında çocukları oldu. Fâtıma dışındaki çocukları kendisinden önce vefat etti.\n\n## Sonuçları\nEhl-i beyt kavramı ve Hz. Fâtıma'nın soyu İslam tarihinde özel bir yere sahiptir.",
+   "madhhab": "Erkek çocuklarının sayısı ve isimleri (Abdullah'ın Tayyib ve Tâhir lakapları gibi) konusunda rivayetler farklıdır.",
+   "sources": [
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_mekke_hatice",
+   "category": "siyer_mekke",
+   "order": 5,
+   "title": "Hz. Hatice ile Evliliği",
+   "summary": "25 yaşında, ticaretini yürüttüğü Hz. Hatice ile evlendi (yaklaşık 595).",
+   "body": "## Tarihsel bağlam\nHz. Hatice, Mekke'nin saygın ve varlıklı bir tüccarıydı. Hz. Muhammed onun ticaret kervanını Şam'a götürdü; dürüstlüğü Hatice'nin evlilik teklifine vesile oldu.\n\n## Olayın gelişimi\nEvlilik amcası Ebû Tâlib'in de bulunduğu bir törenle gerçekleşti. Hz. Hatice hayatta olduğu sürece başka bir hanımla evlenmedi.\n\n## Sonuçları\nHz. Hatice ilk vahiyde onu teselli etti ve ilk iman eden kişi oldu. Cebrâil'in Hatice'ye Allah'ın selamını getirdiği sahih kaynaklarda nakledilir (Buhârî, Menâkıbü'l-ensâr; Müslim, Fezâilü's-sahâbe).",
+   "madhhab": "Hz. Hatice'nin evlilik sırasındaki yaşı için yaygın rivayet 40'tır; 28 olduğunu bildiren rivayetler de vardır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Menâkıbü'l-ensâr",
+     "note": "Hz. Hatice'nin faziletleri"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_mekke_ilk_vahiy",
+   "category": "siyer_mekke",
+   "order": 6,
+   "title": "İlk Vahiy",
+   "summary": "610 yılı Ramazan ayında Hira mağarasında Alak suresinin ilk ayetleri indi.",
+   "body": "## Tarihsel bağlam\nPeygamberlikten önce zaman zaman Hira mağarasına çekilip ibadet ediyordu (tehannüs).\n\n## Olayın gelişimi\nMelek gelip \"Oku!\" dedi; Alak suresinin ilk beş ayeti indi (Alak 96:1–5). Korku içinde eve dönünce Hz. Hatice onu teselli etti ve amcasının oğlu Varaka b. Nevfel'e götürdü. Olay Hz. Âişe'nin rivayetiyle Buhârî'nin ilk bölümünde anlatılır (Bed'ü'l-vahy).\n\n## Sonuçları\nKur'an'ın inişi başladı; nüzul yaklaşık 23 yıl sürdü.\n\n## İlgili ayetler\n- Alak 96:1–5\n- Kadr 97:1\n- Bakara 2:185",
+   "madhhab": "İlk vahyin Ramazan ayında olduğu Kur'an'a dayanır (Bakara 2:185); ayın hangi gecesi olduğu kesin değildir.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Bed'ü'l-vahy",
+     "note": "Hz. Âişe'nin rivayeti"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "96:1",
+    "97:1",
+    "2:185"
+   ]
+  },
+  {
+   "id": "siy_mekke_nubuvvet",
+   "category": "siyer_mekke",
+   "order": 7,
+   "title": "Peygamberliğin Başlangıcı",
+   "summary": "Vahyin bir süre kesilmesinin ardından Müddessir suresiyle tebliğ görevi başladı.",
+   "body": "## Olayın gelişimi\nİlk vahiyden sonra vahiy bir süre kesildi (fetretü'l-vahy). Ardından Müddessir suresinin ilk ayetleri indi: \"Kalk ve uyar!\" (Müddessir 74:1–2). Bu ayetler davet görevinin başlangıcı kabul edilir (Buhârî, Bed'ü'l-vahy).\n\n## Sonuçları\nTebliğ önce yakın çevreye yöneldi; tevhid, ahiret ve ahlak ilk ayetlerin ana konularıdır.\n\n## İlgili ayetler\n- Müddessir 74:1–7\n- Duhâ 93:1–11",
+   "madhhab": "Fetret döneminin süresi rivayetlerde farklıdır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Bed'ü'l-vahy",
+     "note": "Câbir b. Abdullah'ın rivayeti"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "74:1",
+    "93:1"
+   ]
+  },
+  {
+   "id": "siy_mekke_ilk_muslumanlar",
+   "category": "siyer_mekke",
+   "order": 8,
+   "title": "İlk Müslümanlar",
+   "summary": "Hz. Hatice, Hz. Ali, Zeyd b. Hârise ve Hz. Ebûbekir ilk iman edenlerdendir.",
+   "body": "## Olayın gelişimi\nİlk iman edenler Hz. Peygamber'in en yakınlarıydı. Hz. Ebûbekir'in davetiyle Osman b. Affân, Zübeyr b. Avvâm, Abdurrahman b. Avf, Sa'd b. Ebû Vakkās ve Talha b. Ubeydullah Müslüman oldu.\n\n## Önemli şahsiyetler\nHz. Hatice, Hz. Ali, Zeyd b. Hârise, Hz. Ebûbekir, Bilâl-i Habeşî.\n\n## Sonuçları\nToplumun farklı kesimlerinden — zengin tüccarlardan kölelere kadar — insanların iman etmesi, İslam'ın kabile ve sınıf ayrımını aşan karakterini gösterdi.",
+   "madhhab": "\"İlk Müslüman\" konusunda farklı rivayetler vardır; kaynaklar bunları kadınlardan Hatice, çocuklardan Ali, hür erkeklerden Ebûbekir, azatlılardan Zeyd şeklinde uzlaştırır.",
+   "sources": [
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_mekke_gizli_davet",
+   "category": "siyer_mekke",
+   "order": 9,
+   "title": "Gizli Davet Dönemi",
+   "summary": "Yaklaşık üç yıl süren, yakın çevreye yönelik davet (610–613).",
+   "body": "## Olayın gelişimi\nDavet güvenilir kişilerle sınırlı tutuldu. Müslümanlar, Safâ tepesi yakınındaki Erkam b. Ebü'l-Erkam'ın evinde (Dârü'l-Erkam) toplanarak Kur'an öğrendi ve ibadet etti.\n\n## Sonuçları\nKüçük ama sağlam bir topluluk oluştu; açık davete geçildiğinde bu çekirdek kadro baskılara direnç gösterdi.",
+   "madhhab": "Gizli davet döneminin süresi için üç yıl yaygın bir kabuldür; kaynaklarda farklılık vardır.",
+   "sources": [
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_mekke_acik_davet",
+   "category": "siyer_mekke",
+   "order": 10,
+   "title": "Açık Davet Dönemi",
+   "summary": "\"En yakın akrabanı uyar\" emriyle davet açıkça yapılmaya başlandı (yaklaşık 613).",
+   "body": "## Olayın gelişimi\nŞuarâ 26:214 ayetinin inmesiyle Hz. Peygamber Safâ tepesine çıkıp Kureyş kollarını çağırdı ve onları uyardı; amcası Ebû Leheb ona sert tepki gösterdi ve Tebbet suresi indi (Buhârî, Tefsîr). \"Sana emrolunanı açıkça ilan et\" ayeti de bu dönemle ilişkilidir (Hicr 15:94).\n\n## Sonuçları\nDavetin açık hâle gelmesiyle Kureyş'in muhalefeti örgütlü bir düşmanlığa dönüştü.\n\n## İlgili ayetler\n- Şuarâ 26:214\n- Hicr 15:94\n- Tebbet 111:1–5",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Tefsîr",
+     "note": "Şuarâ ve Tebbet surelerinin tefsiri"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "26:214",
+    "15:94",
+    "111:1"
+   ]
+  },
+  {
+   "id": "siy_mekke_baskilar",
+   "category": "siyer_mekke",
+   "order": 11,
+   "title": "Müşriklerin Baskıları",
+   "summary": "Alay, iftira, uzlaşma teklifleri ve Ebû Tâlib üzerinde baskı.",
+   "body": "## Olayın gelişimi\nMüşrikler önce alay ve iftiraya başvurdu; Hz. Peygamber'i sihirbaz, kâhin, şair veya mecnun diye nitelediler (Zâriyât 51:52; Tûr 52:29–30). Davetten vazgeçmesi için mal ve makam teklif ettiler ve Ebû Tâlib'in himayesini kaldırmasını istediler.\n\n## Sonuçları\nHz. Peygamber davetten vazgeçmedi. Kâfirûn suresi dinde uzlaşma tekliflerine verilmiş kesin bir cevap olarak anlaşılır.\n\n## İlgili ayetler\n- Zâriyât 51:52\n- Tûr 52:29–30\n- Kâfirûn 109:1–6",
+   "madhhab": "Kâfirûn suresinin belirli bir uzlaşma teklifi üzerine indiğine dair nüzul rivayeti vardır; rivayetin ayrıntıları kaynaklarda farklıdır.",
+   "sources": [
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "51:52",
+    "52:29",
+    "109:1"
+   ]
+  },
+  {
+   "id": "siy_mekke_eziyetler",
+   "category": "siyer_mekke",
+   "order": 12,
+   "title": "Müslümanlara Yapılan Eziyetler",
+   "summary": "Özellikle himayesiz Müslümanlar ağır işkencelere maruz kaldı.",
+   "body": "## Olayın gelişimi\nBilâl-i Habeşî, Habbâb b. Eret, Ammâr b. Yâsir ve anne babası ağır işkence gördü; Sümeyye İslam'ın ilk şehidi oldu. Hz. Peygamber de eziyetlere uğradı; Kâbe'de secdedeyken üzerine işkembe atıldığı sahih kaynaklarda anlatılır (Buhârî, Vudû').\n\n## Önemli şahsiyetler\nBilâl, Ammâr, Yâsir, Sümeyye, Habbâb; köleleri satın alıp azat eden Hz. Ebûbekir.\n\n## Sonuçları\nEziyetler, Habeşistan'a hicretin başlıca sebeplerinden oldu.\n\n## İlgili ayetler\n- Nahl 16:106",
+   "madhhab": "Nahl 16:106'nın Ammâr b. Yâsir hakkında indiği nüzul rivayeti olarak nakledilir.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Vudû'",
+     "note": "secdedeki Peygamber'e eziyet"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "16:106"
+   ]
+  },
+  {
+   "id": "siy_mekke_habesistan",
+   "category": "siyer_mekke",
+   "order": 13,
+   "title": "Habeşistan Hicretleri",
+   "summary": "615 ve sonrasında Müslümanların bir kısmı adil hükümdar Necâşî'ye sığındı.",
+   "body": "## Tarihsel bağlam\nBaskılar artınca Hz. Peygamber, Müslümanlara \"kimseye zulmedilmeyen\" bir hükümdarın ülkesi olan Habeşistan'a gitmelerini tavsiye etti.\n\n## Olayın gelişimi\nPeygamberliğin beşinci yılında, aralarında Hz. Osman ve Rukıyye'nin de bulunduğu küçük bir grup gitti; daha sonra Ca'fer b. Ebû Tâlib'in de bulunduğu daha büyük bir grup ikinci hicreti yaptı. Kureyş elçileri onları geri istedi; Ca'fer'in Necâşî'nin huzurunda yaptığı konuşma ve Meryem suresinden okuduğu ayetler üzerine Necâşî Müslümanları teslim etmedi.\n\n## Sonuçları\nMüslümanlar güvenli bir sığınak buldu; bu, İslam tarihinin ilk hicretidir.\n\n## İlgili ayetler\n- Meryem 19:16–36 (Necâşî'nin huzurunda okunduğu rivayet edilir)",
+   "madhhab": "Hicret edenlerin sayıları rivayetlerde farklıdır. Ca'fer'in konuşmasını Ümmü Seleme'den nakleden rivayet Ahmed b. Hanbel'in Müsned'inde yer alır.",
+   "sources": [
+    {
+     "title": "Ahmed b. Hanbel, el-Müsned",
+     "note": "Ümmü Seleme rivayeti"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "19:16"
+   ]
+  },
+  {
+   "id": "siy_mekke_boykot",
+   "category": "siyer_mekke",
+   "order": 14,
+   "title": "Boykot Yılları",
+   "summary": "Hâşimoğulları ve Muttaliboğulları yaklaşık üç yıl boykot edildi (616/617–619).",
+   "body": "## Olayın gelişimi\nKureyş, Hz. Peygamber'i korumaktan vazgeçmeyen Hâşimoğulları ve Muttaliboğulları ile alışverişi ve evlenmeyi yasaklayan bir antlaşma yaptı ve bunu Kâbe'ye astı. Boykot edilenler Ebû Tâlib mahallesinde (Şi'b-i Ebî Tâlib) ağır yoksulluk içinde yaşadı.\n\n## Sonuçları\nKureyş içinden bazı vicdan sahiplerinin girişimiyle boykot sona erdi; ancak bu yıllar Hz. Hatice ve Ebû Tâlib'i çok yıprattı.",
+   "madhhab": "Boykotun başlangıç yılı ve süresi rivayetlerde farklıdır; boykot belgesini güvelerin yediğine dair anlatım rivayete dayanır.",
+   "sources": [
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_mekke_huzun",
+   "category": "siyer_mekke",
+   "order": 15,
+   "title": "Hüzün Yılı",
+   "summary": "619'da amcası Ebû Tâlib ve eşi Hz. Hatice kısa arayla vefat etti.",
+   "body": "## Olayın gelişimi\nBoykotun bitiminden kısa süre sonra önce Ebû Tâlib, ardından Hz. Hatice vefat etti.\n\n## Sonuçları\nHz. Peygamber hem en büyük destekçisini hem de kabile içindeki koruyucusunu kaybetti; müşriklerin baskısı arttı. Bu yıl sonraki kaynaklarda \"hüzün yılı\" (âmü'l-hüzn) diye anılır.",
+   "madhhab": "İki vefat arasındaki süre için farklı rivayetler vardır; \"hüzün yılı\" adlandırması sonraki siyer kaynaklarına aittir.",
+   "sources": [
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_mekke_taif",
+   "category": "siyer_mekke",
+   "order": 16,
+   "title": "Taif Yolculuğu",
+   "summary": "619'da Sakîf kabilesini davet etti; reddedildi ve taşlandı.",
+   "body": "## Olayın gelişimi\nZeyd b. Hârise ile Taif'e giderek Sakîf'in ileri gelenlerini İslam'a ve kendisine destek olmaya çağırdı; reddedildi ve şehrin çocukları ve köleleri tarafından taşlandı. Dönüşte dağlar meleğinin onları cezalandırma teklifine \"Ben Allah'ın onların soyundan yalnız O'na ibadet eden kimseler çıkarmasını umarım\" diye karşılık verdiği sahih kaynaklarda nakledilir (Buhârî, Bed'ü'l-halk; Müslim, Cihâd).\n\n## Sonuçları\nMekke'ye Mut'im b. Adî'nin himayesiyle girebildi. Taif halkı daha sonra 9. yılda Müslüman oldu.",
+   "madhhab": "Yolculuğun ayrıntıları ve dönüşte cinlerin Kur'an dinlediği olayın (Ahkâf 46:29) bu yolculukla ilişkisi kaynaklarda farklı değerlendirilir.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Bed'ü'l-halk",
+     "note": ""
+    },
+    {
+     "title": "Müslim, Sahîh, Cihâd ve's-siyer",
+     "note": ""
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_mekke_isra_mirac",
+   "category": "siyer_mekke",
+   "order": 17,
+   "title": "İsra ve Miraç",
+   "summary": "Hicretten önce Mescid-i Haram'dan Mescid-i Aksâ'ya ve oradan göklere yapılan yolculuk; beş vakit namaz farz kılındı.",
+   "body": "## Olayın gelişimi\nİsrâ, Mescid-i Haram'dan Mescid-i Aksâ'ya gece yolculuğudur (İsrâ 17:1). Miraç ise oradan semaya yükseliştir; Necm suresinin 13–18. ayetleri bununla ilişkilendirilir. Bu yolculukta beş vakit namaz farz kılındı (Buhârî, Salât; Müslim, Îmân).\n\n## Sonuçları\nMüşrikler olayı alay konusu yaptı; Hz. Ebûbekir'in tereddütsüz tasdiki ona \"Sıddîk\" lakabının verilmesine vesile oldu.\n\n## İlgili ayetler\n- İsrâ 17:1\n- Necm 53:1–18",
+   "madhhab": "Tarihi kesin değildir; Recep ayının 27. gecesi yaygın bir kabuldür. Âlimlerin çoğunluğu yolculuğun ruh ve bedenle, uyanıkken gerçekleştiği görüşündedir; farklı görüşler de vardır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Salât",
+     "note": "namazın farz kılınışı"
+    },
+    {
+     "title": "Müslim, Sahîh, Îmân",
+     "note": "İsrâ hadisi"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "17:1",
+    "53:13"
+   ]
+  },
+  {
+   "id": "siy_mekke_akabe",
+   "category": "siyer_mekke",
+   "order": 18,
+   "title": "Akabe Biatları",
+   "summary": "621 ve 622'de Medineli Müslümanlar Mina'daki Akabe'de Hz. Peygamber'e biat etti.",
+   "body": "## Olayın gelişimi\nBirinci Akabe'de (621) on iki Medineli; şirk koşmama, hırsızlık ve zina yapmama, çocuklarını öldürmeme ve iftira etmeme üzerine biat etti (Buhârî, Îmân). Mus'ab b. Umeyr onlara Kur'an öğretmek üzere Medine'ye gönderildi. İkinci Akabe'de (622) yetmişi aşkın Medineli, Hz. Peygamber'i kendi canlarını korudukları gibi korumaya söz verdi.\n\n## Sonuçları\nMedine'ye hicretin yolu açıldı.",
+   "madhhab": "İkinci Akabe'deki katılımcı sayısı için yaygın rivayet 73 erkek ve 2 kadındır.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Îmân",
+     "note": "Ubâde b. Sâmit'in rivayeti"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": []
+  },
+  {
+   "id": "siy_mekke_hicret_hazirlik",
+   "category": "siyer_mekke",
+   "order": 19,
+   "title": "Hicret Hazırlıkları",
+   "summary": "Müslümanlar gruplar hâlinde Medine'ye göç etti; Kureyş Hz. Peygamber'i öldürmeyi kararlaştırdı.",
+   "body": "## Olayın gelişimi\nMüslümanlar gizlice ve küçük gruplar hâlinde Medine'ye gitti. Kureyş, Dârünnedve'de Hz. Peygamber'i öldürmeye karar verdi (Enfâl 8:30). Hz. Peygamber, Hz. Ebûbekir ile yol hazırlığı yaptı; Hz. Ali onun yatağında yattı ve emanetleri sahiplerine iade etmek için Mekke'de kaldı.\n\n## Sonuçları\nPlan, Hz. Peygamber'in evden fark edilmeden çıkmasıyla boşa çıktı.\n\n## İlgili ayetler\n- Enfâl 8:30",
+   "madhhab": "",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Menâkıbü'l-ensâr",
+     "note": "Hz. Âişe'nin hicret rivayeti"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "8:30"
+   ]
+  },
+  {
+   "id": "siy_mekke_hicret",
+   "category": "siyer_mekke",
+   "order": 20,
+   "title": "Medine'ye Hicret",
+   "summary": "622'de Hz. Ebûbekir ile Sevr mağarası üzerinden Medine'ye hicret etti.",
+   "body": "## Olayın gelişimi\nSevr mağarasında üç gün kaldılar; takipçiler mağaranın ağzına kadar geldiğinde Hz. Peygamber \"Üzülme, Allah bizimle beraberdir\" dedi (Tevbe 9:40). Ardından sahil yolunu izleyerek Kubâ'ya ulaştılar.\n\n## Sonuçları\nHicret, İslam toplumunun ve devletinin kuruluşunun başlangıcı oldu. Hz. Ömer döneminde hicret yılı, Hicri takvimin başlangıcı olarak kabul edildi.\n\n## İlgili ayetler\n- Tevbe 9:40",
+   "madhhab": "Kubâ'ya varış tarihi için Rebîülevvel ayının farklı günleri (ör. 8 veya 12) nakledilir; Eylül 622 yaygın kabuldür.",
+   "sources": [
+    {
+     "title": "Buhârî, Sahîh, Menâkıbü'l-ensâr",
+     "note": "Hz. Âişe'nin hicret rivayeti"
+    },
+    {
+     "title": "İbn Hişâm, es-Sîretü'n-nebeviyye",
+     "note": "İbn İshâk rivayeti"
+    },
+    {
+     "title": "İbn Sa'd, et-Tabakātü'l-kübrâ",
+     "note": ""
+    },
+    {
+     "title": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi (TDV İA)",
+     "note": "MUHAMMED maddesi"
+    }
+   ],
+   "quran_refs": [
+    "9:40"
+   ]
+  }
+ ]
+}

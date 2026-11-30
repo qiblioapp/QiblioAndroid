@@ -1,0 +1,35 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Premium{% endblock %}{% block heading %}Premium ve abonelikler{% endblock %}
+{% block content %}
+<section class="card">
+  <h2>Yapılandırma</h2>
+  <dl class="kv">
+    <dt>Google Play doğrulaması</dt><dd>{% if cfg.play_configured %}<span class="ok">Hazır</span> (paket: {{ cfg.play_package_name }}){% else %}<span class="warn">Yapılandırılmadı</span> — PLAY_PACKAGE_NAME ve PLAY_SERVICE_ACCOUNT_FILE gerekli. Bu durumda uygulamada satın alma açılmaz.{% endif %}</dd>
+    <dt>Test satın alımları</dt><dd>{{ 'Kabul ediliyor (yalnızca test sunucusunda kullanın)' if cfg.allow_test_purchases else 'Reddediliyor (canlı ortam)' }}</dd>
+    <dt>Premium satışı</dt><dd>{{ 'Açık' if enabled else 'Kapalı' }} <a href="{{ url_for('admin.settings') }}">(Ayarlar)</a></dd>
+    <dt>Ürünler</dt><dd>{% for p in products %}<code>{{ p.id }}</code> ({{ p.period }}) {% endfor %}</dd>
+    <dt>Premium özellikler</dt><dd>{% for f in features %}{{ feature_labels.get(f, f) }}{{ ', ' if not loop.last }}{% else %}—{% endfor %}</dd>
+  </dl>
+  <p class="muted small">Namaz vakitleri, kıble, Kur'an, dualar ve temel ibadet takibi her zaman ücretsizdir.</p>
+</section>
+<section class="card"><h2>Abonelikler</h2>
+  <table><tr><th>Kullanıcı</th><th>Ürün</th><th>Durum</th><th>Bitiş</th><th>Yenileme</th><th>Test</th><th>Son doğrulama</th><th></th></tr>
+  {% for p in rows %}<tr><td>{{ p.email or '(silinmiş hesap)' }}</td><td>{{ p.product_id }}</td><td><code>{{ p.state }}</code></td><td>{{ fmt_ts(p.expires_at) }}{% if p.expires_at and p.expires_at < now %} <span class="badge s-archived">bitti</span>{% endif %}</td><td>{{ 'Otomatik' if p.auto_renewing else 'Kapalı' }}</td><td>{{ 'Evet' if p.is_test else 'Hayır' }}</td><td>{{ fmt_ts(p.last_verified_at) }}</td>
+    <td><form method="post" action="{{ url_for('admin.premium_verify', pid=p.id) }}">{{ csrf() }}<button class="link" type="submit">Yeniden doğrula</button></form></td></tr>
+  {% else %}<tr><td colspan="8" class="muted">Henüz satın alma yok.</td></tr>{% endfor %}</table>
+</section>
+<section class="card"><h2>Ödemesiz yetkiler (destek / test)</h2>
+  <table><tr><th>Kullanıcı</th><th>Gerekçe</th><th>Veren</th><th>Bitiş</th><th>Durum</th><th></th></tr>
+  {% for gr in grants %}<tr><td>{{ gr.email }}</td><td>{{ gr.reason }}</td><td>{{ gr.granted_by_name or '—' }}</td><td>{{ fmt_ts(gr.expires_at) if gr.expires_at else 'Süresiz' }}</td><td>{{ 'Geri alındı' if gr.revoked_at else 'Etkin' }}</td>
+    <td>{% if not gr.revoked_at and can('premium.grant') %}<form method="post" action="{{ url_for('admin.premium_revoke', gid=gr.id) }}">{{ csrf() }}<button class="link danger" type="submit">Geri al</button></form>{% endif %}</td></tr>
+  {% else %}<tr><td colspan="6" class="muted">Yetki yok.</td></tr>{% endfor %}</table>
+  {% if can('premium.grant') %}
+  <form method="post" action="{{ url_for('admin.premium_grant') }}" class="stack narrow">{{ csrf() }}
+    <div class="row2"><label class="field"><span>Kullanıcı e-postası</span><input type="email" name="email" required></label><label class="field"><span>Gün (0 = süresiz)</span><input type="number" name="days" min="0" max="3650" value="30"></label></div>
+    <label class="field"><span>Gerekçe</span><input name="reason" required placeholder="ör. destek talebi #123, beta test"></label>
+    <label class="field"><span>Şifreniz</span><input type="password" name="current_password" required></label>
+    <button class="btn" type="submit">Yetki tanımla</button>
+    <small class="help">Bu bir satın alma değildir; kullanıcının hesabında "yönetici tarafından tanımlandı" olarak görünür ve kayıt altına alınır.</small></form>
+  {% endif %}
+</section>
+{% endblock %}

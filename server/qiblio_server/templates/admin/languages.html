@@ -1,0 +1,23 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Diller{% endblock %}{% block heading %}Diller{% endblock %}
+{% block content %}
+<section class="card">
+  <table><tr><th>Kod</th><th>Ad</th><th>Yerel ad</th><th>Yön</th><th>Yayındaki içerik</th><th>Durum</th></tr>
+  {% for l in rows %}<tr><td><code>{{ l.code }}</code></td><td>{{ l.name }}</td><td>{{ l.native_name }}</td><td>{{ 'Sağdan sola' if l.rtl else 'Soldan sağa' }}</td><td>{{ l.published }}</td><td>{{ 'Etkin' if l.enabled else 'Kapalı' }}</td></tr>{% endfor %}
+  </table>
+</section>
+{% if can('languages.manage') %}
+<section class="card narrow"><h2>Dil ekle / güncelle</h2>
+  <form method="post" class="stack">{{ csrf() }}
+    <div class="row2"><label class="field"><span>ISO 639 kodu</span><input name="code" pattern="[a-z]{2,3}" placeholder="ör. sw" required></label>
+    <label class="field"><span>Sıra</span><input type="number" name="sort" value="100"></label></div>
+    <div class="row2"><label class="field"><span>Ad (İngilizce)</span><input name="name" placeholder="Swahili" required></label>
+    <label class="field"><span>Yerel ad</span><input name="native_name" placeholder="Kiswahili" required></label></div>
+    <label class="check"><input type="checkbox" name="rtl" value="1"> Sağdan sola yazılır (Arapça, Urduca, Farsça…)</label>
+    <label class="check"><input type="checkbox" name="enabled" value="1" checked> Etkin (içerik dili olarak seçilebilir)</label>
+    <button class="btn primary" type="submit">Kaydet</button>
+  </form>
+  <p class="muted small">Bu liste, panelde içerik yazılabilecek dilleri belirler. Uygulama arayüzüne yeni dil eklemek için uygulama projesinde çeviri dosyası eklenip yeni sürüm yayınlanmalıdır.</p>
+</section>
+{% endif %}
+{% endblock %}

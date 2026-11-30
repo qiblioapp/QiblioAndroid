@@ -1,0 +1,23 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Giriş{% endblock %}
+{% block auth %}
+<div class="auth-card">
+  <div class="auth-brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M40 10a22 22 0 1 0 14 39A18 18 0 1 1 40 10z" fill="currentColor"/><path d="M46 22l2.4 5 5.5.8-4 3.9.9 5.4-4.8-2.6-4.9 2.6.9-5.4-3.9-3.9 5.4-.8z" fill="currentColor"/></svg>
+    <h1>Qıblio Yönetim Paneli</h1>
+  </div>
+  {% if no_admins %}
+    <div class="flash info">Henüz yönetici hesabı yok. Sunucuda şu komutla ilk süper yöneticiyi oluşturun:<br>
+      <code>docker compose exec server flask --app wsgi create-admin</code></div>
+  {% else %}
+    {% if error %}<div class="flash error">{{ error }}</div>{% endif %}
+    <form method="post" class="stack">
+      {{ csrf() }}
+      <label class="field"><span>Kullanıcı adı</span><input name="username" autocomplete="username" required autofocus></label>
+      <label class="field"><span>Şifre</span><input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn primary wide" type="submit">Giriş yap</button>
+    </form>
+    <p class="muted small">Bu panel yalnızca yetkili yöneticiler içindir. Tüm girişler kayıt altına alınır.</p>
+  {% endif %}
+</div>
+{% endblock %}

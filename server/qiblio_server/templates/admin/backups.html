@@ -1,0 +1,32 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Yedekleme{% endblock %}{% block heading %}Yedekleme ve dışa aktarma{% endblock %}
+{% block content %}
+<div class="grid2">
+<section class="card"><h2>Veritabanı yedekleri</h2>
+  <form method="post" action="{{ url_for('admin.backup_create') }}">{{ csrf() }}<button class="btn primary" type="submit">Şimdi yedek al</button></form>
+  <p class="muted small">Yedekler sunucuda <code>{{ backup_dir }}</code> klasöründe tutulur. Düzenli olarak indirip sunucu dışında saklayın. Şifreli alanlar (eşitleme verisi, 2FA, satın alma jetonları) yalnızca aynı QIBLIO_DATA_KEY ile okunabilir.</p>
+  <table><tr><th>Dosya</th><th>Boyut</th><th>Tarih</th><th></th></tr>
+  {% for b in rows %}<tr><td><code>{{ b.name }}</code></td><td>{{ fmt_size(b.size) }}</td><td>{{ fmt_ts(b.mtime) }}</td><td><a href="{{ url_for('admin.backup_download', name=b.name) }}">İndir</a></td></tr>{% else %}<tr><td colspan="4" class="muted">Henüz yedek yok.</td></tr>{% endfor %}</table>
+</section>
+<section class="card"><h2>İçerik dışa / içe aktarma</h2>
+  <p><a class="btn" href="{{ url_for('admin.export_content') }}">İçerikleri JSON olarak indir</a></p>
+  {% if can('content.import') %}
+  <form method="post" action="{{ url_for('admin.import_content') }}" enctype="multipart/form-data" class="stack">{{ csrf() }}
+    <label class="field"><span>İçe aktarılacak JSON dosyası</span><input type="file" name="file" accept="application/json,.json" required></label>
+    <button class="btn" type="submit">İçe aktar (İncelemede olarak)</button></form>
+  <p class="muted small">İçe aktarılan içerikler asla doğrudan yayınlanmaz; onay kuyruğuna düşer. Var olan içerikler değiştirilmez.</p>
+  {% endif %}
+  {% if can('backup.restore') %}
+  <h2>Yedekten geri yükle</h2>
+  <form method="post" action="{{ url_for('admin.backup_restore') }}" enctype="multipart/form-data" class="danger-box stack" data-confirm="Tüm mevcut veriler seçilen yedekle değiştirilecek. Devam edilsin mi?">{{ csrf() }}
+    <label class="field"><span>Sunucudaki yedek</span><select name="name"><option value="">— Seçin —</option>{% for b in rows %}<option value="{{ b.name }}">{{ b.name }}</option>{% endfor %}</select></label>
+    <label class="field"><span>veya bilgisayarınızdan .db dosyası</span><input type="file" name="file" accept=".db"></label>
+    <label class="field"><span>Şifreniz</span><input type="password" name="current_password" required></label>
+    <label class="field"><span>Onay için GERİ YÜKLE yazın</span><input name="confirm" autocomplete="off" required></label>
+    <button class="btn danger" type="submit">Geri yükle</button>
+    <small class="help">Geri yüklemeden önce mevcut verinin otomatik güvenlik yedeği alınır. İşlemden sonra yeniden giriş yapmanız gerekir.</small>
+  </form>
+  {% endif %}
+</section>
+</div>
+{% endblock %}

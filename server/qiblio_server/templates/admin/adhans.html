@@ -1,0 +1,11 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import badge with context %}
+{% block title %}Ezan sesleri{% endblock %}{% block heading %}Ezan sesleri{% endblock %}
+{% block content %}
+<section class="card">
+  <p>Yalnızca lisansı açıkça belli olan (CC0, CC BY, CC BY-SA, kamu malı, kendi kaydınız veya yazılı izin) ezan kayıtlarını ekleyin. Kaynak sayfası ve atıf metni zorunludur; uygulama atfı kullanıcıya gösterir.</p>
+  <p><a class="btn primary" href="{{ url_for('admin.adhan_form') }}">+ Ezan sesi ekle</a></p>
+  <table><tr><th>Başlık</th><th>Okuyan</th><th>Lisans</th><th>Dosya</th><th>Durum</th></tr>
+  {% for a in rows %}<tr><td><a href="{{ url_for('admin.adhan_form', aid=a.id) }}">{{ a.title }}</a></td><td>{{ a.reciter or '—' }}</td><td>{{ a.license }}</td><td>{{ fmt_size(a.size) if a.filename else ('harici bağlantı' if a.external_url else '—') }}</td><td>{{ badge(a.status) }}</td></tr>
+  {% else %}<tr><td colspan="5" class="muted">Kayıt yok.</td></tr>{% endfor %}</table>
+</section>
+{% endblock %}

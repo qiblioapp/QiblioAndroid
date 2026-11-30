@@ -1,0 +1,27 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf, badge, danger_delete with context %}
+{% block title %}Ezan sesi{% endblock %}{% block heading %}<a href="{{ url_for('admin.adhans') }}">Ezan sesleri</a> › {{ row.title if row else 'Yeni' }}{% endblock %}
+{% block content %}
+{% if row %}<section class="card status-bar"><div>Durum: {{ badge(row.status) }}</div>
+  <div class="actions">{% set act = url_for('admin.adhan_action', aid=row.id) %}
+    {% if row.status == 'draft' %}<form method="post" action="{{ act }}">{{ csrf() }}<input type="hidden" name="action" value="submit"><button class="btn primary" type="submit">İncelemeye gönder</button></form>{% endif %}
+    {% if row.status == 'review' %}<form method="post" action="{{ act }}" data-confirm="Lisans ve atıf bilgisini kaynak sayfasında doğruladınız mı?">{{ csrf() }}<input type="hidden" name="action" value="approve"><button class="btn gold" type="submit">Onayla ve yayınla</button></form>{% endif %}
+    {% if row.status == 'published' %}<form method="post" action="{{ act }}">{{ csrf() }}<input type="hidden" name="action" value="unpublish"><button class="btn" type="submit">Yayından kaldır</button></form>{% endif %}
+    {% if row.status == 'archived' %}<form method="post" action="{{ act }}">{{ csrf() }}<input type="hidden" name="action" value="restore"><button class="btn" type="submit">Taslağa geri al</button></form>{% endif %}
+  </div>
+  {% if row.filename %}<audio controls preload="none" src="{{ url_for('admin.adhan_preview', aid=row.id) }}"></audio>{% elif row.external_url %}<p class="small">Dosya harici kaynaktan indirilir: {{ row.external_url }}</p>{% endif %}
+</section>{% endif %}
+<section class="card narrow">
+  <form method="post" enctype="multipart/form-data" class="stack">{{ csrf() }}
+    <label class="field req"><span>Başlık *</span><input name="title" value="{{ row.title if row else '' }}" required></label>
+    <label class="field"><span>Okuyan (müezzin)</span><input name="reciter" value="{{ row.reciter or '' if row else '' }}"></label>
+    <label class="field req"><span>Lisans *</span><select name="license" required><option value="">— Seçin —</option>{% for l in licenses %}<option {{ 'selected' if row and row.license == l }}>{{ l }}</option>{% endfor %}</select></label>
+    <label class="field req"><span>Kaynak sayfası (lisansın görüldüğü yer) *</span><input name="source_url" type="url" value="{{ row.source_url if row else '' }}" required></label>
+    <label class="field req"><span>Atıf metni *</span><textarea name="attribution" rows="3" required>{{ row.attribution if row else '' }}</textarea></label>
+    <label class="field"><span>Ses dosyası (MP3, OGG, M4A)</span><input type="file" name="file" accept="audio/mpeg,audio/ogg,audio/mp4"></label>
+    <label class="field"><span>veya harici https bağlantısı</span><input name="external_url" type="url" value="{{ row.external_url or '' if row else '' }}"></label>
+    <label class="field"><span>Süre (saniye)</span><input type="number" name="duration_sec" min="0" value="{{ row.duration_sec or '' if row else '' }}"></label>
+    <button class="btn primary" type="submit">Kaydet</button>
+  </form>
+  {% if row %}{{ danger_delete(url_for('admin.adhan_action', aid=row.id), 'Kaydı sil') }}{% endif %}
+</section>
+{% endblock %}

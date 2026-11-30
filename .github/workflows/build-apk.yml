@@ -1,0 +1,76 @@
+# Builds the debug APK (Qiblio.apk) and tests the server/admin panel in the cloud on every push,
+# or manually from the "Actions" tab. The finished APK can be downloaded from the run page under "Artifacts".
+# Optional repository variables (Settings → Secrets and variables → Actions → Variables):
+#   QIBLIO_SERVER_URL    – builds the APK against your Qıblio server; without it the app runs fully offline.
+#   QIBLIO_MAP_TILE_URL  – raster tile server for the mosque map; without it OpenStreetMap tiles are used.
+name: Build Qiblio APK
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the project
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Make Gradle wrapper executable
+        run: chmod +x ./gradlew
+
+      - name: Run unit tests
+        run: ./gradlew testDebugUnitTest --stacktrace
+
+      - name: Build debug APK
+        run: ./gradlew assembleDebug --stacktrace -Pqiblio.serverUrl="${{ vars.QIBLIO_SERVER_URL }}" -Pqiblio.mapTileUrl="${{ vars.QIBLIO_MAP_TILE_URL }}"
+
+      - name: Upload Qiblio.apk
+        uses: actions/upload-artifact@v4
+        with:
+          name: Qiblio-debug-apk
+          path: app/build/outputs/apk/debug/Qiblio.apk
+          if-no-files-found: error
+
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unit-test-reports
+          path: app/build/reports/tests/
+          if-no-files-found: ignore
+
+  server:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - name: Check out the project
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install server dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Run server and admin panel tests (includes the education pack check)
+        run: python -m pytest -q -p no:cacheprovider
+
+      - name: Check that all 12 languages are complete and the string files are up to date
+        run: |
+          python ../tools/i18n/gen.py
+          git diff --exit-code -- ../app/src/main/res

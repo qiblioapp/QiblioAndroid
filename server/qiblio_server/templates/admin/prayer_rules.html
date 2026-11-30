@@ -1,0 +1,24 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Namaz vakti kuralları{% endblock %}{% block heading %}Namaz vakti kuralları{% endblock %}
+{% block content %}
+<section class="card">
+  <p>Uygulama vakitleri cihazda astronomik olarak hesaplar. Buradaki kurallar, kullanıcı yöntemi kendisi seçmediyse ülkeye göre varsayılan yöntemi belirler; şehir kuralı varsa dakika düzeltmeleri o şehirde uygulanır. Kullanıcının kendi ayarladığı dakika düzeltmeleri bunlara eklenir.</p>
+  <table><tr><th>Ülke</th><th>Şehir</th><th>Yöntem</th><th>İkindi</th><th>Düzeltmeler (dk)</th><th>Not</th><th>Durum</th><th></th></tr>
+  {% for r in rows %}<tr><td>{{ r.country }}</td><td>{{ r.city or 'Tümü' }}</td><td>{{ r.method or '—' }}</td><td>{{ r.asr or '—' }}</td>
+    <td class="small">{% for k, v in loads(r.offsets_json).items() %}{{ k }} {{ '%+d' % v }} {% endfor %}</td><td class="small">{{ r.note or '' }}</td><td>{{ 'Etkin' if r.enabled else 'Kapalı' }}</td>
+    <td><form method="post" action="{{ url_for('admin.prayer_rule_delete', rid=r.id) }}" data-confirm="Kural silinsin mi?">{{ csrf() }}<button class="link danger" type="submit">Sil</button></form></td></tr>
+  {% else %}<tr><td colspan="8" class="muted">Kural yok.</td></tr>{% endfor %}</table>
+</section>
+<section class="card narrow"><h2>Kural ekle / güncelle</h2>
+  <form method="post" class="stack">{{ csrf() }}
+    <div class="row2"><label class="field"><span>Ülke kodu</span><input name="country" pattern="[A-Za-z]{2}" placeholder="TR" required></label>
+      <label class="field"><span>Şehir (boş = tüm ülke)</span><input name="city" placeholder="Uygulamadaki şehir adıyla aynı yazın"></label></div>
+    <div class="row2"><label class="field"><span>Hesaplama yöntemi</span><select name="method"><option value="">Değiştirme</option>{% for m in methods %}<option value="{{ m }}">{{ m }}</option>{% endfor %}</select></label>
+      <label class="field"><span>İkindi hesabı</span><select name="asr"><option value="">Değiştirme</option><option value="STANDARD">Asr-ı evvel (Şâfiî, Mâlikî, Hanbelî)</option><option value="HANAFI">Asr-ı sânî (Hanefî)</option></select></label></div>
+    <div class="row3">{% for key, label in prayer_keys %}<label class="field"><span>{{ label }} (dk)</span><input type="number" name="off_{{ key }}" min="-30" max="30" placeholder="0"></label>{% endfor %}</div>
+    <label class="field"><span>Not / kaynak</span><input name="note" placeholder="ör. İl müftülüğü takvimiyle karşılaştırma"></label>
+    <label class="check"><input type="checkbox" name="enabled" value="1" checked> Etkin</label>
+    <button class="btn primary" type="submit">Kaydet</button>
+  </form>
+</section>
+{% endblock %}

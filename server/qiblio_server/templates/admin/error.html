@@ -1,0 +1,4 @@
+{% extends "admin/base.html" %}
+{% block title %}Hata {{ code }}{% endblock %}
+{% block content %}<div class="card"><h2>Hata {{ code }}</h2><p>{{ message }}</p><a class="btn" href="{{ url_for('admin.dashboard') }}">Gösterge paneline dön</a></div>{% endblock %}
+{% block auth %}<div class="auth-card"><h1>Hata {{ code }}</h1><p>{{ message }}</p><a class="btn" href="{{ url_for('admin.login') }}">Giriş sayfası</a></div>{% endblock %}

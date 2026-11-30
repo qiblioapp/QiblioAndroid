@@ -1,0 +1,2456 @@
+{
+"version": 1,
+"lang": "tr",
+"questions": [
+{
+"id": "qu_01",
+"c": "quran",
+"q": "Kur'an-ı Kerim'in en uzun suresi hangisidir?",
+"o": [
+"Bakara",
+"Âl-i İmrân",
+"Nisâ",
+"A'râf"
+],
+"a": 0,
+"e": "Bakara suresi 286 ayetle en uzun suredir.",
+"s": "Kur'an-ı Kerim, Bakara 2:1-286"
+},
+{
+"id": "qu_02",
+"c": "quran",
+"q": "Âyetü'l-Kürsî hangi surede yer alır?",
+"o": [
+"Bakara",
+"Âl-i İmrân",
+"Yâsîn",
+"Mülk"
+],
+"a": 0,
+"e": "Âyetü'l-Kürsî Bakara suresinin 255. ayetidir.",
+"s": "Kur'an-ı Kerim, Bakara 2:255"
+},
+{
+"id": "qu_03",
+"c": "quran",
+"q": "Kur'an-ı Kerim'de adı açıkça geçen tek kadın kimdir?",
+"o": [
+"Hz. Meryem",
+"Hz. Hatice",
+"Hz. Âsiye",
+"Hz. Hacer"
+],
+"a": 0,
+"e": "Kur'an'da özel ismiyle anılan tek kadın Hz. Meryem'dir; bir sureye de adı verilmiştir.",
+"s": "Kur'an-ı Kerim, Meryem 19:16; Âl-i İmrân 3:42"
+},
+{
+"id": "qu_04",
+"c": "quran",
+"q": "Hangi surede besmele, surenin başı dışında bir ayetin içinde de geçer?",
+"o": [
+"Neml",
+"Fâtiha",
+"Yâsîn",
+"Tevbe"
+],
+"a": 0,
+"e": "Hz. Süleyman'ın mektubu \"Bismillâhirrahmânirrahîm\" ile başlar (Neml 27:30).",
+"s": "Kur'an-ı Kerim, Neml 27:30"
+},
+{
+"id": "qu_05",
+"c": "quran",
+"q": "Kur'an-ı Kerim yaklaşık kaç yılda indirilmiştir?",
+"o": [
+"23 yıl",
+"10 yıl",
+"40 yıl",
+"63 yıl"
+],
+"a": 0,
+"e": "Vahiy, Mekke ve Medine dönemleriyle birlikte yaklaşık 23 yıl sürmüştür.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Kur'an\" maddesi"
+},
+{
+"id": "qu_06",
+"c": "quran",
+"q": "Hz. Yûsuf'un kıssası bütünüyle hangi surede anlatılır?",
+"o": [
+"Yûsuf",
+"Kasas",
+"Tâhâ",
+"Meryem"
+],
+"a": 0,
+"e": "Yûsuf suresi, kıssayı baştan sona tek surede anlatır.",
+"s": "Kur'an-ı Kerim, Yûsuf 12:3"
+},
+{
+"id": "qu_07",
+"c": "quran",
+"q": "Kur'an-ı Kerim'i kurallarına uygun okumayı öğreten ilmin adı nedir?",
+"o": [
+"Tecvid",
+"Fıkıh",
+"Kelâm",
+"Siyer"
+],
+"a": 0,
+"e": "Harflerin mahreç ve sıfatlarına uygun okunuşunu öğreten ilim tecviddir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Tecvid\" maddesi"
+},
+{
+"id": "qu_08",
+"c": "quran",
+"q": "Hz. Ebû Bekir döneminde Kur'an'ı tek bir mushafta toplama işini yürüten sahabi kimdir?",
+"o": [
+"Zeyd b. Sâbit",
+"Ebû Hüreyre",
+"Hâlid b. Velîd",
+"Bilâl-i Habeşî"
+],
+"a": 0,
+"e": "Vahiy kâtibi Zeyd b. Sâbit, Hz. Ebû Bekir'in görevlendirmesiyle Kur'an'ı topladı.",
+"s": "Buhârî, no. 4986"
+},
+{
+"id": "qu_09",
+"c": "quran",
+"q": "Kur'an-ı Kerim'in ilk inen ayetleri hangi surenin başıdır?",
+"o": [
+"Alak",
+"Fâtiha",
+"Müddessir",
+"İhlâs"
+],
+"a": 0,
+"e": "İlk vahiy Hira mağarasında \"Oku!\" emriyle, Alak suresinin ilk ayetleriyle geldi.",
+"s": "Buhârî, no. 3; Alak 96:1-5"
+},
+{
+"id": "qu_10",
+"c": "quran",
+"q": "Fâtiha suresinin bilinen isimlerinden biri hangisidir?",
+"o": [
+"Ümmü'l-Kitâb",
+"el-Mülk",
+"el-Kehf",
+"en-Nûr"
+],
+"a": 0,
+"e": "Fâtiha; Ümmü'l-Kitâb ve es-Seb'u'l-mesânî gibi isimlerle de anılır.",
+"s": "Buhârî, no. 4474 ve 4704"
+},
+{
+"id": "qu_11",
+"c": "quran",
+"q": "Kur'an-ı Kerim kaç sureden oluşur?",
+"o": [
+"114",
+"99",
+"120",
+"30"
+],
+"a": 0,
+"e": "Mushaf'ta 114 sure vardır.",
+"s": "Kur'an-ı Kerim, Tanzil metni"
+},
+{
+"id": "qu_12",
+"c": "quran",
+"q": "Besmele ile başlamayan sure hangisidir?",
+"o": [
+"Tevbe",
+"Fâtiha",
+"Enfâl",
+"Mâide"
+],
+"a": 0,
+"e": "Tevbe suresi besmelesiz başlayan tek suredir.",
+"s": "Kur'an-ı Kerim, Tevbe 9:1"
+},
+{
+"id": "qu_13",
+"c": "quran",
+"q": "Kur'an-ı Kerim'in son suresi hangisidir?",
+"o": [
+"Nâs",
+"Felak",
+"İhlâs",
+"Kevser"
+],
+"a": 0,
+"e": "Mushaf sıralamasında 114. sure Nâs'tır.",
+"s": "Kur'an-ı Kerim, Nâs 114"
+},
+{
+"id": "qu_14",
+"c": "quran",
+"q": "Hanefî mezhebine göre Kur'an-ı Kerim'de kaç secde ayeti vardır?",
+"o": [
+"14",
+"7",
+"21",
+"30"
+],
+"a": 0,
+"e": "Hanefîlere göre okununca veya dinlenince secde gereken 14 ayet vardır.",
+"s": "Diyanet İlmihal I, \"Tilâvet secdesi\""
+},
+{
+"id": "pr_01",
+"c": "prophets",
+"q": "Tevrat hangi peygambere indirilmiştir?",
+"o": [
+"Hz. Mûsâ",
+"Hz. Dâvûd",
+"Hz. Îsâ",
+"Hz. İbrâhim"
+],
+"a": 0,
+"e": "Tevrat Hz. Mûsâ'ya verilen kitaptır.",
+"s": "Kur'an-ı Kerim, Mâide 5:44; En'âm 6:154"
+},
+{
+"id": "pr_02",
+"c": "prophets",
+"q": "Zebur hangi peygambere verilmiştir?",
+"o": [
+"Hz. Dâvûd",
+"Hz. Mûsâ",
+"Hz. Süleyman",
+"Hz. Yahyâ"
+],
+"a": 0,
+"e": "Kur'an, Zebur'un Hz. Dâvûd'a verildiğini bildirir.",
+"s": "Kur'an-ı Kerim, Nisâ 4:163; İsrâ 17:55"
+},
+{
+"id": "pr_03",
+"c": "prophets",
+"q": "İncil hangi peygambere verilmiştir?",
+"o": [
+"Hz. Îsâ",
+"Hz. Zekeriyyâ",
+"Hz. Mûsâ",
+"Hz. Yûnus"
+],
+"a": 0,
+"e": "İncil Hz. Îsâ'ya verilen kitaptır.",
+"s": "Kur'an-ı Kerim, Mâide 5:46"
+},
+{
+"id": "pr_04",
+"c": "prophets",
+"q": "İlk insan ve ilk peygamber kimdir?",
+"o": [
+"Hz. Âdem",
+"Hz. Nûh",
+"Hz. İdrîs",
+"Hz. Şît"
+],
+"a": 0,
+"e": "Hz. Âdem ilk insan ve ilk peygamberdir.",
+"s": "Kur'an-ı Kerim, Bakara 2:30-37"
+},
+{
+"id": "pr_05",
+"c": "prophets",
+"q": "Gemi yaparak inananlarla birlikte tufandan kurtulan peygamber kimdir?",
+"o": [
+"Hz. Nûh",
+"Hz. Hûd",
+"Hz. Sâlih",
+"Hz. Lût"
+],
+"a": 0,
+"e": "Hz. Nûh'a gemi yapması emredildi ve inananlar tufandan kurtuldu.",
+"s": "Kur'an-ı Kerim, Hûd 11:37-44"
+},
+{
+"id": "pr_06",
+"c": "prophets",
+"q": "Ateşe atıldığında ateşin kendisi için serin ve esenlik olduğu peygamber kimdir?",
+"o": [
+"Hz. İbrâhim",
+"Hz. Mûsâ",
+"Hz. Eyyûb",
+"Hz. Yûsuf"
+],
+"a": 0,
+"e": "Allah ateşe \"İbrâhim'e karşı serin ve esenlik ol\" buyurmuştur.",
+"s": "Kur'an-ı Kerim, Enbiyâ 21:68-69"
+},
+{
+"id": "pr_07",
+"c": "prophets",
+"q": "Oğlu Hz. İsmâil ile birlikte Kâbe'nin temellerini yükselten peygamber kimdir?",
+"o": [
+"Hz. İbrâhim",
+"Hz. Nûh",
+"Hz. Süleyman",
+"Hz. Mûsâ"
+],
+"a": 0,
+"e": "Hz. İbrâhim ve Hz. İsmâil Kâbe'nin temellerini yükseltmiştir.",
+"s": "Kur'an-ı Kerim, Bakara 2:127"
+},
+{
+"id": "pr_08",
+"c": "prophets",
+"q": "Balığın karnında \"Senden başka ilah yoktur, seni tenzih ederim\" diye dua eden peygamber kimdir?",
+"o": [
+"Hz. Yûnus",
+"Hz. Eyyûb",
+"Hz. Zekeriyyâ",
+"Hz. Lût"
+],
+"a": 0,
+"e": "Hz. Yûnus'un duası Enbiyâ suresinde geçer.",
+"s": "Kur'an-ı Kerim, Enbiyâ 21:87; Sâffât 37:139-144"
+},
+{
+"id": "pr_09",
+"c": "prophets",
+"q": "Kardeşleri tarafından kuyuya atılan, daha sonra Mısır'da hazinelerin başına getirilen peygamber kimdir?",
+"o": [
+"Hz. Yûsuf",
+"Hz. Mûsâ",
+"Hz. Hârûn",
+"Hz. Yahyâ"
+],
+"a": 0,
+"e": "Hz. Yûsuf'un kıssası Yûsuf suresinde anlatılır.",
+"s": "Kur'an-ı Kerim, Yûsuf 12:15, 12:55"
+},
+{
+"id": "pr_10",
+"c": "prophets",
+"q": "Hastalık ve sıkıntılara gösterdiği sabırla anılan peygamber kimdir?",
+"o": [
+"Hz. Eyyûb",
+"Hz. İdrîs",
+"Hz. Şuayb",
+"Hz. Hûd"
+],
+"a": 0,
+"e": "Kur'an Hz. Eyyûb'u sabırlı bir kul olarak över.",
+"s": "Kur'an-ı Kerim, Enbiyâ 21:83-84; Sâd 38:41-44"
+},
+{
+"id": "pr_11",
+"c": "prophets",
+"q": "Kendisi için demirin yumuşatıldığı bildirilen peygamber kimdir?",
+"o": [
+"Hz. Dâvûd",
+"Hz. Süleyman",
+"Hz. Nûh",
+"Hz. Îsâ"
+],
+"a": 0,
+"e": "\"Ona demiri yumuşattık\" ayeti Hz. Dâvûd hakkındadır.",
+"s": "Kur'an-ı Kerim, Sebe' 34:10"
+},
+{
+"id": "pr_12",
+"c": "prophets",
+"q": "Rüzgârın emrine verildiği bildirilen peygamber kimdir?",
+"o": [
+"Hz. Süleyman",
+"Hz. Dâvûd",
+"Hz. Yûsuf",
+"Hz. Sâlih"
+],
+"a": 0,
+"e": "Kur'an rüzgârın Hz. Süleyman'ın emrine verildiğini bildirir.",
+"s": "Kur'an-ı Kerim, Sebe' 34:12; Sâd 38:36"
+},
+{
+"id": "pr_13",
+"c": "prophets",
+"q": "Âd kavmine gönderilen peygamber kimdir?",
+"o": [
+"Hz. Hûd",
+"Hz. Sâlih",
+"Hz. Şuayb",
+"Hz. Lût"
+],
+"a": 0,
+"e": "Hz. Hûd, Âd kavmine gönderilmiştir.",
+"s": "Kur'an-ı Kerim, A'râf 7:65; Hûd 11:50"
+},
+{
+"id": "pr_14",
+"c": "prophets",
+"q": "Semûd kavmine gönderilen peygamber kimdir?",
+"o": [
+"Hz. Sâlih",
+"Hz. Hûd",
+"Hz. Nûh",
+"Hz. İlyâs"
+],
+"a": 0,
+"e": "Hz. Sâlih, Semûd kavmine gönderilmiştir.",
+"s": "Kur'an-ı Kerim, A'râf 7:73; Hûd 11:61"
+},
+{
+"id": "pr_15",
+"c": "prophets",
+"q": "Medyen halkına gönderilen peygamber kimdir?",
+"o": [
+"Hz. Şuayb",
+"Hz. Mûsâ",
+"Hz. Hûd",
+"Hz. Yûnus"
+],
+"a": 0,
+"e": "Hz. Şuayb, Medyen halkını ölçü ve tartıda adalete çağırmıştır.",
+"s": "Kur'an-ı Kerim, A'râf 7:85; Hûd 11:84"
+},
+{
+"id": "pr_16",
+"c": "prophets",
+"q": "Hz. Yahyâ'nın babası olan peygamber kimdir?",
+"o": [
+"Hz. Zekeriyyâ",
+"Hz. İmrân",
+"Hz. Yâkub",
+"Hz. İshak"
+],
+"a": 0,
+"e": "Hz. Zekeriyyâ'ya oğlu Yahyâ müjdelenmiştir.",
+"s": "Kur'an-ı Kerim, Âl-i İmrân 3:38-39; Meryem 19:7"
+},
+{
+"id": "pr_17",
+"c": "prophets",
+"q": "Hz. Yûsuf'un babası olan peygamber kimdir?",
+"o": [
+"Hz. Yâkub",
+"Hz. İshak",
+"Hz. İbrâhim",
+"Hz. İsmâil"
+],
+"a": 0,
+"e": "Hz. Yûsuf, babası Hz. Yâkub'a rüyasını anlatır.",
+"s": "Kur'an-ı Kerim, Yûsuf 12:4-6"
+},
+{
+"id": "pr_18",
+"c": "prophets",
+"q": "Hz. İshak hangi peygamberin oğludur?",
+"o": [
+"Hz. İbrâhim",
+"Hz. Yâkub",
+"Hz. Nûh",
+"Hz. Lût"
+],
+"a": 0,
+"e": "Hz. İbrâhim'e oğlu İshak müjdelenmiştir.",
+"s": "Kur'an-ı Kerim, Hûd 11:71; Sâffât 37:112"
+},
+{
+"id": "pr_19",
+"c": "prophets",
+"q": "Kur'an'a göre peygamberlerin sonuncusu kimdir?",
+"o": [
+"Hz. Muhammed",
+"Hz. Îsâ",
+"Hz. Mûsâ",
+"Hz. Yahyâ"
+],
+"a": 0,
+"e": "Hz. Muhammed \"hâtemü'n-nebiyyîn\" yani peygamberlerin sonuncusudur.",
+"s": "Kur'an-ı Kerim, Ahzâb 33:40"
+},
+{
+"id": "pr_20",
+"c": "prophets",
+"q": "Yaygın görüşe göre ülü'l-azm peygamberlerden biri olmayan hangisidir?",
+"o": [
+"Hz. Yûsuf",
+"Hz. Nûh",
+"Hz. İbrâhim",
+"Hz. Mûsâ"
+],
+"a": 0,
+"e": "Ülü'l-azm peygamberler yaygın görüşe göre Hz. Nûh, İbrâhim, Mûsâ, Îsâ ve Muhammed'dir.",
+"s": "Kur'an-ı Kerim, Ahzâb 33:7; Şûrâ 42:13; Ahkâf 46:35"
+},
+{
+"id": "pr_21",
+"c": "prophets",
+"q": "Asasının yılana dönüştüğü ve denizin yarıldığı mucizelerle anılan peygamber kimdir?",
+"o": [
+"Hz. Mûsâ",
+"Hz. Süleyman",
+"Hz. Nûh",
+"Hz. Sâlih"
+],
+"a": 0,
+"e": "Bu mucizeler Hz. Mûsâ'ya verilmiştir.",
+"s": "Kur'an-ı Kerim, Tâhâ 20:19-21; Şuarâ 26:63"
+},
+{
+"id": "pr_22",
+"c": "prophets",
+"q": "Kur'an-ı Kerim'de adı en çok geçen peygamber kimdir?",
+"o": [
+"Hz. Mûsâ",
+"Hz. İbrâhim",
+"Hz. Nûh",
+"Hz. Îsâ"
+],
+"a": 0,
+"e": "Hz. Mûsâ'nın adı Kur'an'da 130'dan fazla yerde geçer.",
+"s": "Kur'an-ı Kerim (kelime taraması: \"Mûsâ\")"
+},
+{
+"id": "pr_23",
+"c": "prophets",
+"q": "Hz. Îsâ'nın annesinin adı nedir?",
+"o": [
+"Hz. Meryem",
+"Hz. Âsiye",
+"Hz. Sâre",
+"Hz. Hacer"
+],
+"a": 0,
+"e": "Kur'an Hz. Îsâ'yı \"Meryem oğlu Îsâ\" diye anar.",
+"s": "Kur'an-ı Kerim, Âl-i İmrân 3:45"
+},
+{
+"id": "pr_24",
+"c": "prophets",
+"q": "Kavmine \"Ashâbü'l-Eyke\" denilen kişilere gönderilen peygamber kimdir?",
+"o": [
+"Hz. Şuayb",
+"Hz. Hûd",
+"Hz. Lût",
+"Hz. Yûnus"
+],
+"a": 0,
+"e": "Şuarâ suresi Eyke halkının Hz. Şuayb'ı yalanladığını bildirir.",
+"s": "Kur'an-ı Kerim, Şuarâ 26:176-177"
+},
+{
+"id": "hi_01",
+"c": "history",
+"q": "Hz. Peygamber'in vefatından sonra seçilen ilk halife kimdir?",
+"o": [
+"Hz. Ebû Bekir",
+"Hz. Ömer",
+"Hz. Osman",
+"Hz. Ali"
+],
+"a": 0,
+"e": "Hz. Ebû Bekir 632 yılında halife seçildi.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Ebû Bekir\" maddesi"
+},
+{
+"id": "hi_02",
+"c": "history",
+"q": "Dört halifenin sonuncusu kimdir?",
+"o": [
+"Hz. Ali",
+"Hz. Osman",
+"Hz. Hasan",
+"Hz. Muâviye"
+],
+"a": 0,
+"e": "Hulefâ-yi Râşidîn: Ebû Bekir, Ömer, Osman, Ali.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Hulefâ-yi Râşidîn\" maddesi"
+},
+{
+"id": "hi_03",
+"c": "history",
+"q": "Hicretin takvim başlangıcı kabul edildiği hicri takvim hangi halife döneminde düzenlendi?",
+"o": [
+"Hz. Ömer",
+"Hz. Ebû Bekir",
+"Hz. Osman",
+"Hz. Ali"
+],
+"a": 0,
+"e": "Hicri takvim Hz. Ömer döneminde resmen kullanılmaya başlandı.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Hicrî takvim\" maddesi"
+},
+{
+"id": "hi_04",
+"c": "history",
+"q": "Kur'an nüshalarının çoğaltılarak İslam beldelerine gönderildiği halife dönemi hangisidir?",
+"o": [
+"Hz. Osman",
+"Hz. Ebû Bekir",
+"Hz. Ömer",
+"Hz. Ali"
+],
+"a": 0,
+"e": "Hz. Osman döneminde mushaf çoğaltılıp merkezlere gönderildi.",
+"s": "Buhârî, no. 4987"
+},
+{
+"id": "hi_05",
+"c": "history",
+"q": "Kudüs, Müslümanlar tarafından ilk kez hangi halife döneminde fethedildi?",
+"o": [
+"Hz. Ömer",
+"Hz. Ebû Bekir",
+"Hz. Osman",
+"Muâviye"
+],
+"a": 0,
+"e": "Kudüs 638 yılında Hz. Ömer döneminde barışla teslim alındı.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Kudüs\" maddesi"
+},
+{
+"id": "hi_06",
+"c": "history",
+"q": "Emevî Devleti'nin kurucusu kimdir?",
+"o": [
+"Muâviye b. Ebû Süfyân",
+"Ebû Ca'fer el-Mansûr",
+"Ömer b. Abdülazîz",
+"Hârûnürreşîd"
+],
+"a": 0,
+"e": "Emevî Devleti 661'de Muâviye tarafından kuruldu.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Emevîler\" maddesi"
+},
+{
+"id": "hi_07",
+"c": "history",
+"q": "Abbâsî halifesi el-Mansûr'un başkent olarak kurduğu şehir hangisidir?",
+"o": [
+"Bağdat",
+"Şam",
+"Kahire",
+"Kurtuba"
+],
+"a": 0,
+"e": "Bağdat 762'de el-Mansûr tarafından kuruldu.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Bağdat\" maddesi"
+},
+{
+"id": "hi_08",
+"c": "history",
+"q": "711 yılında Endülüs'e geçen Müslüman komutan kimdir?",
+"o": [
+"Târık b. Ziyâd",
+"Kuteybe b. Müslim",
+"Ukbe b. Nâfi'",
+"Selâhaddîn-i Eyyûbî"
+],
+"a": 0,
+"e": "Cebelitarık adını Târık b. Ziyâd'dan alır.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Târık b. Ziyâd\" maddesi"
+},
+{
+"id": "hi_09",
+"c": "history",
+"q": "İstanbul'u 1453'te fetheden Osmanlı padişahı kimdir?",
+"o": [
+"Fâtih Sultan Mehmed",
+"Yıldırım Bâyezîd",
+"Kanûnî Sultan Süleyman",
+"Yavuz Sultan Selim"
+],
+"a": 0,
+"e": "İstanbul 29 Mayıs 1453'te II. Mehmed tarafından fethedildi.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Fâtih Sultan Mehmed\" maddesi"
+},
+{
+"id": "hi_10",
+"c": "history",
+"q": "1071 Malazgirt Savaşı'nı kazanan Selçuklu sultanı kimdir?",
+"o": [
+"Alparslan",
+"Tuğrul Bey",
+"Melikşah",
+"Sencer"
+],
+"a": 0,
+"e": "Alparslan, Bizans imparatoru Romanos Diogenes'i Malazgirt'te yendi.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Malazgirt Savaşı\" maddesi"
+},
+{
+"id": "hi_11",
+"c": "history",
+"q": "751 Talas Savaşı kimler arasında yapılmıştır?",
+"o": [
+"Abbâsîler ile Çin",
+"Emevîler ile Bizans",
+"Selçuklular ile Bizans",
+"Osmanlılar ile Safevîler"
+],
+"a": 0,
+"e": "Talas'ta Abbâsî ordusu Tang Çin ordusunu yendi.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Talas Savaşı\" maddesi"
+},
+{
+"id": "hi_12",
+"c": "history",
+"q": "Kerbelâ'da 680 yılında şehit edilen Hz. Peygamber'in torunu kimdir?",
+"o": [
+"Hz. Hüseyin",
+"Hz. Hasan",
+"Hz. Abbas",
+"Zeyd b. Ali"
+],
+"a": 0,
+"e": "Hz. Hüseyin 10 Muharrem 61'de Kerbelâ'da şehit edildi.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Kerbelâ\" maddesi"
+},
+{
+"id": "hi_13",
+"c": "history",
+"q": "Abbâsîler döneminde Bağdat'ta kurulan ünlü ilim ve tercüme merkezi hangisidir?",
+"o": [
+"Beytülhikme",
+"Nizâmiye Medresesi",
+"Ezher",
+"Süleymaniye Medresesi"
+],
+"a": 0,
+"e": "Beytülhikme Bağdat'ta Abbâsî halifeleri döneminde gelişti.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Beytülhikme\" maddesi"
+},
+{
+"id": "hi_14",
+"c": "history",
+"q": "Satuk Buğra Han döneminde İslam'ı kabul eden Türk devleti hangisidir?",
+"o": [
+"Karahanlılar",
+"Göktürkler",
+"Uygurlar",
+"Hazarlar"
+],
+"a": 0,
+"e": "Karahanlılar ilk Müslüman Türk devletlerindendir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Karahanlılar\" maddesi"
+},
+{
+"id": "hi_15",
+"c": "history",
+"q": "Hilâfetin Osmanlılara geçtiği kabul edilen 1517 seferini yapan padişah kimdir?",
+"o": [
+"Yavuz Sultan Selim",
+"Fâtih Sultan Mehmed",
+"Kanûnî Sultan Süleyman",
+"II. Bâyezîd"
+],
+"a": 0,
+"e": "Mısır seferiyle hilâfet Osmanlı'ya geçti.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Selim I\" maddesi"
+},
+{
+"id": "hi_16",
+"c": "history",
+"q": "Hilâfet hangi yıl kaldırılmıştır?",
+"o": [
+"1924",
+"1908",
+"1923",
+"1938"
+],
+"a": 0,
+"e": "Hilâfet 3 Mart 1924'te kaldırıldı.",
+"s": "3 Mart 1924 tarihli 431 sayılı Kanun"
+},
+{
+"id": "hi_17",
+"c": "history",
+"q": "Diyanet İşleri Başkanlığı hangi yıl kurulmuştur?",
+"o": [
+"1924",
+"1920",
+"1933",
+"1950"
+],
+"a": 0,
+"e": "Diyanet İşleri Reisliği 3 Mart 1924'te 429 sayılı kanunla kuruldu.",
+"s": "3 Mart 1924 tarihli 429 sayılı Kanun"
+},
+{
+"id": "hi_18",
+"c": "history",
+"q": "Kahire'deki el-Ezher, hangi devlet döneminde kurulmuştur?",
+"o": [
+"Fâtımîler",
+"Eyyûbîler",
+"Memlükler",
+"Osmanlılar"
+],
+"a": 0,
+"e": "el-Ezher 970-972 yıllarında Fâtımîler tarafından inşa edildi.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Ezher\" maddesi"
+},
+{
+"id": "hi_19",
+"c": "history",
+"q": "Selçuklu veziri Nizâmülmülk'ün kurduğu meşhur medreseler hangileridir?",
+"o": [
+"Nizâmiye Medreseleri",
+"Sahn-ı Semân Medreseleri",
+"Süleymaniye Medreseleri",
+"Beytülhikme"
+],
+"a": 0,
+"e": "Nizâmiye medreseleri Bağdat başta olmak üzere birçok şehirde kuruldu.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Nizâmiye Medresesi\" maddesi"
+},
+{
+"id": "hi_20",
+"c": "history",
+"q": "Kudüs'ü 1187'de Haçlılardan geri alan komutan kimdir?",
+"o": [
+"Selâhaddîn-i Eyyûbî",
+"Nûreddin Zengî",
+"Baybars",
+"Alparslan"
+],
+"a": 0,
+"e": "Selâhaddîn, Hıttîn zaferinin ardından Kudüs'ü aldı.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Selâhaddîn-i Eyyûbî\" maddesi"
+},
+{
+"id": "hi_21",
+"c": "history",
+"q": "Hz. Peygamber'in vefatından sonra ilk halifenin seçildiği yer neresidir?",
+"o": [
+"Benî Sâide Sakîfesi",
+"Hira Mağarası",
+"Kubâ Mescidi",
+"Dârülerkam"
+],
+"a": 0,
+"e": "Hz. Ebû Bekir'e ilk biat Benî Sâide Sakîfesi'nde yapıldı.",
+"s": "Buhârî, no. 3668"
+},
+{
+"id": "hi_22",
+"c": "history",
+"q": "\"Seyfullah\" (Allah'ın kılıcı) lakabıyla tanınan sahabi komutan kimdir?",
+"o": [
+"Hâlid b. Velîd",
+"Amr b. Âs",
+"Sa'd b. Ebû Vakkâs",
+"Ebû Ubeyde b. Cerrâh"
+],
+"a": 0,
+"e": "Hz. Peygamber Hâlid b. Velîd'i \"Allah'ın kılıçlarından bir kılıç\" diye nitelemiştir.",
+"s": "Buhârî, no. 3757"
+},
+{
+"id": "hi_23",
+"c": "history",
+"q": "İslam'da ilk müezzin olarak bilinen sahabi kimdir?",
+"o": [
+"Bilâl-i Habeşî",
+"Ammâr b. Yâsir",
+"Abdullah b. Mes'ûd",
+"Selmân-ı Fârisî"
+],
+"a": 0,
+"e": "Bilâl-i Habeşî Medine'de ezanı ilk okuyan sahabidir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Bilâl-i Habeşî\" maddesi"
+},
+{
+"id": "hi_24",
+"c": "history",
+"q": "Hadislerin resmî olarak derlenmesini emreden Emevî halifesi kimdir?",
+"o": [
+"Ömer b. Abdülazîz",
+"Abdülmelik b. Mervân",
+"Muâviye",
+"Yezîd b. Muâviye"
+],
+"a": 0,
+"e": "Ömer b. Abdülazîz hadislerin yazıya geçirilmesini istemiştir.",
+"s": "Buhârî, İlim bölümü (bab 34, ta'lîk)"
+},
+{
+"id": "wo_01",
+"c": "worship",
+"q": "Sabah namazının farzı kaç rekattır?",
+"o": [
+"2",
+"3",
+"4",
+"1"
+],
+"a": 0,
+"e": "Sabah namazının farzı iki rekattır.",
+"s": "Diyanet İlmihal I, \"Namaz\""
+},
+{
+"id": "wo_02",
+"c": "worship",
+"q": "Akşam namazının farzı kaç rekattır?",
+"o": [
+"3",
+"2",
+"4",
+"5"
+],
+"a": 0,
+"e": "Akşam namazının farzı üç rekattır.",
+"s": "Diyanet İlmihal I, \"Namaz\""
+},
+{
+"id": "wo_03",
+"c": "worship",
+"q": "Öğle namazının farzı kaç rekattır?",
+"o": [
+"4",
+"2",
+"3",
+"6"
+],
+"a": 0,
+"e": "Öğle namazının farzı dört rekattır.",
+"s": "Diyanet İlmihal I, \"Namaz\""
+},
+{
+"id": "wo_04",
+"c": "worship",
+"q": "Hanefî mezhebine göre vitir namazı kaç rekattır?",
+"o": [
+"3",
+"1",
+"2",
+"4"
+],
+"a": 0,
+"e": "Hanefîlere göre vitir namazı üç rekattır ve vaciptir.",
+"s": "Diyanet İlmihal I, \"Vitir namazı\""
+},
+{
+"id": "wo_05",
+"c": "worship",
+"q": "Hanefî mezhebine göre abdestin farzları kaçtır?",
+"o": [
+"4",
+"3",
+"6",
+"12"
+],
+"a": 0,
+"e": "Yüzü yıkamak, kolları dirseklerle yıkamak, başın dörtte birini meshetmek, ayakları topuklarla yıkamak.",
+"s": "Kur'an-ı Kerim, Mâide 5:6; Diyanet İlmihal I"
+},
+{
+"id": "wo_06",
+"c": "worship",
+"q": "Hanefî mezhebine göre guslün farzları kaçtır?",
+"o": [
+"3",
+"2",
+"4",
+"5"
+],
+"a": 0,
+"e": "Ağza su vermek, burna su vermek ve bütün bedeni yıkamak.",
+"s": "Diyanet İlmihal I, \"Gusül\""
+},
+{
+"id": "wo_07",
+"c": "worship",
+"q": "Namazın farzları toplam kaçtır?",
+"o": [
+"12",
+"6",
+"10",
+"14"
+],
+"a": 0,
+"e": "Altısı namazın dışındaki (şartlar), altısı içindeki (rükünler) farzlardır.",
+"s": "Diyanet İlmihal I, \"Namazın farzları\""
+},
+{
+"id": "wo_08",
+"c": "worship",
+"q": "Aşağıdakilerden hangisi namazın şartlarından (dışındaki farzlardan) değildir?",
+"o": [
+"Kıraat",
+"Hadesten tahâret",
+"Setr-i avret",
+"İstikbâl-i kıble"
+],
+"a": 0,
+"e": "Kıraat namazın içindeki farzlardan (rükünlerden) biridir.",
+"s": "Diyanet İlmihal I, \"Namazın farzları\""
+},
+{
+"id": "wo_09",
+"c": "worship",
+"q": "Aşağıdakilerden hangisi namazın rükünlerinden (içindeki farzlardan) biridir?",
+"o": [
+"Rükû",
+"Vakit",
+"Niyet",
+"Necâsetten tahâret"
+],
+"a": 0,
+"e": "Rükünler: iftitah tekbiri, kıyam, kıraat, rükû, secde ve son oturuş.",
+"s": "Diyanet İlmihal I, \"Namazın farzları\""
+},
+{
+"id": "wo_10",
+"c": "worship",
+"q": "Cuma namazının farzı kaç rekattır?",
+"o": [
+"2",
+"4",
+"3",
+"1"
+],
+"a": 0,
+"e": "Cuma namazının farzı iki rekattır.",
+"s": "Diyanet İlmihal I, \"Cuma namazı\""
+},
+{
+"id": "wo_11",
+"c": "worship",
+"q": "Oruç hangi ayda farz kılınmıştır?",
+"o": [
+"Ramazan",
+"Şâban",
+"Recep",
+"Muharrem"
+],
+"a": 0,
+"e": "Ramazan orucu Bakara suresinde farz kılınmıştır.",
+"s": "Kur'an-ı Kerim, Bakara 2:183-185"
+},
+{
+"id": "wo_12",
+"c": "worship",
+"q": "Para ve ticaret mallarında zekât oranı nedir?",
+"o": [
+"Kırkta bir (%2,5)",
+"Onda bir (%10)",
+"Beşte bir (%20)",
+"Yüzde bir (%1)"
+],
+"a": 0,
+"e": "Nisaba ulaşan para ve ticaret mallarında zekât kırkta birdir.",
+"s": "Diyanet İlmihal I, \"Zekât\""
+},
+{
+"id": "wo_13",
+"c": "worship",
+"q": "Zekâtın verileceği sınıflar Kur'an'da hangi ayette sayılır?",
+"o": [
+"Tevbe 9:60",
+"Bakara 2:255",
+"Nisâ 4:36",
+"Mâide 5:6"
+],
+"a": 0,
+"e": "Tevbe suresinin 60. ayeti zekâtın verileceği sekiz sınıfı sayar.",
+"s": "Kur'an-ı Kerim, Tevbe 9:60"
+},
+{
+"id": "wo_14",
+"c": "worship",
+"q": "Hanefî mezhebine göre haccın farzları kaçtır?",
+"o": [
+"3",
+"2",
+"5",
+"7"
+],
+"a": 0,
+"e": "İhram, Arafat vakfesi ve ziyaret tavafı.",
+"s": "Diyanet İlmihal I, \"Hac\""
+},
+{
+"id": "wo_15",
+"c": "worship",
+"q": "Arafat vakfesi Zilhicce ayının kaçıncı günü yapılır?",
+"o": [
+"9",
+"1",
+"10",
+"15"
+],
+"a": 0,
+"e": "Arefe günü (9 Zilhicce) Arafat'ta vakfe yapılır.",
+"s": "Diyanet İlmihal I, \"Hac\""
+},
+{
+"id": "wo_16",
+"c": "worship",
+"q": "Ramazan Bayramı hangi hicri ayın ilk günüdür?",
+"o": [
+"Şevval",
+"Ramazan",
+"Zilkade",
+"Muharrem"
+],
+"a": 0,
+"e": "Ramazan'ın bitişiyle 1 Şevval'de bayram başlar.",
+"s": "Diyanet İlmihal I, \"Bayram namazı\""
+},
+{
+"id": "wo_17",
+"c": "worship",
+"q": "Kurban Bayramı hangi hicri ayın 10. günü başlar?",
+"o": [
+"Zilhicce",
+"Zilkade",
+"Muharrem",
+"Şevval"
+],
+"a": 0,
+"e": "Kurban Bayramı 10 Zilhicce'de başlar.",
+"s": "Diyanet İlmihal I, \"Kurban\""
+},
+{
+"id": "wo_18",
+"c": "worship",
+"q": "Hadislere göre fıtır sadakasının en geç ne zamana kadar verilmesi istenmiştir?",
+"o": [
+"Bayram namazına çıkmadan önce",
+"Kurban Bayramı'na kadar",
+"Ramazan'ın ilk gününden önce",
+"Kadir Gecesi'nden önce"
+],
+"a": 0,
+"e": "Hz. Peygamber fıtır sadakasının bayram namazına çıkılmadan önce verilmesini emretmiştir.",
+"s": "Buhârî, no. 1509"
+},
+{
+"id": "wo_19",
+"c": "worship",
+"q": "Mâide suresi 6. ayette abdest için sayılanlardan biri olmayan hangisidir?",
+"o": [
+"Kulakları meshetmek",
+"Yüzü yıkamak",
+"Kolları dirseklerle birlikte yıkamak",
+"Ayakları topuklarla birlikte yıkamak"
+],
+"a": 0,
+"e": "Kulakları meshetmek sünnettir; ayette sayılmaz.",
+"s": "Kur'an-ı Kerim, Mâide 5:6"
+},
+{
+"id": "wo_20",
+"c": "worship",
+"q": "Yolculukta dört rekatlı farz namazların iki rekat kılınmasına ne denir?",
+"o": [
+"Kasr",
+"Cem'",
+"Kaza",
+"İade"
+],
+"a": 0,
+"e": "Seferîlikte dört rekatlı farzlar kısaltılarak iki kılınır.",
+"s": "Kur'an-ı Kerim, Nisâ 4:101; Diyanet İlmihal I"
+},
+{
+"id": "wo_21",
+"c": "worship",
+"q": "Hanefî mezhebine göre seferîlik için gidilmesi gereken asgari mesafe yaklaşık ne kadardır?",
+"o": [
+"Yaklaşık 90 km",
+"Yaklaşık 10 km",
+"Yaklaşık 30 km",
+"Yaklaşık 500 km"
+],
+"a": 0,
+"e": "Hanefîlere göre yaklaşık 90 km'lik yolculuğa niyet eden seferî olur.",
+"s": "Diyanet İlmihal I, \"Yolculuk namazı\""
+},
+{
+"id": "wo_22",
+"c": "worship",
+"q": "Teravih namazı hangi ayda kılınır?",
+"o": [
+"Ramazan",
+"Şâban",
+"Şevval",
+"Zilhicce"
+],
+"a": 0,
+"e": "Teravih, Ramazan gecelerinde yatsıdan sonra kılınır.",
+"s": "Diyanet İlmihal I, \"Teravih namazı\""
+},
+{
+"id": "wo_23",
+"c": "worship",
+"q": "Hanefî mezhebine göre bayram namazının hükmü nedir?",
+"o": [
+"Vacip",
+"Farz-ı ayn",
+"Mubah",
+"Müstehap"
+],
+"a": 0,
+"e": "Cuma ile yükümlü olanlara bayram namazı vaciptir.",
+"s": "Diyanet İlmihal I, \"Bayram namazı\""
+},
+{
+"id": "wo_24",
+"c": "worship",
+"q": "Namazda bir vacibin yanılarak terk edilmesi hâlinde ne yapılır?",
+"o": [
+"Sehiv secdesi",
+"Tilâvet secdesi",
+"Şükür secdesi",
+"Namaz yeniden başlanmaz, bir şey gerekmez"
+],
+"a": 0,
+"e": "Yanılarak vacip terk edilir veya geciktirilirse sehiv secdesi yapılır.",
+"s": "Diyanet İlmihal I, \"Sehiv secdesi\""
+},
+{
+"id": "wo_25",
+"c": "worship",
+"q": "Vaktinde kılınamayan farz bir namazın sonradan kılınmasına ne denir?",
+"o": [
+"Kaza",
+"Edâ",
+"İade",
+"Kasr"
+],
+"a": 0,
+"e": "Vaktinde kılınamayan farz namaz kaza edilir.",
+"s": "Diyanet İlmihal I, \"Kaza namazı\""
+},
+{
+"id": "ha_01",
+"c": "hadith",
+"q": "\"Ameller niyetlere göredir\" hadisi hangi eserin ilk hadisidir?",
+"o": [
+"Sahîh-i Buhârî",
+"Sahîh-i Müslim",
+"Muvatta",
+"Sünen-i Ebû Dâvûd"
+],
+"a": 0,
+"e": "İmam Buhârî eserine niyet hadisiyle başlar.",
+"s": "Buhârî, no. 1"
+},
+{
+"id": "ha_02",
+"c": "hadith",
+"q": "Sahîh-i Buhârî'nin müellifi kimdir?",
+"o": [
+"Muhammed b. İsmâil el-Buhârî",
+"Müslim b. Haccâc",
+"Ebû Dâvûd es-Sicistânî",
+"Ahmed b. Hanbel"
+],
+"a": 0,
+"e": "el-Câmiu's-sahîh İmam Buhârî'nin eseridir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"el-Câmiu's-sahîh\" maddesi"
+},
+{
+"id": "ha_03",
+"c": "hadith",
+"q": "Sahîh-i Müslim'in müellifi kimdir?",
+"o": [
+"Müslim b. Haccâc",
+"Tirmizî",
+"Nesâî",
+"İbn Mâce"
+],
+"a": 0,
+"e": "Sahîh-i Müslim, Müslim b. Haccâc'ın eseridir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"el-Câmiu's-sahîh (Müslim)\" maddesi"
+},
+{
+"id": "ha_04",
+"c": "hadith",
+"q": "Aşağıdakilerden hangisi Kütüb-i Sitte'de yer alan bir hadis kitabıdır?",
+"o": [
+"Sünen-i Ebû Dâvûd",
+"Mesnevî",
+"İhyâu ulûmi'd-dîn",
+"Kutadgu Bilig"
+],
+"a": 0,
+"e": "Kütüb-i Sitte'nin kitaplarından biri Ebû Dâvûd'un Sünen'idir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Kütüb-i Sitte\" maddesi"
+},
+{
+"id": "ha_05",
+"c": "hadith",
+"q": "Anlamı Allah'a, ifadesi Hz. Peygamber'e ait olan hadislere ne denir?",
+"o": [
+"Hadîs-i kudsî",
+"Hadîs-i mevzû",
+"Hadîs-i mürsel",
+"Hadîs-i garîb"
+],
+"a": 0,
+"e": "Hz. Peygamber'in Allah'tan rivayet ettiği sözlere hadîs-i kudsî denir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Hadîs-i kudsî\" maddesi"
+},
+{
+"id": "ha_06",
+"c": "hadith",
+"q": "Senedi kesintisiz olan ve güvenilir râvilerce nakledilen hadise ne denir?",
+"o": [
+"Sahih",
+"Mevzû",
+"Zayıf",
+"Münker"
+],
+"a": 0,
+"e": "Sahih hadisin şartları: muttasıl sened, âdil ve zabıt râviler, şâz ve illetli olmamak.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Sahih\" maddesi"
+},
+{
+"id": "ha_07",
+"c": "hadith",
+"q": "Uydurma hadise ne ad verilir?",
+"o": [
+"Mevzû",
+"Hasen",
+"Merfû",
+"Mütevâtir"
+],
+"a": 0,
+"e": "Hz. Peygamber'e yalan yere isnat edilen söze mevzû hadis denir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Mevzû\" maddesi"
+},
+{
+"id": "ha_08",
+"c": "hadith",
+"q": "Hadisi Hz. Peygamber'e ulaştıran râviler zincirine ne denir?",
+"o": [
+"Sened",
+"Metin",
+"Şerh",
+"Hâşiye"
+],
+"a": 0,
+"e": "Hadisin râviler zinciri sened (isnad) olarak adlandırılır.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Sened\" maddesi"
+},
+{
+"id": "ha_09",
+"c": "hadith",
+"q": "Hadisin, senetten sonra gelen söz kısmına ne denir?",
+"o": [
+"Metin",
+"Sened",
+"Tahrîc",
+"Ricâl"
+],
+"a": 0,
+"e": "Hadisin sözü metin olarak adlandırılır.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Metin\" maddesi"
+},
+{
+"id": "ha_10",
+"c": "hadith",
+"q": "\"Kolaylaştırınız, zorlaştırmayınız; müjdeleyiniz, nefret ettirmeyiniz\" hadisi hangi kaynaktadır?",
+"o": [
+"Sahîh-i Buhârî",
+"Mesnevî",
+"Kutadgu Bilig",
+"Dîvân-ı Hikmet"
+],
+"a": 0,
+"e": "Hadis Sahîh-i Buhârî'de yer alır.",
+"s": "Buhârî, no. 69"
+},
+{
+"id": "ha_11",
+"c": "hadith",
+"q": "\"Sizin en hayırlınız Kur'an'ı öğrenen ve öğretendir\" hadisi hangi kaynaktadır?",
+"o": [
+"Sahîh-i Buhârî",
+"Muvatta",
+"Mesnevî",
+"Riyâzü's-Sâlihîn'in mukaddimesi"
+],
+"a": 0,
+"e": "Hadis Buhârî'nin Fezâilü'l-Kur'ân bölümündedir.",
+"s": "Buhârî, no. 5027"
+},
+{
+"id": "ha_12",
+"c": "hadith",
+"q": "\"Temizlik imanın yarısıdır\" anlamındaki hadis hangi eserdedir?",
+"o": [
+"Sahîh-i Müslim",
+"Sahîh-i Buhârî",
+"Sünen-i Nesâî",
+"Muvatta"
+],
+"a": 0,
+"e": "Hadis Müslim'in Tahâret bölümünün başındadır.",
+"s": "Müslim, Tahâret 1"
+},
+{
+"id": "ha_13",
+"c": "hadith",
+"q": "Meşhur \"Kırk Hadis\" (el-Erbaîn) derlemesi kime aittir?",
+"o": [
+"İmam Nevevî",
+"İmam Gazâlî",
+"İbn Haldûn",
+"İmam Mâtürîdî"
+],
+"a": 0,
+"e": "Nevevî'nin Erbaîn'i en çok okunan kırk hadis derlemesidir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Nevevî\" maddesi"
+},
+{
+"id": "ha_14",
+"c": "hadith",
+"q": "\"Riyâzü's-Sâlihîn\" adlı hadis derlemesinin müellifi kimdir?",
+"o": [
+"İmam Nevevî",
+"İmam Buhârî",
+"İbn Kesîr",
+"İmam Şâfiî"
+],
+"a": 0,
+"e": "Riyâzü's-Sâlihîn Nevevî'nin eseridir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Riyâzü's-sâlihîn\" maddesi"
+},
+{
+"id": "ha_15",
+"c": "hadith",
+"q": "Hz. Peygamber'den en çok hadis rivayet eden sahabi kimdir?",
+"o": [
+"Ebû Hüreyre",
+"Hz. Ömer",
+"Hz. Osman",
+"Muâz b. Cebel"
+],
+"a": 0,
+"e": "Ebû Hüreyre en çok hadis rivayet eden sahabidir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Ebû Hüreyre\" maddesi"
+},
+{
+"id": "ha_16",
+"c": "hadith",
+"q": "Hz. Peygamber'in eşleri arasında en çok hadis rivayet eden kimdir?",
+"o": [
+"Hz. Âişe",
+"Hz. Hatice",
+"Hz. Ümmü Seleme",
+"Hz. Hafsa"
+],
+"a": 0,
+"e": "Hz. Âişe en çok rivayeti bulunan sahabilerdendir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Âişe\" maddesi"
+},
+{
+"id": "ha_17",
+"c": "hadith",
+"q": "\"Güçlü kimse, güreşte rakibini yenen değil, öfke anında kendine hâkim olandır\" hadisi neyi öğütler?",
+"o": [
+"Öfkeye hâkim olmayı",
+"Spor yapmayı",
+"Yarışmalardan uzak durmayı",
+"Az konuşmayı"
+],
+"a": 0,
+"e": "Hadis gerçek gücün öfkeyi yenebilmek olduğunu bildirir.",
+"s": "Buhârî, no. 6114"
+},
+{
+"id": "ha_18",
+"c": "hadith",
+"q": "Hadise göre insanların çoğunun kıymetini bilmediği iki nimet nedir?",
+"o": [
+"Sağlık ve boş vakit",
+"Mal ve evlat",
+"Makam ve şöhret",
+"Yemek ve uyku"
+],
+"a": 0,
+"e": "\"İki nimet vardır ki insanların çoğu onlarda aldanmıştır: sağlık ve boş vakit.\"",
+"s": "Buhârî, no. 6412"
+},
+{
+"id": "ha_19",
+"c": "hadith",
+"q": "\"Müslüman, dilinden ve elinden Müslümanların emin olduğu kimsedir\" hadisi neyi vurgular?",
+"o": [
+"Başkalarına söz ve fiille zarar vermemeyi",
+"Çok ibadet etmeyi",
+"Ticarette kâr etmeyi",
+"Yolculukta acele etmeyi"
+],
+"a": 0,
+"e": "Hadis Müslümanın kimseye zarar vermemesi gerektiğini bildirir.",
+"s": "Buhârî, no. 10"
+},
+{
+"id": "ha_20",
+"c": "hadith",
+"q": "\"Kendiniz için istediğinizi kardeşiniz için de istemedikçe (kâmil) iman etmiş olmazsınız\" anlamındaki hadis hangi eserdedir?",
+"o": [
+"Sahîh-i Buhârî",
+"Mesnevî",
+"Muvatta",
+"Dîvân-ı Kebîr"
+],
+"a": 0,
+"e": "Hadis Buhârî'nin Îmân bölümündedir.",
+"s": "Buhârî, no. 13"
+},
+{
+"id": "ha_21",
+"c": "hadith",
+"q": "Hz. Peygamber'in söz, fiil ve onaylarının bütününe ne ad verilir?",
+"o": [
+"Sünnet",
+"İcmâ",
+"Kıyas",
+"Örf"
+],
+"a": 0,
+"e": "Hz. Peygamber'in söz, fiil ve takrirleri sünnet olarak adlandırılır.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Sünnet\" maddesi"
+},
+{
+"id": "ha_22",
+"c": "hadith",
+"q": "\"Güzel söz sadakadır\" ifadesi hangi kaynakta geçer?",
+"o": [
+"Sahîh-i Buhârî",
+"Mesnevî",
+"Kutadgu Bilig",
+"Gülistan"
+],
+"a": 0,
+"e": "İfade, her hayrın sadaka olduğunu bildiren hadiste geçer.",
+"s": "Buhârî, no. 2989"
+},
+{
+"id": "si_01",
+"c": "siyer",
+"q": "Hz. Peygamber hangi şehirde doğmuştur?",
+"o": [
+"Mekke",
+"Medine",
+"Tâif",
+"Kudüs"
+],
+"a": 0,
+"e": "Hz. Muhammed Mekke'de doğdu.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Muhammed\" maddesi"
+},
+{
+"id": "si_02",
+"c": "siyer",
+"q": "Hz. Peygamber'in annesinin adı nedir?",
+"o": [
+"Âmine",
+"Halîme",
+"Hatice",
+"Fâtıma"
+],
+"a": 0,
+"e": "Annesi Âmine bint Vehb'dir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Âmine\" maddesi"
+},
+{
+"id": "si_03",
+"c": "siyer",
+"q": "Hz. Peygamber'in babasının adı nedir?",
+"o": [
+"Abdullah",
+"Abdülmuttalib",
+"Ebû Tâlib",
+"Hamza"
+],
+"a": 0,
+"e": "Babası Abdullah, o doğmadan vefat etmiştir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Abdullah b. Abdülmuttalib\" maddesi"
+},
+{
+"id": "si_04",
+"c": "siyer",
+"q": "Hz. Peygamber'in sütannesi kimdir?",
+"o": [
+"Halîme",
+"Ümmü Eymen",
+"Âmine",
+"Sevde"
+],
+"a": 0,
+"e": "Sütannesi Benî Sa'd kabilesinden Halîme'dir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Halîme\" maddesi"
+},
+{
+"id": "si_05",
+"c": "siyer",
+"q": "Annesinin vefatından sonra Hz. Peygamber'i himayesine alan dedesi kimdir?",
+"o": [
+"Abdülmuttalib",
+"Hâşim",
+"Abdümenâf",
+"Kusay"
+],
+"a": 0,
+"e": "Annesinin vefatından sonra dedesi Abdülmuttalib onu himaye etti.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Abdülmuttalib\" maddesi"
+},
+{
+"id": "si_06",
+"c": "siyer",
+"q": "İlk vahiy hangi mağarada gelmiştir?",
+"o": [
+"Hira",
+"Sevr",
+"Uhud",
+"Arafat"
+],
+"a": 0,
+"e": "İlk vahiy Hira mağarasında geldi.",
+"s": "Buhârî, no. 3"
+},
+{
+"id": "si_07",
+"c": "siyer",
+"q": "İlk Müslüman olan kadın kimdir?",
+"o": [
+"Hz. Hatice",
+"Hz. Âişe",
+"Hz. Fâtıma",
+"Hz. Sümeyye"
+],
+"a": 0,
+"e": "Hz. Hatice Hz. Peygamber'e ilk iman edendir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Hatice\" maddesi"
+},
+{
+"id": "si_08",
+"c": "siyer",
+"q": "Hicret hangi şehre yapılmıştır?",
+"o": [
+"Yesrib (Medine)",
+"Tâif",
+"Habeşistan",
+"Kudüs"
+],
+"a": 0,
+"e": "622'de Mekke'den Yesrib'e hicret edildi; şehir Medine adını aldı.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Hicret\" maddesi"
+},
+{
+"id": "si_09",
+"c": "siyer",
+"q": "Hicret yolculuğunda Hz. Peygamber'e arkadaşlık eden sahabi kimdir?",
+"o": [
+"Hz. Ebû Bekir",
+"Hz. Ömer",
+"Hz. Ali",
+"Hz. Osman"
+],
+"a": 0,
+"e": "Kur'an mağaradaki iki kişiden birinin arkadaşına \"Üzülme\" dediğini bildirir.",
+"s": "Kur'an-ı Kerim, Tevbe 9:40; Buhârî, no. 3905"
+},
+{
+"id": "si_10",
+"c": "siyer",
+"q": "Hicret sırasında üç gün saklanılan mağara hangisidir?",
+"o": [
+"Sevr",
+"Hira",
+"Uhud",
+"Kehf"
+],
+"a": 0,
+"e": "Hz. Peygamber ve Hz. Ebû Bekir Sevr mağarasında saklandılar.",
+"s": "Buhârî, no. 3905"
+},
+{
+"id": "si_11",
+"c": "siyer",
+"q": "Hicret sırasında Medine yakınlarında inşa edilen ilk mescit hangisidir?",
+"o": [
+"Kubâ Mescidi",
+"Mescid-i Nebevî",
+"Mescid-i Aksâ",
+"Mescid-i Haram"
+],
+"a": 0,
+"e": "Kubâ Mescidi hicret sırasında inşa edilen ilk mescittir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Kubâ Mescidi\" maddesi"
+},
+{
+"id": "si_12",
+"c": "siyer",
+"q": "Bedir Savaşı hicretin kaçıncı yılında yapılmıştır?",
+"o": [
+"2",
+"1",
+"3",
+"5"
+],
+"a": 0,
+"e": "Bedir Savaşı hicretin 2. yılında, Ramazan ayında yapıldı.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Bedir Gazvesi\" maddesi"
+},
+{
+"id": "si_13",
+"c": "siyer",
+"q": "Uhud Savaşı hicretin kaçıncı yılında yapılmıştır?",
+"o": [
+"3",
+"2",
+"5",
+"8"
+],
+"a": 0,
+"e": "Uhud Savaşı hicretin 3. yılında yapıldı.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Uhud Gazvesi\" maddesi"
+},
+{
+"id": "si_14",
+"c": "siyer",
+"q": "Hendek Savaşı hicretin kaçıncı yılında yapılmıştır?",
+"o": [
+"5",
+"3",
+"6",
+"8"
+],
+"a": 0,
+"e": "Hendek Savaşı hicretin 5. yılında yapıldı.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Hendek Gazvesi\" maddesi"
+},
+{
+"id": "si_15",
+"c": "siyer",
+"q": "Hudeybiye Antlaşması hicretin kaçıncı yılında yapılmıştır?",
+"o": [
+"6",
+"4",
+"8",
+"10"
+],
+"a": 0,
+"e": "Hudeybiye Antlaşması hicretin 6. yılında imzalandı.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Hudeybiye Antlaşması\" maddesi"
+},
+{
+"id": "si_16",
+"c": "siyer",
+"q": "Mekke hicretin kaçıncı yılında fethedilmiştir?",
+"o": [
+"8",
+"6",
+"9",
+"10"
+],
+"a": 0,
+"e": "Mekke hicretin 8. yılında, Ramazan ayında fethedildi.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Mekke\" maddesi"
+},
+{
+"id": "si_17",
+"c": "siyer",
+"q": "Veda haccı hicretin kaçıncı yılında yapılmıştır?",
+"o": [
+"10",
+"8",
+"9",
+"11"
+],
+"a": 0,
+"e": "Hz. Peygamber hicretin 10. yılında Veda haccını yaptı.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Vedâ Haccı\" maddesi"
+},
+{
+"id": "si_18",
+"c": "siyer",
+"q": "Hz. Peygamber hangi şehirde vefat etmiştir?",
+"o": [
+"Medine",
+"Mekke",
+"Tâif",
+"Şam"
+],
+"a": 0,
+"e": "Hz. Peygamber hicretin 11. yılında Medine'de vefat etti.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Muhammed\" maddesi"
+},
+{
+"id": "si_19",
+"c": "siyer",
+"q": "Mekke döneminde Müslümanların ilk hicret ettiği ülke hangisidir?",
+"o": [
+"Habeşistan",
+"Mısır",
+"Yemen",
+"Bizans"
+],
+"a": 0,
+"e": "Müslümanlar Mekke'deki baskılar sırasında Habeşistan'a hicret etti.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Habeşistan Hicreti\" maddesi"
+},
+{
+"id": "si_20",
+"c": "siyer",
+"q": "Medine'ye hicretten önce Medineli Müslümanlarla yapılan biatlara ne ad verilir?",
+"o": [
+"Akabe biatları",
+"Rıdvan biatı",
+"Hudeybiye biatı",
+"Sakîfe biatı"
+],
+"a": 0,
+"e": "Akabe'de iki biat yapıldı; ardından hicret gerçekleşti.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Akabe Biatları\" maddesi"
+},
+{
+"id": "si_21",
+"c": "siyer",
+"q": "Hz. Peygamber'e gençliğinde verilen \"el-Emîn\" lakabı ne anlama gelir?",
+"o": [
+"Güvenilir",
+"Cesur",
+"Cömert",
+"Bilge"
+],
+"a": 0,
+"e": "el-Emîn, güvenilir kişi demektir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Muhammed\" maddesi"
+},
+{
+"id": "si_22",
+"c": "siyer",
+"q": "İsrâ (gece yolculuğu) hangi surenin ilk ayetinde anlatılır?",
+"o": [
+"İsrâ",
+"Necm",
+"Kadr",
+"Fecr"
+],
+"a": 0,
+"e": "İsrâ suresi gece yolculuğunu anlatan ayetle başlar.",
+"s": "Kur'an-ı Kerim, İsrâ 17:1"
+},
+{
+"id": "si_23",
+"c": "siyer",
+"q": "Hz. Peygamber'in kabri hangi mescidin içindedir?",
+"o": [
+"Mescid-i Nebevî",
+"Mescid-i Haram",
+"Kubâ Mescidi",
+"Mescid-i Aksâ"
+],
+"a": 0,
+"e": "Kabri Medine'deki Mescid-i Nebevî'nin içindedir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Mescid-i Nebevî\" maddesi"
+},
+{
+"id": "si_24",
+"c": "siyer",
+"q": "Hendek Savaşı'nda şehrin etrafına hendek kazılmasını öneren sahabi kimdir?",
+"o": [
+"Selmân-ı Fârisî",
+"Hâlid b. Velîd",
+"Zeyd b. Hârise",
+"Bilâl-i Habeşî"
+],
+"a": 0,
+"e": "Siyer kaynakları hendek fikrinin Selmân-ı Fârisî'den geldiğini kaydeder.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Hendek Gazvesi\" maddesi"
+},
+{
+"id": "ba_01",
+"c": "basics",
+"q": "İmanın şartları kaçtır?",
+"o": [
+"6",
+"5",
+"4",
+"7"
+],
+"a": 0,
+"e": "Allah'a, meleklere, kitaplara, peygamberlere, ahiret gününe ve kadere iman.",
+"s": "Müslim, Îmân 1; Diyanet İlmihal I"
+},
+{
+"id": "ba_02",
+"c": "basics",
+"q": "İslam'ın şartları kaçtır?",
+"o": [
+"5",
+"6",
+"4",
+"3"
+],
+"a": 0,
+"e": "Şehâdet, namaz, oruç, zekât ve hac.",
+"s": "Buhârî, no. 8"
+},
+{
+"id": "ba_03",
+"c": "basics",
+"q": "Aşağıdakilerden hangisi İslam'ın beş şartından biri değildir?",
+"o": [
+"Kurban kesmek",
+"Namaz kılmak",
+"Oruç tutmak",
+"Zekât vermek"
+],
+"a": 0,
+"e": "İslam'ın şartları şehâdet, namaz, oruç, zekât ve hacdır.",
+"s": "Buhârî, no. 8"
+},
+{
+"id": "ba_04",
+"c": "basics",
+"q": "Aşağıdakilerden hangisi imanın şartlarından biri değildir?",
+"o": [
+"Hacca gitmek",
+"Meleklere iman",
+"Kitaplara iman",
+"Ahiret gününe iman"
+],
+"a": 0,
+"e": "Hac İslam'ın şartlarındandır; imanın şartlarından değildir.",
+"s": "Kur'an-ı Kerim, Bakara 2:285; Diyanet İlmihal I"
+},
+{
+"id": "ba_05",
+"c": "basics",
+"q": "Kur'an-ı Kerim kaç cüzdür?",
+"o": [
+"30",
+"20",
+"40",
+"114"
+],
+"a": 0,
+"e": "Kur'an-ı Kerim 30 cüze ayrılmıştır.",
+"s": "Kur'an-ı Kerim, Hafs rivayeti mushafı"
+},
+{
+"id": "ba_06",
+"c": "basics",
+"q": "Kur'an-ı Kerim'in ilk suresi hangisidir?",
+"o": [
+"Fâtiha",
+"Bakara",
+"Alak",
+"İhlâs"
+],
+"a": 0,
+"e": "Mushaf sıralamasında ilk sure Fâtiha'dır.",
+"s": "Kur'an-ı Kerim, Fâtiha 1"
+},
+{
+"id": "ba_07",
+"c": "basics",
+"q": "Vahyi peygamberlere getiren melek kimdir?",
+"o": [
+"Cebrâil",
+"Mîkâil",
+"İsrâfil",
+"Azrâil"
+],
+"a": 0,
+"e": "Kur'an'ı Hz. Peygamber'e Cebrâil getirmiştir.",
+"s": "Kur'an-ı Kerim, Bakara 2:97"
+},
+{
+"id": "ba_08",
+"c": "basics",
+"q": "Müslümanların namazda yöneldiği kıble neresidir?",
+"o": [
+"Kâbe",
+"Mescid-i Aksâ",
+"Mescid-i Nebevî",
+"Arafat"
+],
+"a": 0,
+"e": "Kıble Mescid-i Haram'daki Kâbe'dir.",
+"s": "Kur'an-ı Kerim, Bakara 2:144"
+},
+{
+"id": "ba_09",
+"c": "basics",
+"q": "Kur'an-ı Kerim'in indirilmeye başlandığı gece hangisidir?",
+"o": [
+"Kadir Gecesi",
+"Berat Gecesi",
+"Mevlid Gecesi",
+"Regâib Gecesi"
+],
+"a": 0,
+"e": "\"Biz onu Kadir gecesinde indirdik.\"",
+"s": "Kur'an-ı Kerim, Kadr 97:1"
+},
+{
+"id": "ba_10",
+"c": "basics",
+"q": "Aşağıdakilerden hangisi farz-ı kifâyeye örnektir?",
+"o": [
+"Cenaze namazı",
+"Sabah namazının farzı",
+"Ramazan orucu",
+"Zekât"
+],
+"a": 0,
+"e": "Bir kısım Müslümanın kılmasıyla diğerlerinden düşen farza farz-ı kifâye denir.",
+"s": "Diyanet İlmihal I, \"Cenaze namazı\""
+},
+{
+"id": "ba_11",
+"c": "basics",
+"q": "Dinen yapılması kesin olarak yasaklanan fiile ne denir?",
+"o": [
+"Haram",
+"Mubah",
+"Müstehap",
+"Sünnet"
+],
+"a": 0,
+"e": "Haram, yapılması kesin delille yasaklanan fiildir.",
+"s": "Diyanet İlmihal I, \"Dinî hükümler\""
+},
+{
+"id": "ba_12",
+"c": "basics",
+"q": "Yapılıp yapılmaması serbest bırakılan fiile ne denir?",
+"o": [
+"Mubah",
+"Vacip",
+"Mekruh",
+"Farz"
+],
+"a": 0,
+"e": "Mubah, yapılması da terk edilmesi de serbest olan fiildir.",
+"s": "Diyanet İlmihal I, \"Dinî hükümler\""
+},
+{
+"id": "ba_13",
+"c": "basics",
+"q": "Hicri takvimin başlangıcı olarak hangi olay esas alınmıştır?",
+"o": [
+"Hicret",
+"Hz. Peygamber'in doğumu",
+"İlk vahiy",
+"Mekke'nin fethi"
+],
+"a": 0,
+"e": "Takvim, 622'deki hicreti başlangıç kabul eder.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Hicrî takvim\" maddesi"
+},
+{
+"id": "ba_14",
+"c": "basics",
+"q": "Kur'an-ı Kerim'in tamamını ezberleyen kişiye ne denir?",
+"o": [
+"Hâfız",
+"Müezzin",
+"Kurrâ",
+"Vâiz"
+],
+"a": 0,
+"e": "Kur'an'ı ezbere bilen kişiye hâfız denir.",
+"s": "Diyanet İslâm Ansiklopedisi, \"Hâfız\" maddesi"
+},
+{
+"id": "ba_15",
+"c": "basics",
+"q": "Farz namazdan hemen önce, namazın başlamakta olduğunu bildirmek için okunan söze ne denir?",
+"o": [
+"Kamet",
+"Ezan",
+"Tekbir",
+"Salâ"
+],
+"a": 0,
+"e": "Kamet, farz namaz başlamadan önce okunur.",
+"s": "Diyanet İlmihal I, \"Ezan ve kamet\""
+},
+{
+"id": "ba_16",
+"c": "basics",
+"q": "Kur'an'dan sonra İslam'ın ikinci temel kaynağı hangisidir?",
+"o": [
+"Sünnet",
+"Kıyas",
+"Örf",
+"İstihsan"
+],
+"a": 0,
+"e": "Dinin temel kaynakları Kur'an ve sünnettir.",
+"s": "Kur'an-ı Kerim, Haşr 59:7; Diyanet İlmihal I"
+},
+{
+"id": "ba_17",
+"c": "basics",
+"q": "\"Kelime-i şehâdet\" neye tanıklık etmektir?",
+"o": [
+"Allah'tan başka ilah olmadığına ve Hz. Muhammed'in O'nun kulu ve elçisi olduğuna",
+"Sadece namazın farz olduğuna",
+"Kâbe'nin kıble olduğuna",
+"Kadir Gecesi'nin değerine"
+],
+"a": 0,
+"e": "Şehâdet, İslam'ın ilk şartıdır.",
+"s": "Buhârî, no. 8"
+},
+{
+"id": "ba_18",
+"c": "basics",
+"q": "Kadere iman, imanın şartlarından biri midir?",
+"o": [
+"Evet, altı şarttan biridir",
+"Hayır, sadece bir ahlak kuralıdır",
+"Sadece Hanefîlere göre",
+"Sadece hacda geçerlidir"
+],
+"a": 0,
+"e": "Cibrîl hadisinde kadere iman imanın şartları arasında sayılır.",
+"s": "Müslim, Îmân 1"
+},
+{
+"id": "ba_19",
+"c": "basics",
+"q": "Bir yıl boyunca nisap miktarı mala sahip olan Müslümanın yerine getirmesi gereken mali ibadet hangisidir?",
+"o": [
+"Zekât",
+"Fıtır sadakası",
+"Kurban",
+"Hac"
+],
+"a": 0,
+"e": "Zekât, nisaba ulaşan ve üzerinden bir yıl geçen maldan verilir.",
+"s": "Diyanet İlmihal I, \"Zekât\""
+},
+{
+"id": "ba_20",
+"c": "basics",
+"q": "Namaza çağırmak için okunan söze ne denir?",
+"o": [
+"Ezan",
+"Kamet",
+"Hutbe",
+"Tesbih"
+],
+"a": 0,
+"e": "Ezan, farz namaz vakitlerini ilan eder.",
+"s": "Diyanet İlmihal I, \"Ezan ve kamet\""
+},
+{
+"id": "ba_21",
+"c": "basics",
+"q": "Dinin hoş görmediği, yapılmaması istenen fiile ne denir?",
+"o": [
+"Mekruh",
+"Sünnet",
+"Müstehap",
+"Farz"
+],
+"a": 0,
+"e": "Mekruh, dinin yapılmamasını istediği ancak kesin yasaklamadığı fiildir.",
+"s": "Diyanet İlmihal I, \"Dinî hükümler\""
+},
+{
+"id": "ah_01",
+"c": "ahlak",
+"q": "Kur'an'a göre Allah katında insanların en değerlisi kimdir?",
+"o": [
+"Takvası en çok olan",
+"En zengin olan",
+"Soyu en eski olan",
+"En güçlü olan"
+],
+"a": 0,
+"e": "\"Allah katında en değerliniz, takvası en çok olanınızdır.\"",
+"s": "Kur'an-ı Kerim, Hucurât 49:13"
+},
+{
+"id": "ah_02",
+"c": "ahlak",
+"q": "\"Kim zerre ağırlığınca hayır işlerse onu görür\" ayeti hangi surededir?",
+"o": [
+"Zilzâl",
+"Asr",
+"Kâria",
+"Tekâsür"
+],
+"a": 0,
+"e": "Ayet Zilzâl suresinin 7. ayetidir.",
+"s": "Kur'an-ı Kerim, Zilzâl 99:7"
+},
+{
+"id": "ah_03",
+"c": "ahlak",
+"q": "Anne babaya \"öf\" bile denmemesi hangi surede emredilir?",
+"o": [
+"İsrâ",
+"Lokmân",
+"Nisâ",
+"Ahkâf"
+],
+"a": 0,
+"e": "\"Onlara öf bile deme, onları azarlama.\"",
+"s": "Kur'an-ı Kerim, İsrâ 17:23"
+},
+{
+"id": "ah_04",
+"c": "ahlak",
+"q": "Hucurât suresinin 12. ayetinde yasaklananlardan biri olmayan hangisidir?",
+"o": [
+"Selam vermek",
+"Kötü zan",
+"Gizli kusurları araştırmak",
+"Gıybet"
+],
+"a": 0,
+"e": "Ayet kötü zannı, tecessüsü ve gıybeti yasaklar.",
+"s": "Kur'an-ı Kerim, Hucurât 49:12"
+},
+{
+"id": "ah_05",
+"c": "ahlak",
+"q": "Bir kimsenin arkasından, onun hoşlanmayacağı şekilde konuşmaya ne denir?",
+"o": [
+"Gıybet",
+"İsraf",
+"Tevazu",
+"İsâr"
+],
+"a": 0,
+"e": "Gıybet, kişinin hoşlanmayacağı bir şeyi arkasından söylemektir.",
+"s": "Kur'an-ı Kerim, Hucurât 49:12"
+},
+{
+"id": "ah_06",
+"c": "ahlak",
+"q": "Hadise göre aşağıdakilerden hangisi münafığın alametlerinden biri değildir?",
+"o": [
+"Cömert olmak",
+"Konuşunca yalan söylemek",
+"Söz verince sözünde durmamak",
+"Emanete hıyanet etmek"
+],
+"a": 0,
+"e": "\"Münafığın alameti üçtür: konuşunca yalan söyler, söz verince durmaz, emanete hıyanet eder.\"",
+"s": "Buhârî, no. 33"
+},
+{
+"id": "ah_07",
+"c": "ahlak",
+"q": "Kur'an'a göre kötülüğe karşı nasıl davranılması öğütlenir?",
+"o": [
+"En güzel şekilde karşılık vererek",
+"Aynısıyla karşılık vererek",
+"Hiç konuşmayarak ilişkiyi keserek",
+"Kötülüğü başkalarına anlatarak"
+],
+"a": 0,
+"e": "\"Kötülüğü en güzel bir şekilde sav; aranızda düşmanlık bulunan kimse sıcak bir dost oluverir.\"",
+"s": "Kur'an-ı Kerim, Fussilet 41:34"
+},
+{
+"id": "ah_08",
+"c": "ahlak",
+"q": "Rahmân'ın kullarının yeryüzünde nasıl yürüdüğü bildirilir?",
+"o": [
+"Tevazu ile",
+"Böbürlenerek",
+"Acele ederek",
+"Gösteriş yaparak"
+],
+"a": 0,
+"e": "\"Rahmân'ın kulları yeryüzünde tevazu ile yürüyen kimselerdir.\"",
+"s": "Kur'an-ı Kerim, Furkân 25:63"
+},
+{
+"id": "ah_09",
+"c": "ahlak",
+"q": "Ölçü ve tartıda hile yapanları kınayan sure hangisidir?",
+"o": [
+"Mutaffifîn",
+"Kevser",
+"Fîl",
+"Kureyş"
+],
+"a": 0,
+"e": "\"Ölçüde ve tartıda hile yapanların vay haline!\"",
+"s": "Kur'an-ı Kerim, Mutaffifîn 83:1-3"
+},
+{
+"id": "ah_10",
+"c": "ahlak",
+"q": "Allah'ın emirlerine uyup yasaklarından sakınmaya ne denir?",
+"o": [
+"Takva",
+"Kibir",
+"Riya",
+"İsraf"
+],
+"a": 0,
+"e": "Takva, Allah'a karşı gelmekten sakınmaktır.",
+"s": "Kur'an-ı Kerim, Bakara 2:197"
+},
+{
+"id": "ah_11",
+"c": "ahlak",
+"q": "\"Merhamet etmeyene merhamet edilmez\" hadisi hangi kaynaktadır?",
+"o": [
+"Sahîh-i Buhârî",
+"Mesnevî",
+"Gülistan",
+"Kutadgu Bilig"
+],
+"a": 0,
+"e": "Hadis Buhârî'nin Edeb bölümündedir.",
+"s": "Buhârî, no. 5997"
+},
+{
+"id": "ah_12",
+"c": "ahlak",
+"q": "Hadise göre doğruluk insanı nereye götürür?",
+"o": [
+"İyiliğe ve cennete",
+"Zenginliğe",
+"Şöhrete",
+"Yalnızlığa"
+],
+"a": 0,
+"e": "\"Doğruluk iyiliğe, iyilik de cennete götürür.\"",
+"s": "Buhârî, no. 6094"
+},
+{
+"id": "ah_13",
+"c": "ahlak",
+"q": "Hadise göre bir Müslümanın din kardeşine kaç günden fazla küs durması helal değildir?",
+"o": [
+"Üç",
+"Bir",
+"Yedi",
+"Kırk"
+],
+"a": 0,
+"e": "\"Bir Müslümana, kardeşine üç günden fazla küsmesi helal olmaz.\"",
+"s": "Buhârî, no. 6077"
+},
+{
+"id": "ah_14",
+"c": "ahlak",
+"q": "Gereğinden fazla harcamaya, savurganlığa ne denir?",
+"o": [
+"İsraf",
+"İktisat",
+"Kanaat",
+"Sadaka"
+],
+"a": 0,
+"e": "\"Yiyin, için fakat israf etmeyin.\"",
+"s": "Kur'an-ı Kerim, A'râf 7:31"
+},
+{
+"id": "ah_15",
+"c": "ahlak",
+"q": "Komşulara iyilik yapılmasını da emreden ayet hangisidir?",
+"o": [
+"Nisâ 4:36",
+"Bakara 2:255",
+"Fâtiha 1:5",
+"Kevser 108:1"
+],
+"a": 0,
+"e": "Ayet, akrabaya, yetimlere, yakın ve uzak komşuya iyilik yapmayı emreder.",
+"s": "Kur'an-ı Kerim, Nisâ 4:36"
+},
+{
+"id": "ah_16",
+"c": "ahlak",
+"q": "Yetim malını haksız yere yiyenlerin durumu hangi surede anlatılır?",
+"o": [
+"Nisâ",
+"Fîl",
+"Kâfirûn",
+"Nasr"
+],
+"a": 0,
+"e": "\"Yetimlerin mallarını haksız yere yiyenler karınlarına ancak ateş doldurmaktadır.\"",
+"s": "Kur'an-ı Kerim, Nisâ 4:10"
+},
+{
+"id": "ah_17",
+"c": "ahlak",
+"q": "Kendini başkalarından üstün görmeye ne ad verilir?",
+"o": [
+"Kibir",
+"Tevazu",
+"Haya",
+"Kanaat"
+],
+"a": 0,
+"e": "Kibir, kendini üstün görüp başkalarını küçümsemektir.",
+"s": "Kur'an-ı Kerim, Lokmân 31:18"
+},
+{
+"id": "ah_18",
+"c": "ahlak",
+"q": "Hadiste \"imandan bir şube\" olarak nitelenen ahlaki erdem hangisidir?",
+"o": [
+"Hayâ",
+"Öfke",
+"Cimrilik",
+"Kıskançlık"
+],
+"a": 0,
+"e": "\"Hayâ imandandır.\"",
+"s": "Buhârî, no. 24"
+},
+{
+"id": "ah_19",
+"c": "ahlak",
+"q": "Başkasında bulunan nimetin yok olmasını istemeye ne denir?",
+"o": [
+"Haset",
+"Gıpta",
+"Şükür",
+"Sabır"
+],
+"a": 0,
+"e": "Haset, başkasındaki nimetin elinden çıkmasını istemektir; gıptada böyle bir istek yoktur.",
+"s": "Kur'an-ı Kerim, Felak 113:5"
+},
+{
+"id": "ah_20",
+"c": "ahlak",
+"q": "Kur'an'a göre sabredip affetmek nasıl bir davranıştır?",
+"o": [
+"Azmedilmeye değer işlerdendir",
+"Zayıflık alametidir",
+"Yalnızca yolculukta geçerlidir",
+"Hiçbir değeri yoktur"
+],
+"a": 0,
+"e": "\"Kim sabreder ve affederse, şüphesiz bu, azmedilmeye değer işlerdendir.\"",
+"s": "Kur'an-ı Kerim, Şûrâ 42:43"
+},
+{
+"id": "ah_21",
+"c": "ahlak",
+"q": "Hadise göre müminler birbirlerine sevgi ve merhamette neye benzetilmiştir?",
+"o": [
+"Tek bir vücuda",
+"Bir binanın temeline",
+"Bir ağacın yaprağına",
+"Bir yıldıza"
+],
+"a": 0,
+"e": "Bir uzuv rahatsız olunca bütün vücut bu acıyı paylaşır.",
+"s": "Buhârî, no. 6011"
+}
+]
+}

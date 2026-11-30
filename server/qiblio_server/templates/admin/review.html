@@ -1,0 +1,14 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import badge with context %}
+{% block title %}Onay kuyruğu{% endblock %}{% block heading %}Onay kuyruğu{% endblock %}
+{% block content %}
+<section class="card"><h2>İncelemede bekleyenler ({{ rows | length }})</h2>
+  <p class="muted small">Yayınlamadan önce metni, Arapça yazımı ve kaynakları asıl kaynakla karşılaştırın. Uydurma veya kaynaksız bilgi yayınlamayın.</p>
+  <table><tr><th>Başlık</th><th>Tür</th><th>Dil</th><th>Son düzenleyen</th><th>Tarih</th></tr>
+  {% for r in rows %}<tr><td><a href="{{ url_for('admin.content_edit', ctype=r.type, item_id=r.id) }}">{{ r.title }}</a></td><td>{{ CONTENT_TYPES[r.type].label }}</td><td>{{ r.lang }}</td><td>{{ r.editor or 'içe aktarma' }}</td><td>{{ fmt_ts(r.updated_at) }}</td></tr>
+  {% else %}<tr><td colspan="5" class="muted">İncelemede içerik yok.</td></tr>{% endfor %}</table>
+</section>
+{% if returned %}<section class="card"><h2>Düzeltme için geri gönderilenler</h2>
+  <table><tr><th>Başlık</th><th>Not</th><th>Tarih</th></tr>
+  {% for r in returned %}<tr><td><a href="{{ url_for('admin.content_edit', ctype=r.type, item_id=r.id) }}">{{ r.title }}</a></td><td>{{ r.review_note }}</td><td>{{ fmt_ts(r.updated_at) }}</td></tr>{% endfor %}</table>
+</section>{% endif %}
+{% endblock %}

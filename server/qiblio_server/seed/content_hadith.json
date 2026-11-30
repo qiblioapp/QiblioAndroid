@@ -1,0 +1,89 @@
+[
+ {
+  "type": "hadith",
+  "lang": "tr",
+  "title": "Ameller niyetlere göredir",
+  "data": {
+   "collection": "bukhari",
+   "number": "1 (Bed'ü'l-vahy, 1)",
+   "arabic": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+   "translation": "Ameller ancak niyetlere göredir. Herkese ancak niyet ettiği şey vardır.",
+   "explanation": "Davranışların değerinin niyete bağlı olduğunu bildiren temel hadislerdendir.",
+   "context_status": "disputed",
+   "context": "Hadisin, Ümmü Kays adlı bir kadınla evlenmek için hicret eden kişi hakkında söylendiğine dair bir rivayet vardır; bu rivayetin hadisin söyleniş sebebi olduğu âlimler arasında tartışmalıdır.",
+   "grade": "sahih",
+   "grade_source": "Buhârî ve Müslim (muttefekun aleyh)",
+   "scholars": null
+  },
+  "sources": [
+   {
+    "title": "Buhârî, Bed'ü'l-vahy, 1",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "Müslim, İmâre, 155",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "hadith",
+  "lang": "tr",
+  "title": "Müslüman kimdir?",
+  "data": {
+   "collection": "bukhari",
+   "number": "10 (Îmân, 4)",
+   "arabic": "الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+   "translation": "Müslüman, Müslümanların dilinden ve elinden güvende olduğu kimsedir.",
+   "explanation": "Müslümanlığın, başkalarına söz ve davranışla zarar vermemeyi gerektirdiğini öğretir.",
+   "context_status": "unknown",
+   "context": null,
+   "grade": "sahih",
+   "grade_source": "Buhârî ve Müslim (muttefekun aleyh)",
+   "scholars": null
+  },
+  "sources": [
+   {
+    "title": "Buhârî, Îmân, 4",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "Müslim, Îmân, 64",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "hadith",
+  "lang": "tr",
+  "title": "Kolaylaştırınız",
+  "data": {
+   "collection": "bukhari",
+   "number": "69 (İlim, 11)",
+   "arabic": "يَسِّرُوا وَلَا تُعَسِّرُوا، وَبَشِّرُوا وَلَا تُنَفِّرُوا",
+   "translation": "Kolaylaştırınız, zorlaştırmayınız; müjdeleyiniz, nefret ettirmeyiniz.",
+   "explanation": "Dini anlatırken ve uygularken kolaylık ve müjde yolunun tercih edilmesini öğütler.",
+   "context_status": "unknown",
+   "context": null,
+   "grade": "sahih",
+   "grade_source": "Buhârî ve Müslim (muttefekun aleyh)",
+   "scholars": null
+  },
+  "sources": [
+   {
+    "title": "Buhârî, İlim, 11",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "Müslim, Cihâd, 8",
+    "url": "",
+    "note": ""
+   }
+  ]
+ }
+]

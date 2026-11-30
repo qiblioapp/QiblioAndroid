@@ -1,0 +1,53 @@
+[
+ {
+  "type": "dua",
+  "lang": "tr",
+  "title": "Hastayı ziyarette şifa duası",
+  "group": "dua-illness-01",
+  "data": {
+   "category": "illness",
+   "arabic": "اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+   "transliteration": "Allâhümme rabbe'n-nâs, ezhibi'l-be's, işfihi ve ente'ş-şâfî, lâ şifâe illâ şifâuke, şifâen lâ yugâdiru sekamâ.",
+   "translation": "Allahım! Ey insanların Rabbi! Sıkıntıyı gider, ona şifa ver; şifa veren sensin. Senin şifandan başka şifa yoktur. Hiçbir hastalık bırakmayan bir şifa ver.",
+   "explanation": "Hz. Peygamber'in hasta ziyaretinde okuduğu dualardandır.",
+   "context": "Hasta ziyaretinde okunur.",
+   "reference": "Buhârî, Merdâ, 20; Müslim, Selâm, 46",
+   "authenticity": "sahih"
+  },
+  "sources": [
+   {
+    "title": "Buhârî, Merdâ, 20",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "Müslim, Selâm, 46",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "dua",
+  "lang": "tr",
+  "title": "Yolculuk duası",
+  "group": "dua-travel-01",
+  "data": {
+   "category": "travel",
+   "arabic": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ",
+   "transliteration": "Sübhânellezî sahhara lenâ hâzâ ve mâ kunnâ lehû mukrinîn. Ve innâ ilâ rabbinâ le-munkalibûn.",
+   "translation": "Bunu bizim hizmetimize veren Allah'ın şanı yücedir; yoksa biz buna güç yetiremezdik. Şüphesiz biz Rabbimize döneceğiz.",
+   "explanation": "Binite binerken okunması Kur'an'da öğütlenen ayetlerdir.",
+   "context": "Araca veya bineğe binerken okunur.",
+   "reference": "Zuhruf 43:13-14",
+   "authenticity": "quran"
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Zuhruf 43:13-14",
+    "url": "https://quran.com/43/13-14",
+    "note": ""
+   }
+  ]
+ }
+]

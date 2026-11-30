@@ -1,0 +1,304 @@
+[
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Regaip Kandili",
+  "group": "day-regaip",
+  "data": {
+   "key": "regaip",
+   "hijri_month": 7,
+   "hijri_day": 1,
+   "rule": "first_friday_eve",
+   "description": "Üç ayların (Recep, Şaban, Ramazan) başladığı Recep ayının ilk cuma gecesidir.",
+   "worship": "Kur'an okumak, dua, tövbe ve nafile ibadet.",
+   "note": "Bu geceye özgü belirli rekâtlı bir namaza dair rivayetler hadis âlimlerince sahih kabul edilmemiştir. Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Miraç Kandili",
+  "group": "day-mirac",
+  "data": {
+   "key": "mirac",
+   "hijri_month": 7,
+   "hijri_day": 27,
+   "rule": "eve",
+   "description": "Hz. Peygamber'in Mescid-i Haram'dan Mescid-i Aksâ'ya götürülmesi (İsrâ) ve oradan göklere yükselmesi (Mi'râc) hatırlanır.",
+   "worship": "Kur'an okumak, dua ve nafile ibadet.",
+   "note": "Mi'râc'ın kesin tarihi bilinmemektedir; Recep ayının 27. gecesi yaygın kabuldür. Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, İsrâ 17:1",
+    "url": "https://quran.com/17/1",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Necm 53:13-18",
+    "url": "https://quran.com/53/13-18",
+    "note": ""
+   },
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Berat Kandili",
+  "group": "day-berat",
+  "data": {
+   "key": "berat",
+   "hijri_month": 8,
+   "hijri_day": 15,
+   "rule": "eve",
+   "description": "Şaban ayının 15. gecesidir.",
+   "worship": "Dua, tövbe, Kur'an okumak ve nafile ibadet.",
+   "note": "Bu gecenin fazileti hakkındaki rivayetlerin sıhhati âlimler arasında tartışmalıdır. Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Ramazan'ın başlangıcı",
+  "group": "day-ramazan",
+  "data": {
+   "key": "ramazan",
+   "hijri_month": 9,
+   "hijri_day": 1,
+   "rule": "fixed",
+   "description": "Kur'an'ın indirildiği ve orucun farz kılındığı ay başlar. İlk teravih namazı bir önceki akşam kılınır.",
+   "worship": "Oruç, teravih, Kur'an okumak, sadaka.",
+   "note": "Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:183-185",
+    "url": "https://quran.com/2/183-185",
+    "note": ""
+   },
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Kadir Gecesi",
+  "group": "day-kadir",
+  "data": {
+   "key": "kadir",
+   "hijri_month": 9,
+   "hijri_day": 27,
+   "rule": "eve",
+   "description": "Kur'an'ın indirildiği, bin aydan hayırlı gecedir.",
+   "worship": "Kur'an okumak, dua, tövbe ve gece ibadeti.",
+   "note": "Kadir Gecesi'nin hangi gece olduğu kesin bilinmemektedir; hadislerde Ramazan'ın son on gecesinin tek gecelerinde aranması tavsiye edilir. Türkiye'de 27. gece olarak ihya edilir. Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Kadr 97:1-5",
+    "url": "https://quran.com/97/1-5",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Duhân 44:3",
+    "url": "https://quran.com/44/3",
+    "note": ""
+   },
+   {
+    "title": "Buhârî, Leyletü'l-kadr, 3",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Ramazan Bayramı",
+  "group": "day-ramazan_bayrami",
+  "data": {
+   "key": "ramazan_bayrami",
+   "hijri_month": 10,
+   "hijri_day": 1,
+   "rule": "fixed",
+   "description": "Ramazan orucunun tamamlanmasının ardından gelen üç günlük bayramdır.",
+   "worship": "Bayram namazı, fıtır sadakasının bayramdan önce verilmesi, akraba ziyareti.",
+   "note": "Bayram günü oruç tutulmaz. Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Arefe Günü",
+  "group": "day-arefe",
+  "data": {
+   "key": "arefe",
+   "hijri_month": 12,
+   "hijri_day": 9,
+   "rule": "fixed",
+   "description": "Hacıların Arafat'ta vakfeye durduğu, Kurban Bayramı'ndan önceki gündür.",
+   "worship": "Hac yapmayanlar için arefe orucu, dua ve tekbir.",
+   "note": "Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "Müslim, Sıyâm, 196",
+    "url": "",
+    "note": "Arefe orucunun fazileti"
+   },
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Kurban Bayramı",
+  "group": "day-kurban_bayrami",
+  "data": {
+   "key": "kurban_bayrami",
+   "hijri_month": 12,
+   "hijri_day": 10,
+   "rule": "fixed",
+   "description": "Dört gün süren bayramdır; imkânı olanlar kurban keser.",
+   "worship": "Bayram namazı, kurban, teşrik tekbirleri.",
+   "note": "Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Hac 22:34-37",
+    "url": "https://quran.com/22/34-37",
+    "note": ""
+   },
+   {
+    "title": "Kur'ân-ı Kerîm, Kevser 108:1-3",
+    "url": "https://quran.com/108/1-3",
+    "note": ""
+   },
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Hicri Yılbaşı",
+  "group": "day-hicri_yilbasi",
+  "data": {
+   "key": "hicri_yilbasi",
+   "hijri_month": 1,
+   "hijri_day": 1,
+   "rule": "fixed",
+   "description": "Muharrem ayının ilk günüdür; Hicri takvim, Hz. Peygamber'in Medine'ye hicretini başlangıç kabul eder.",
+   "worship": "Geçen yılın muhasebesi ve dua.",
+   "note": "Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Aşure Günü",
+  "group": "day-asure",
+  "data": {
+   "key": "asure",
+   "hijri_month": 1,
+   "hijri_day": 10,
+   "rule": "fixed",
+   "description": "Muharrem ayının onuncu günüdür.",
+   "worship": "Bu gün oruç tutmak sünnettir; dokuzuncu veya on birinci günle birlikte tutulması tavsiye edilir.",
+   "note": "Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "Buhârî, Savm (Âşûrâ orucu bâbı)",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "Müslim, Sıyâm (Âşûrâ orucu bâbı)",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "special_day",
+  "lang": "tr",
+  "title": "Mevlid Kandili",
+  "group": "day-mevlid",
+  "data": {
+   "key": "mevlid",
+   "hijri_month": 3,
+   "hijri_day": 12,
+   "rule": "eve",
+   "description": "Hz. Peygamber'in doğumunun yıl dönümü olarak anılır.",
+   "worship": "Salavat, siyer okumak, dua.",
+   "note": "Hz. Peygamber'in doğum günü hakkında kaynaklarda farklı rivayetler vardır; 12 Rebîülevvel yaygın kabuldür. Tarihler takvim hesabına ve yerel ay gözlemine göre bir gün farklılık gösterebilir."
+  },
+  "sources": [
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Mevlid\" maddesi",
+    "url": "",
+    "note": ""
+   },
+   {
+    "title": "Diyanet İşleri Başkanlığı, Dini Günler Takvimi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ }
+]

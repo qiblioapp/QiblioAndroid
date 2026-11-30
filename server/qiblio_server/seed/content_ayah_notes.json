@@ -1,0 +1,80 @@
+[
+ {
+  "type": "ayah_note",
+  "lang": "tr",
+  "title": "Bakara 2:255",
+  "data": {
+   "surah": 2,
+   "ayah": 255,
+   "explanation": "Âyetü'l-Kürsî olarak bilinir. Allah'ın diri ve her şeyin varlığını sürdüren olduğunu, ilminin ve hükümranlığının her şeyi kuşattığını anlatır.",
+   "tafsir_summary": null,
+   "nuzul_status": "unknown",
+   "nuzul": null,
+   "context": "Bakara sûresinde yer alır; ayetin faziletine dair hadisler vardır."
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Bakara 2:255",
+    "url": "https://quran.com/2/255",
+    "note": ""
+   },
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"Âyetü'l-Kürsî\" maddesi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "ayah_note",
+  "lang": "tr",
+  "title": "Abese 80:1",
+  "data": {
+   "surah": 80,
+   "ayah": 1,
+   "explanation": "Abese sûresinin başı, Hz. Peygamber'in Kureyş ileri gelenleriyle konuşurken yanına gelen âmâ sahâbîye yeterince ilgi göstermemesi üzerine indi; insanlara değerlerinin dünyevî konumlarına göre verilmemesi gerektiğini öğretir.",
+   "tafsir_summary": null,
+   "nuzul_status": "known",
+   "nuzul": "Ayetlerin, Abdullah b. Ümm-i Mektûm Hz. Peygamber'e soru sormak için geldiğinde indiği rivayet edilir.",
+   "context": "Sûrenin ilk on ayeti birlikte değerlendirilir."
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, Abese 80:1-10",
+    "url": "https://quran.com/80/1-10",
+    "note": ""
+   },
+   {
+    "title": "Tirmizî, Tefsîr, 80",
+    "url": "",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "type": "ayah_note",
+  "lang": "tr",
+  "title": "İhlâs 112:1",
+  "data": {
+   "surah": 112,
+   "ayah": 1,
+   "explanation": "İhlâs sûresi Allah'ın bir, her şeyin kendisine muhtaç olduğu, doğurmamış ve doğmamış olduğunu ve hiçbir şeyin O'na denk olmadığını bildirir.",
+   "tafsir_summary": null,
+   "nuzul_status": "disputed",
+   "nuzul": "Müşriklerin Hz. Peygamber'e Rabbinin nesebini sorması üzerine indiğine dair rivayetler vardır; bu rivayetlerin sıhhati ve sûrenin Mekkî mi Medenî mi olduğu tartışmalıdır.",
+   "context": "Tevhidin özlü ifadesidir."
+  },
+  "sources": [
+   {
+    "title": "Kur'ân-ı Kerîm, İhlâs 112:1-4",
+    "url": "https://quran.com/112/1-4",
+    "note": ""
+   },
+   {
+    "title": "TDV İslâm Ansiklopedisi, \"İhlâs Sûresi\" maddesi",
+    "url": "",
+    "note": ""
+   }
+  ]
+ }
+]

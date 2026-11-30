@@ -1,0 +1,19 @@
+{% extends "admin/base.html" %}{% from "admin/_macros.html" import csrf with context %}
+{% block title %}Kullanıcı grupları{% endblock %}{% block heading %}Kullanıcı grupları{% endblock %}
+{% block content %}
+<section class="card">
+  <p>Gruplar, uygulama kullanıcılarına toplu erişim vermek içindir (ör. Mevlid-i Şerif'i bir kurs grubuna açmak). Üyelik yalnızca sunucuda tutulur; uygulamanın gönderdiği hiçbir bilgiye güvenilmez.</p>
+  <table><tr><th>Grup</th><th>Açıklama</th><th>Üye</th><th>Mevlid erişimi</th></tr>
+  {% for gr in rows %}<tr><td><a href="{{ url_for('admin.user_group_detail', gid=gr.id) }}">{{ gr.name }}</a></td><td>{{ gr.description or '—' }}</td><td>{{ gr.members }}</td><td>{{ 'Seçili' if gr.id in used else '—' }}</td></tr>
+  {% else %}<tr><td colspan="4" class="muted">Henüz grup yok.</td></tr>{% endfor %}</table>
+</section>
+{% if can('users.manage') %}
+<section class="card"><h2>Yeni grup</h2>
+  <form method="post" action="{{ url_for('admin.user_group_create') }}">{{ csrf() }}
+    <label class="field req"><span>Grup adı *</span><input type="text" name="name" maxlength="80" required></label>
+    <label class="field"><span>Açıklama</span><input type="text" name="description" maxlength="300"></label>
+    <button class="btn primary" type="submit">Grup oluştur</button>
+  </form>
+</section>
+{% endif %}
+{% endblock %}

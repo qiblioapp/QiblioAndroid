@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Languages offered in the system "App languages" setting (Android 13+). Keep in sync with AppLanguage. -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="tr" />
+    <locale android:name="en" />
+    <locale android:name="ar" />
+    <locale android:name="de" />
+    <locale android:name="fr" />
+    <locale android:name="es" />
+    <locale android:name="ru" />
+    <locale android:name="ur" />
+    <locale android:name="id" />
+    <locale android:name="ms" />
+    <locale android:name="fa" />
+    <locale android:name="bn" />
+</locale-config>

@@ -1,0 +1,15 @@
+{% extends "admin/base.html" %}
+{% block title %}Yöneticiler{% endblock %}{% block heading %}Yöneticiler ve roller{% endblock %}
+{% block content %}
+<section class="card">
+  <p><a class="btn primary" href="{{ url_for('admin.admin_new') }}">+ Yeni yönetici</a></p>
+  <table><tr><th>Kullanıcı adı</th><th>Ad</th><th>Rol</th><th>2FA</th><th>Son giriş</th><th>Durum</th></tr>
+  {% for a in rows %}<tr><td><a href="{{ url_for('admin.admin_edit', aid=a.id) }}">{{ a.username }}</a></td><td>{{ a.display_name }}</td><td>{{ ROLE_LABELS[a.role] }}</td><td>{{ 'Açık' if a.totp_enabled else 'Kapalı' }}</td><td>{{ fmt_ts(a.last_login_at) }}</td><td>{{ 'Etkin' if a.is_active else 'Devre dışı' }}{% if a.locked_until and a.locked_until > 0 %} · kilitli{% endif %}</td></tr>{% endfor %}
+  </table>
+</section>
+<section class="card"><h2>Rol yetkileri</h2>
+  <table class="matrix"><tr><th>Yetki</th>{% for r in roles %}<th>{{ ROLE_LABELS[r] }}</th>{% endfor %}</tr>
+  {% for perm, allowed in permissions.items() %}<tr><td><code>{{ perm }}</code></td>{% for r in roles %}<td>{{ '✓' if r in allowed else '–' }}</td>{% endfor %}</tr>{% endfor %}
+  </table>
+</section>
+{% endblock %}

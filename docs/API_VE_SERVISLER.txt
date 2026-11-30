@@ -1,0 +1,204 @@
+QIBLIO – API VE DIŞ SERVİSLER
+Sürüm 2.0.0
+====================================================================
+
+1. QIBLIO SUNUCU API'Sİ (/api/v1)
+--------------------------------------------------------------------
+Adres: https://<sunucunuz>/api/v1/…   Biçim: JSON (alan adları snake_case)
+Hata yanıtı:  {"error": "<kod>", "message": "<Türkçe açıklama>"}
+Genel hız sınırı: IP başına dakikada 120 istek (aşılırsa 429 rate_limited).
+Kimlik: hesap gerektiren uçlarda  Authorization: Bearer <jeton>
+  • Jeton girişte/kayıtta verilir, varsayılan 180 gün geçerlidir
+    (QIBLIO_APP_TOKEN_DAYS). Sunucuda yalnızca SHA-256 özeti saklanır.
+  • Uygulama jetonu cihazda Android Keystore anahtarıyla şifreli tutar.
+
+Herkese açık uçlar (hesap gerekmez):
+  GET  /config ................ uygulama ayarları: bakım uyarısı, özellik
+                                anahtarları, premium (açık mı, ürünler,
+                                premium özellikleri, doğrulama hazır mı),
+                                kelime anlamı kullanılabilir mi, zekât nisabı,
+                                fitre, Hicri düzeltmeler, namaz kuralları,
+                                diller, yayındaki ezan kayıtları, içerik sürümü
+  GET  /content?since=&langs=&types=
+                                yalnızca YAYINDAKİ (onaylı) içerikler;
+                                since'ten sonra yayınlanan/değişenler ve
+                                kaldırılanların kimlikleri (removed);
+                                sayfalama: next_since + complete; ETag/304
+  GET  /announcements?lang= ... yayında ve tarih aralığı içindeki duyurular
+  GET  /adhans/<id>/file ...... yayındaki ezan kaydının ses dosyası
+  GET  /mevlid ................ yayımlanmış Mevlid bölümleri (oturum isteğe bağlı);
+                                Premium gerekiyorsa ve kullanıcı Premium değilse
+                                metin gönderilmez (locked: true)
+  GET  /mevlid/<id>/stream .... erişim kontrolü (aşağıya bakın); 6 saat
+                                geçerli HMAC imzalı ses bağlantısı. Hatalar:
+                                401 unauthorized, 403 premium_required,
+                                403 group_required, 503 access_unavailable
+
+  Mevlid erişim modu (2.2, panel → Mevlid-i Şerif → Erişim yönetimi):
+    section  (varsayılan) bölümün Premium işareti ve Premium sisteminin
+             durumu belirler
+    free     herkese açık (hesap gerekmez)
+    premium  yalnızca doğrulanmış Premium hakkı olanlar (tüm bölümler)
+    groups   yalnızca seçili kullanıcı gruplarının üyeleri (isteğe bağlı:
+             Premium kullanıcılar da)
+  GET /mevlid yanıtına eklenenler: her bölümde "lock_reason" (premium |
+  group | unavailable | null), üst düzeyde "access_mode". Kararı yalnızca
+  sunucu verir. Kilitli bölümler metinsiz gelir. Hata olursa içerik kilitli
+  kalır (fail closed).
+  GET  /mevlid/<id>/audio?exp=&sig=  imza ve süre doğrulanarak ses dosyası
+  POST /auth/register ......... {email, password(≥8, harf+rakam), device?}
+                                IP başına saatte 5; e-posta kayıtlıysa 409
+  POST /auth/login ............ IP başına dakikada 10; hesapta 10 hatalı
+                                denemede 15 dk kilit (423)
+  POST /feedback .............. {kind: wish|idea|complaint|bug|content_error|other, message,
+                                contact?, app_version?, lang?, device?}
+                                IP başına saatte 5
+  POST /stats/daily ........... anonim günlük toplamlar (yalnızca kullanıcı
+                                izin verdiyse gönderilir); değer aralıkları
+                                denetlenir; gün ±2 gün içinde olmalı; aynı
+                                IP'den günde bir rapor sayılır
+  GET  /quran/words/<sure:ayet>?lang=
+                                kelime kelime anlamlar (sunucu Quran
+                                Foundation'a vekillik eder); IP başına
+                                dakikada 60; anahtar yoksa 503
+
+Hesap gerektiren uçlar:
+  POST /auth/logout ........... bu cihazın jetonunu siler
+  POST /auth/delete ........... {password} hesabı, cihaz oturumlarını ve
+                                eşitleme verisini kalıcı siler; satın alma
+                                kayıtları anonimleşir
+  GET  /me .................... hesap bilgisi + premium durumu + son 20 satın alma
+  GET  /sync .................. şifreli eşitleme verisinin çözülmüş hâli ve sürümü
+  PUT  /sync .................. {base_version, payload} en fazla 1 MB;
+                                sürüm uyuşmazsa 409 (uygulama indirir,
+                                birleştirir, tekrar dener)
+  POST /purchases/verify ...... {product_id, purchase_token} Google Play'de
+                                doğrular, onaylar (acknowledge) ve kaydeder.
+                                Tanımsız ürün 400; jeton başka hesaba bağlıysa
+                                409; canlı sunucuda test alımı 403;
+                                IP başına saatte 30
+  GET  /entitlement ........... premium durumu (Google Play aboneliği veya
+                                yönetici yetkisi). Bu sırada abonelikler
+                                Google Play'den yeniden denetlenir: süresi
+                                dolmuş görünen otomatik yenilenenler en fazla
+                                saatte bir (yenileme), etkin olanlar en fazla
+                                günde bir (iade/iptal/askı).
+
+Diğer:
+  GET  /healthz ............... {"ok": true, "version": "2.1.0"} (izleme için; saatlik
+                                gizlilik temizliğini de tetikler)
+  /admin/… .................... yönetim paneli (yalnız tarayıcı; oturum
+                                çerezi + CSRF jetonu; normal kullanıcı
+                                hesapları panele giremez — yönetici hesapları
+                                ayrı tablodadır)
+
+Uygulamanın sunucuya gönderdiği veriler (yalnızca sunucu yapılandırıldıysa):
+  • Her zaman: istekler (IP adresi sunucu günlüğünde görünür), içerik/duyuru
+    sorguları, kullanıcının seçtiği dil.
+  • Hesap açılırsa: e-posta, şifre (sunucuda scrypt özeti), eşitleme verisi
+    (şifreli saklanır).
+  • İzin verilirse: anonim günlük toplamlar.
+  • Satın almada: Google Play satın alma jetonu (şifreli saklanır).
+  • KONUM SUNUCUYA GÖNDERİLMEZ. Namaz vakitleri ve kıble cihazda hesaplanır.
+
+2. UYGULAMANIN KULLANDIĞI DIŞ SERVİSLER
+--------------------------------------------------------------------
+Hiçbiri API anahtarı istemez; uygulamanın içinde gizli anahtar YOKTUR.
+
+  Servis / adres                        Ne için                     Lisans / koşul
+  ------------------------------------  --------------------------  ---------------------------------
+  AlQuran.cloud (api.alquran.cloud)      Kur'an metni (Tanzil          Tanzil metni CC BY 3.0
+                                        Uthmani), mealler,            (değiştirilmeden gösterilir);
+                                        okunuş; klasik tefsirler      mealler çevirmenlerine aittir;
+                                        ar.jalalayn, ar.qurtubi,      Celâleyn, Kurtubî, Begavî
+                                        ar.baghawi                    kamu malı klasik eserlerdir
+  cdn.islamic.network (EveryAyah)        Kıraat sesleri                Kişisel/eğitim amaçlı; ticari
+                                                                      yayından önce izin kontrolü
+  jsDelivr → fawazahmed0/hadith-api      Günün hadisi ve kaynak        The Unlicense
+                                        rivayetleri
+  Open-Meteo Geocoding                   Şehir arama                   Ticari olmayan kullanımda
+  (geocoding-api.open-meteo.com)                                      ücretsiz (CC BY 4.0); ticari
+                                                                      kullanım için abonelik gerekir
+  OpenStreetMap karoları                 Cami haritası                 Veriler ODbL; karo sunucusu
+  (tile.openstreetmap.org)                                            kullanım politikasına tabidir;
+                                                                      qiblio.mapTileUrl ile değiştirilebilir
+  Overpass API                          En yakın camiler              OSM verisi (ODbL); adil
+  (overpass-api.de, yedekler:            (place_of_worship+muslim,     kullanım; uygulama sonuçları
+   overpass.kumi.systems,                building=mosque, adı cami     30 dk önbellekler, sunucular
+   overpass.private.coffee)              olan etiketsiz yerler)        sırayla denenir, istekler
+                                                                      arasında en az 5 sn bekler
+  Wikimedia Commons                     Yerleşik ezan kaydı           CC BY-SA 4.0 — "The Adhan –
+  (upload.wikimedia.org)                 (Aaqib Azeez)                 Muslim Call to Prayer",
+                                                                      okuyan: Aaqib Azeez; atıf
+                                                                      uygulamada gösterilir
+  CTAN aynaları                         Amiri Quran yazı tipi         SIL Open Font License 1.1
+                                        (isteğe bağlı)
+  Google Play Billing (cihazda)          Abonelik satın alma           Google Play koşulları
+  Qıblio sunucunuz                       Panel içerikleri, hesap,      Sizin sunucunuz
+                                        doğrulama
+
+Cami haritası notları: Gösterilen camiler OpenStreetMap topluluğunun
+girdiği gerçek kayıtlardır; uygulama cami üretmez. Bir bölgede kayıt yoksa
+"bulunamadı" der. Yol tarifi cihazın harita uygulamasıyla (geo: bağlantısı),
+yoksa openstreetmap.org yol tarifiyle açılır.
+
+3. SUNUCUNUN KULLANDIĞI DIŞ SERVİSLER
+--------------------------------------------------------------------
+  Google OAuth 2.0 (oauth2.googleapis.com/token) ve
+  Google Play Developer API (androidpublisher.googleapis.com, v3
+  purchases.subscriptionsv2.get ve subscriptions.acknowledge)
+    → abonelik doğrulama. Gerekli: hizmet hesabı JSON anahtarı
+      (PLAY_SERVICE_ACCOUNT_FILE) + PLAY_PACKAGE_NAME.
+  Quran Foundation Content API (oauth2.quran.foundation,
+  apis.quran.foundation; test: prelive-…)
+    → kelime kelime anlamlar. Gerekli: QF_CLIENT_ID + QF_CLIENT_SECRET.
+      Yanıtlar 7 gün önbelleklenir.
+Sunucu başka hiçbir yere veri göndermez (analiz veya izleme hizmeti kullanılmaz).
+
+4. GEREKLİ ANAHTARLAR VE HESAPLAR – ÖZET
+--------------------------------------------------------------------
+  Anahtar / hesap                 Nerede                  Zorunlu mu?        Olmazsa
+  ------------------------------  ----------------------  -----------------  ------------------------------------
+  QIBLIO_SECRET_KEY               server/.env             Sunucu için evet   Sunucu başlamaz
+  QIBLIO_DATA_KEY                 server/.env             Sunucu için evet   Sunucu başlamaz
+  Alan adı + HTTPS sertifikası    Ters vekil              Sunucu için evet   Uygulama bağlanmaz, çerez çalışmaz
+  Google Play Console hesabı      play.google.com/console Yayın + premium    Yayın ve satın alma yapılamaz
+  Play hizmet hesabı JSON         server/secrets/         Premium için evet  Satın alma kapalı kalır
+  Quran Foundation client         server/.env             Hayır              Kelime anlamları kapalı kalır
+  Karo sağlayıcı (MapTiler vb.)   gradle.properties       Yüksek trafikte    OSM karoları kullanılır
+  Yükleme imza anahtarı (.jks)    Bilgisayarınız          Play yayını için   İmzalı sürüm üretilemez
+  Fitre tutarı (her yıl)          Panel → Ayarlar         Hayır              Kullanıcı tutarı kendisi girer
+
+5. KULLANILMAYANLAR (BİLİNÇLİ OLARAK)
+--------------------------------------------------------------------
+  • Firebase / FCM anlık bildirimleri: kullanılmaz. Duyurular uygulama açılınca
+    veya öne getirilince (en fazla saatte bir) alınır.
+  • Analiz, izleme ve çökme raporlama SDK'ları: yoktur.
+  • Apple StoreKit: Bu proje yalnızca Android uygulamasıdır; iOS sürümü yoktur.
+  • Web ödeme altyapısı: Web sürümü olmadığı için yoktur. Yönetim paneli
+    ödeme almaz.
+  • Google Play gerçek zamanlı geliştirici bildirimleri (RTDN/Pub/Sub):
+    bu sürümde yoktur. Yerine §1'deki yeniden denetim çalışır: yenilemeler
+    en geç bir saatte, iade/iptal en geç bir günde (kullanıcı uygulamayı
+    açtığında) görülür; panelde "Yeniden doğrula" anında denetler.
+
+
+2.2 EKLERİ: İÇERİK TÜRÜ "quote_photo" (Söz kartı fotoğrafları)
+--------------------------------------------------------------------
+/api/v1/content ile diğer içerikler gibi senkronize edilir. Alanlar:
+  theme, image_url (https), image_source (unsplash | pexels | pixabay |
+  own | other), image_license, image_author, image_source_url,
+  image_width, image_height, note.
+
+Sunucu doğrulaması:
+  • Lisans kaynağa uymalıdır: Unsplash → Unsplash License; Pexels →
+    Pexels License; Pixabay → Pixabay Content License veya CC0.
+  • CC BY-SA kabul edilmez (paylaşılan JPG aynı lisansa bağlanırdı).
+  • En az 1920×1080 çözünürlük gerekir; uzun kenarı 3840 px ve üzeri olan
+    fotoğraf "4K" sayılır.
+
+Uygulama:
+  • Fotoğrafı ayet kartlarında temaya göre ve her söz için sabit olarak
+    seçer.
+  • SA, NC ve ND lisanslı fotoğrafları kullanmaz.
+  • Fotoğraf sahibini ve lisansı görsele yazar.

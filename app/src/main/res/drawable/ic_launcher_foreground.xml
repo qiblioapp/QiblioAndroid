@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon foreground: gold crescent and eight-pointed star (inside the 66dp safe zone). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M49.45,32.01 A24,24 0 1,0 72.36,64.73 A20,20 0 1,1 49.45,32.01 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="30"
+                android:startY="30"
+                android:endX="80"
+                android:endY="80">
+                <item android:offset="0" android:color="#FFF1DC9A" />
+                <item android:offset="0.5" android:color="#FFD8B655" />
+                <item android:offset="1" android:color="#FFB08A1E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M66.5,35.8 L67.88,39.67 L71.59,37.91 L69.83,41.62 L73.7,43 L69.83,44.38 L71.59,48.09 L67.88,46.33 L66.5,50.2 L65.12,46.33 L61.41,48.09 L63.17,44.38 L59.3,43 L63.17,41.62 L61.41,37.91 L65.12,39.67 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="59"
+                android:startY="35"
+                android:endX="74"
+                android:endY="50">
+                <item android:offset="0" android:color="#FFF1DC9A" />
+                <item android:offset="1" android:color="#FFC9A227" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
