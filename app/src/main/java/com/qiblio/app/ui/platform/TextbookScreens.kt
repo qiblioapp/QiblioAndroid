@@ -204,6 +204,9 @@ fun LazyListScope.textbookModules(lessons: Map<String, Lesson>, onOpenModule: (S
 fun TextbookModuleScreen(module: String, onBack: () -> Unit, onOpenLesson: (String) -> Unit, viewModel: TextbookViewModel = hiltViewModel()) {
     val lessons by viewModel.lessons.collectAsStateWithLifecycle()
     var tab by rememberSaveable(module) { mutableIntStateOf(0) }
+    val tabs = listOf(stringResource(R.string.edu_ilmihal_common)) +
+        Madhhab.entries.map { madhhabLabel(it) } +
+        stringResource(R.string.edu_ilmihal_compare)
     PlatformScaffold(bookTitle(module), onBack, subtitle = stringResource(R.string.edu_book_title)) {
         item { InfoBanner(stringResource(R.string.edu_offline_review_note), icon = Icons.Rounded.School) }
         when (module) {
@@ -222,8 +225,6 @@ fun TextbookModuleScreen(module: String, onBack: () -> Unit, onOpenLesson: (Stri
                 }
             }
             Textbook.ILMIHAL -> {
-                val tabs = listOf(stringResource(R.string.edu_ilmihal_common)) + Madhhab.entries.map { madhhabLabel(it) } +
-                    stringResource(R.string.edu_ilmihal_compare)
                 item { TabStrip(tabs, tab) { tab = it } }
                 when (tab) {
                     0 -> {
